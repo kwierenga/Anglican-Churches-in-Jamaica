@@ -14,7 +14,7 @@ St. Paul's Anglican Church serves the **Goba/Goffe** district of St. Catherine, 
 
 **Disestablishment (1870), Nuttall.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1911**. Capital moved from Spanish Town to **Kingston in 1872**.
 
-**Foundation of St. Paul's.** The Goba or Goffe district sits in the interior of St. Catherine, in the hill country between the main road corridor and the western hills. The Anglican Diocese established St. Paul's to serve this community. The dual name Goba/Goffe in the dataset suggests the community may be known by either name locally, or that the name was recorded in two different forms.
+**Foundation of St. Paul's.** The Goba or Goffe district sits in the interior of St. Catherine, in the hill country between the main road corridor and the western hills. The Anglican Diocese established St. Paul's to serve this community. The district appears in records as both Goba and Goffe.
 
 **Twentieth century and Independence.** Jamaica's independence on **6 August 1962** found St. Paul's a settled rural mission.
 

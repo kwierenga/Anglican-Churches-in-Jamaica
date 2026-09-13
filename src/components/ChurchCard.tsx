@@ -12,7 +12,9 @@ let _mediaIndex: MediaIndex | null = null
 async function getMediaIndex(): Promise<MediaIndex> {
   if(_mediaIndex) return _mediaIndex
   const res = await fetch(`${import.meta.env.BASE_URL}data/build/media-index.json`)
-  _mediaIndex = res.ok ? await res.json() : {}
+  // Cache only a successful load, so one failed fetch isn't "no photos" all session.
+  if (!res.ok) return {}
+  _mediaIndex = await res.json()
   return _mediaIndex!
 }
 
@@ -93,7 +95,11 @@ export default function ChurchCard(){
                 className="h-40 w-auto rounded object-cover cursor-zoom-in"
                 onClick={() => setLightbox(m)}
               />
-              {m.caption && <figcaption className="text-xs text-gray-500 mt-1 max-w-[12rem]">{m.caption}{m.credit ? ` — ${m.credit}` : ''}</figcaption>}
+              {/* Same rule as the church page: a missing credit is said, not hidden,
+                  and a credit is shown even when there's no caption. */}
+              <figcaption className="text-xs text-gray-500 mt-1 max-w-[12rem]">
+                {[m.caption, m.credit || 'credit not recorded'].filter(Boolean).join(' — ')}
+              </figcaption>
             </figure>
           ))}
         </div>
@@ -154,11 +160,9 @@ export default function ChurchCard(){
               decoding="async"
               className="max-w-full max-h-[90vh] object-contain rounded"
             />
-            {lightbox.caption && (
-              <figcaption className="text-sm text-gray-200 mt-3 text-center font-body">
-                {lightbox.caption}{lightbox.credit ? ` — ${lightbox.credit}` : ''}
-              </figcaption>
-            )}
+            <figcaption className="text-sm text-gray-200 mt-3 text-center font-body">
+              {[lightbox.caption, lightbox.credit || 'credit not recorded'].filter(Boolean).join(' — ')}
+            </figcaption>
           </figure>
         </div>
       )}

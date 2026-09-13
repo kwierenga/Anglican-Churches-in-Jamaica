@@ -4,7 +4,7 @@ import { to } from '../lib/router'
 import Badge from '../components/Badge'
 import type { ChurchRow } from '../lib/schemas'
 
-type Filter = 'all' | 'photo' | 'credit' | 'style' | 'metadata' | 'complete'
+type Filter = 'all' | 'photo' | 'credit' | 'style' | 'facts' | 'complete'
 
 // Narratives are uniformly thorough (every entry has 4+ references and 477+
 // words), so the genuine gaps are photographs and optional structured facts —
@@ -15,7 +15,10 @@ function gaps(c: ChurchRow) {
   return {
     photo: (c.photos ?? 0) === 0,
     style: !isRuin && (c.styles?.length ?? 0) === 0,
-    metadata: !c.founding_year || !c.patron_saint || !c.heritage,
+    // No structured fact at all. Requiring all three optional columns flagged
+    // every church — patron saint and heritage are still empty everywhere — so
+    // "fully documented" could never appear.
+    facts: !c.founding_year && !c.patron_saint && !c.heritage,
     // Provenance, tracked separately from coverage: an uncredited image is a
     // licensing risk, not a missing photo.
     credit: (c.uncredited ?? 0) > 0,
@@ -29,7 +32,8 @@ export default function DataPage() {
 
   const stats = useMemo(() => {
     const s = {
-      total: catalog.length, photo: 0, style: 0, founding: 0, patron: 0, heritage: 0,
+      total: catalog.length, photo: 0, style: 0, facts: 0, complete: 0,
+      founding: 0, patron: 0, heritage: 0,
       creditChurches: 0, uncreditedImages: 0, totalImages: 0,
       minRefs: Infinity, minWords: Infinity,
     }
@@ -37,6 +41,8 @@ export default function DataPage() {
       const g = gaps(c)
       if (g.photo) s.photo++
       if (g.style) s.style++
+      if (g.facts) s.facts++
+      if (!g.photo && !g.style && !g.facts && !g.credit) s.complete++
       if (c.founding_year) s.founding++
       if (c.patron_saint) s.patron++
       if (c.heritage) s.heritage++
@@ -55,9 +61,9 @@ export default function DataPage() {
       const g = gaps(c)
       if (filter === 'photo') return g.photo
       if (filter === 'style') return g.style
-      if (filter === 'metadata') return g.metadata
+      if (filter === 'facts') return g.facts
       if (filter === 'credit') return g.credit
-      if (filter === 'complete') return !g.photo && !g.style && !g.metadata && !g.credit
+      if (filter === 'complete') return !g.photo && !g.style && !g.facts && !g.credit
       return true
     })
     // The credit list is a provenance worklist — biggest offenders first.
@@ -69,12 +75,13 @@ export default function DataPage() {
 
   const pct = (n: number) => catalog.length ? Math.round((n / catalog.length) * 100) : 0
 
+  // Every count is of churches, matching the "N churches" line under the filters.
   const FILTERS: { key: Filter; label: string }[] = [
     { key: 'photo', label: `Needs photo (${stats.photo})` },
-    { key: 'credit', label: `Uncredited images (${stats.uncreditedImages})` },
+    { key: 'credit', label: `Has uncredited images (${stats.creditChurches})` },
     { key: 'style', label: `No style (${stats.style})` },
-    { key: 'metadata', label: 'Missing metadata' },
-    { key: 'complete', label: 'Fully documented' },
+    { key: 'facts', label: `No structured facts (${stats.facts})` },
+    { key: 'complete', label: `Fully documented (${stats.complete})` },
     { key: 'all', label: `All (${catalog.length})` },
   ]
 
@@ -111,7 +118,7 @@ export default function DataPage() {
             <strong>{stats.minWords}</strong> words — no stubs or under-sourced pages. Length is intentionally
             <em> not</em> a tracked gap (it would only reward filler). Uncredited images are a{' '}
             <em>provenance</em> gap, not a coverage one: the photograph exists, but we cannot say who took it —
-            {' '}<strong>{stats.creditChurches}</strong> churches are affected.
+            {' '}<strong>{stats.uncreditedImages}</strong> images across <strong>{stats.creditChurches}</strong> churches.
           </p>
 
           {/* Filters */}
@@ -149,9 +156,7 @@ export default function DataPage() {
                     g.photo && 'photo',
                     g.credit && `${c.uncredited} uncredited`,
                     g.style && 'style',
-                    !c.founding_year && 'year',
-                    !c.patron_saint && 'patron',
-                    !c.heritage && 'heritage',
+                    g.facts && 'no facts',
                   ].filter(Boolean) as string[]
                   return (
                     <tr key={c.id} className="border-t border-gray-100 hover:bg-ivory/60">
@@ -179,8 +184,9 @@ export default function DataPage() {
           </div>
 
           <p className="text-xs text-gray-500 italic font-body pt-4">
-            Founding year / patron saint / heritage are optional columns in {`data/churches.csv`} — filling them
-            populates the Key Facts panel on each church page. Architectural style is inferred from the narrative.
+            Founding year / patron saint / heritage are optional columns in {`data/churches.csv`} — filling any of
+            them populates the Key Facts panel on each church page. Architectural style is assigned at build time,
+            from the narrative or by hand.
           </p>
         </div>
       </section>

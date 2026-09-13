@@ -1,9 +1,7 @@
 import { useEffect, useState } from 'react'
-import { feedLink } from '../lib/feed'
+import { feedLink, formatFeedDate, todayInJamaica } from '../lib/feed'
 import Badge, { categoryTone } from '../components/Badge'
 import type { FeedItem } from '../lib/schemas'
-
-const today = new Date().toISOString().slice(0, 10)
 
 interface FeedMeta {
   checkedAt: string
@@ -28,8 +26,10 @@ export default function News() {
       .catch(() => setMeta(null))
   }, [])
 
-  const events = feed.filter(i => i.date > today)
-  const news = feed.filter(i => i.date <= today)
+  const today = todayInJamaica()
+  // Ordered here rather than trusting the file: nearest event first, newest news first.
+  const events = feed.filter(i => i.date > today).sort((a, b) => a.date.localeCompare(b.date))
+  const news = feed.filter(i => i.date <= today).sort((a, b) => b.date.localeCompare(a.date))
 
   // Open on a tab that has something in it. The page used to default to
   // Events and greet most visitors with "No upcoming events" — the diocesan
@@ -46,7 +46,8 @@ export default function News() {
     <main className="max-w-3xl mx-auto px-4 py-10">
       <h1 className="font-heading text-3xl font-bold text-crimson mb-2">News &amp; Events</h1>
       <p className="text-sm text-gray-500 mb-3 font-body">
-        Events and news from the Diocese of Jamaica and the Cayman Islands.{' '}
+        Notices from the Anglican Diocese of Jamaica and the Cayman Islands, and Jamaica Gleaner coverage of
+        Anglican churches.{' '}
         <a href="https://www.anglicandioceseja.org/news" target="_blank" rel="noopener noreferrer"
            className="text-crimson underline">Full archive at anglicandioceseja.org</a>
       </p>
@@ -91,9 +92,7 @@ export default function News() {
       {loading && <p className="text-gray-500 font-body">Loading...</p>}
 
       {!loading && items.length === 0 && (
-        <p className="text-gray-500 font-body">
-          {activeTab === 'events' ? 'No upcoming events.' : 'No recent news items.'} Check back soon.
-        </p>
+        <p className="text-gray-500 font-body">No recent news items. Check back soon.</p>
       )}
 
       <div className="space-y-4">
@@ -105,6 +104,7 @@ export default function News() {
               ? { href: link.href, target: '_blank' as const, rel: 'noopener noreferrer' }
               : { href: link.href }
             : {}
+          const date = formatFeedDate(item.date)
           return (
             <Card key={item.id} {...cardProps}
                   className={`block border rounded-lg p-5 transition-shadow
@@ -115,9 +115,7 @@ export default function News() {
                   {activeTab === 'events' ? 'upcoming' : item.category}
                 </Badge>
                 {item.parish && <span className="text-xs text-gray-500 italic">{item.parish}</span>}
-                <span className="text-xs text-gray-500 ml-auto">
-                  {new Date(item.date + 'T00:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}
-                </span>
+                {date && <span className="text-xs text-gray-500 ml-auto">{date}</span>}
               </div>
               <h2 className="font-heading text-lg font-semibold text-gray-900 mt-2 mb-1">{item.title}</h2>
               {item.report ? (

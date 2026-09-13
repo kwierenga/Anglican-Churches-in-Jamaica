@@ -4,7 +4,7 @@
 St. John's (OPC) Anglican Church serves Guanaboa Vale, a community in the hill country of St. Catherine parish. The 'OPC' designation likely indicates 'Old Parish Church' or a similar heritage designation, distinguishing this church from other Anglican worship points in the area. Guanaboa Vale is a small farming community in the interior hills of the parish, and the church has served its community for several generations.
 
 ## History
-**Spanish Villa de la Vega (1534) and English conquest (1655).** **Guanaboa Vale** takes its name from the **Taíno** word for soursop, one of the Tainos' favourite foods. The Spanish founded **Villa de la Vega** in 1534 — Jamaica's capital from 1538 until **1872**. After the British took Jamaica in **1655** (Penn and Venables's expedition), **St. John was made one of the first parishes the new colonial government established**; **St. John's parish church at Guanaboa Vale was built in 1699**, making it among the earliest Anglican parish churches on the island.
+**Spanish Villa de la Vega (1534) and English conquest (1655).** **Guanaboa Vale** takes its name from the **Taíno** word for soursop, one of the Tainos' favourite foods. The Spanish founded **Villa de la Vega** in 1534 — Jamaica's capital from then until **1872**. After the British took Jamaica in **1655** (Penn and Venables's expedition), **St. John was made one of the first parishes the new colonial government established**; **St. John's parish church at Guanaboa Vale was built in 1699**, making it among the earliest Anglican parish churches on the island.
 
 **Slavery and the planter church.** Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds. **The Diocese of Jamaica** was established by Letters Patent on **24 July 1824**; **Christopher Lipscomb** was consecrated first Bishop in 1824.
 
@@ -21,8 +21,7 @@ St. John's OPC is a modest masonry chapel of the kind erected by the Anglican Di
 Guanaboa Vale has been served within the St. Catherine deanery under shared clergy arrangements. The 'Old Parish Church' character suggests it may have served as the hub of a wider circuit in the past.
 
 ## Notable Facts
-The Guanaboa Vale district of St. Catherine is part of the historic interior farming landscape of the parish. The valley communities between Spanish Town and Linstead developed their own agricultural economies after Emancipation, and the Anglican church network in this area reflects the Diocese's comprehensive coverage of the post-Emancipation countryside. A second St. John's is also recorded at Guanoboa Vale (alternate spelling) in the dataset, suggesting multiple Anglican worship points in this district.
-
+The Guanaboa Vale district of St. Catherine is part of the historic interior farming landscape of the parish. The valley communities between Spanish Town and Linstead developed their own agricultural economies after Emancipation, and the Anglican church network in this area reflects the Diocese's comprehensive coverage of the post-Emancipation countryside.
 ## References
 - Jamaica Gleaner — "Preserving history" (Guanaboa Vale dilapidation; 21 Oct 2024): [past.jamaica-gleaner.com](http://past.jamaica-gleaner.com/article/news/20241021/preserving-history)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

@@ -2,6 +2,8 @@ import type { FeatureCollection, Feature, Point } from 'geojson'
 
 export type ChurchFeature = Feature<Point, {
   id: string; name: string; parish: string;
+  /** `name` disambiguated by town where the dedication is shared — use for labels. */
+  displayName?: string;
   classification: string; status: string;
   photos?: number;
 }>

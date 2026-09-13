@@ -4,7 +4,7 @@
 St. Mark's Anglican Chapel sits atop a hill in the Blue Mountain foothills near **Irish Town**, in the rural Newcastle / Craighton area of St. Andrew, with panoramic views from Mona to Portmore.
 
 ## History
-**English conquest (1655) and St. Andrew parish (1664).** Penn and Venables's English expedition captured Jamaica from Spain in May **1655**. **St. Andrew parish was established in 1664** with a 600-acre glebe granted in 1667 by Charles II. The parish church at Half Way Tree was, until the disestablishment of the Anglican Church in **1870**, the only Anglican church in the parish.
+**English conquest (1655) and St. Andrew parish (1664).** Penn and Venables's English expedition captured Jamaica from Spain in May **1655**. **St. Andrew parish was established in 1664** with a 600-acre glebe granted in 1667 by Charles II. For more than a century and a half after 1664, the parish church at Half Way Tree was the only Anglican church in the parish.
 
 **Port Royal, the 1692 earthquake, and the founding of Kingston (1693).** The **Great Earthquake of 7 June 1692** destroyed two-thirds of Port Royal; the new city of **Kingston** was formally established on **22 July 1692**, with the Assembly constituting Kingston as a parish in **1693**.
 

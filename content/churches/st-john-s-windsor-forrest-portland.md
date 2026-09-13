@@ -1,7 +1,7 @@
 # St. John's, Windsor Forrest
 **Portland** · Church · active
 
-St. John's Anglican Church serves **Windsor Forest** (recorded in the dataset as Windsor Forrest), a small farming community in the hilly interior west of Port Antonio. The royal English name reflects the colonial estate-naming tradition of the parish.
+St. John's Anglican Church serves **Windsor Forest**, a small farming community in the hilly interior west of Port Antonio. The royal English name reflects the colonial estate-naming tradition of the parish.
 
 ## History
 **English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland coast remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729.

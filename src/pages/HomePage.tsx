@@ -3,7 +3,7 @@ import { buildSrcSet, responsiveSrc } from '../lib/cloudinary'
 import { PARISHES } from '../lib/parishes'
 import { loadSearchIndex, getCatalog } from '../lib/search'
 import { navigate, to } from '../lib/router'
-import { feedLink } from '../lib/feed'
+import { feedLink, formatFeedDate, todayInJamaica } from '../lib/feed'
 import Button from '../components/Button'
 import Badge, { categoryTone } from '../components/Badge'
 import type { FeedItem, MediaRow } from '../lib/schemas'
@@ -18,19 +18,20 @@ const TICKER_TERMS = ['Sunday Worship', 'Church Directory', 'Heritage Sites', 'P
 /** Curated exemplars. The Cathedral is deliberately absent — it is the hero. */
 const FEATURED = [
   { img: 'falmouth-1_f1ngmy', name: "St. Peter's Parish Church", loc: 'Falmouth, Trelawny', id: 'st-peter-s-parish-church-falmouth-trelawny' },
-  { img: 'black-river-1_mtzfuc', name: 'St. John the Evangelist (Ruins)', loc: 'Black River, St. Elizabeth', id: 'st-john-s-parish-church-black-river-st-elizabeth' },
+  { img: 'black-river-1_mtzfuc', name: "St. John's Parish Church", loc: 'Black River, St. Elizabeth', id: 'st-john-s-parish-church-black-river-st-elizabeth' },
   { img: 'lucea-1_ylkphu', name: 'Hanover Parish Church', loc: 'Lucea, Hanover', id: 'hanover-parish-church-lucea-hanover' },
   { img: 'montego-bay-1_j6tuwf', name: 'St. James Parish Church', loc: 'Montego Bay, St. James', id: 'st-james-parish-church-sam-sharpe-square-st-james' },
 ]
 
 /** Gallery strip. Each tile resolves to its church via the media index below;
- *  any image not present in data/media.csv is dropped rather than shown as a
- *  dead end — add it to media.csv and it reappears, linked. */
+ *  an image not present in data/media.csv is dropped rather than shown as a
+ *  dead end. (Four earlier picks — mandeville-1, savannah-la-mar-1, georges-1,
+ *  lucea-2 — were never in media.csv and so never rendered; add one there with
+ *  its church and credit, then list it here.) */
 const GALLERY = [
-  'mandeville-1_iil8jb', 'port-antonio-1_axr4uq', 'morant-bay-1_iipt39',
-  'st-andrew-1_souv07', 'savannah-la-mar-1_lljfrb', 'port-maria-1_vbewjz',
-  'georges-1_bhcoqz', 'lacovia-1_h8jutk', 'may-pen-1_qnspzn',
-  'st-anns-bay-1_vflxsr', 'lucea-2_hj6tgl', 'black-river-2_jjvifi',
+  'port-antonio-1_axr4uq', 'morant-bay-1_iipt39', 'st-andrew-1_souv07',
+  'port-maria-1_vbewjz', 'lacovia-1_h8jutk', 'may-pen-1_qnspzn',
+  'st-anns-bay-1_vflxsr', 'black-river-2_jjvifi',
 ]
 
 const architectureCards = [
@@ -48,8 +49,6 @@ const timelineEvents = [
   { year: '1870', title: 'Disestablishment' },
   { year: '1962', title: 'Independence' },
 ]
-
-const today = new Date().toISOString().slice(0, 10)
 
 /** Cloudinary public id from a delivery URL: '.../upload/v123/foo.jpg' -> 'foo'. */
 function publicId(url: string): string {
@@ -96,8 +95,9 @@ export default function HomePage() {
     document.getElementById('find-a-church')?.scrollIntoView({ behavior: 'smooth' })
   }
 
-  const events = feed.filter(i => i.date > today).slice(0, 3)
-  const news = feed.filter(i => i.date <= today).slice(0, 3)
+  const today = todayInJamaica()
+  const events = feed.filter(i => i.date > today).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 3)
+  const news = feed.filter(i => i.date <= today).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3)
 
   const byId = new Map(getCatalog().map(c => [c.id, c]))
   const gallery = GALLERY
@@ -124,12 +124,14 @@ export default function HomePage() {
         <div className="relative z-10 px-4 max-w-3xl">
           <div className="text-gold-bright text-5xl mb-4" aria-hidden="true">&#10013;</div>
           <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
-            Faith Rooted in Three Centuries of Island Life
+            Faith Rooted in Over Three Centuries of Island Life
           </h1>
           <hr className="w-16 h-[3px] bg-gold-bright border-0 mx-auto my-6" />
+          {/* No "all": churches are still being added, so the count is what's
+              mapped so far, not the whole of the Diocese. */}
           <p className="font-body text-xl text-white/85 mb-8 leading-relaxed">
-            Mapping {churchCount ? `all ${churchCount}` : 'every'} Anglican {churchCount === 1 ? 'church' : 'churches'} of
-            Jamaica &mdash; their history, architecture, and the people who built them.
+            Mapping {churchCount ? churchCount : 'the'} Anglican churches of Jamaica &mdash; their history,
+            architecture, and the people who built them.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <Button href={to('/churches')} variant="primary" size="lg">Browse the map &rarr;</Button>
@@ -274,7 +276,7 @@ export default function HomePage() {
                   ['Diocese erected', '1824 (Letters Patent)'],
                   ['Province', 'West Indies (founded 1883)'],
                   ['Parishes', '14 civil parishes'],
-                  ['Churches', churchCount ? `${churchCount} across the island` : '300+ across the island'],
+                  ['Churches mapped', churchCount ? `${churchCount} across the island` : '300+ across the island'],
                 ].map(([k, v]) => (
                   <div key={k} className="flex justify-between py-2 border-b border-gold/20 last:border-0">
                     <span className="text-sm font-semibold text-gray-600">{k}</span>
@@ -369,6 +371,7 @@ export default function HomePage() {
                     ? { href: link.href, target: '_blank' as const, rel: 'noopener noreferrer' }
                     : { href: link.href }
                   : {}
+                const date = formatFeedDate(item.date)
                 return (
                   <Card key={item.id} {...cardProps}
                         className={`block bg-white rounded-lg p-5 shadow-sm transition-shadow hover:shadow-md border
@@ -380,9 +383,7 @@ export default function HomePage() {
                       </Badge>
                       {item.parish && <span className="text-xs text-gray-500 italic">{item.parish}</span>}
                     </div>
-                    <p className="text-xs text-gray-500 mb-1">
-                      {new Date(item.date + 'T00:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}
-                    </p>
+                    {date && <p className="text-xs text-gray-500 mb-1">{date}</p>}
                     <h3 className="font-heading text-lg font-semibold text-gray-900 mb-2">{item.title}</h3>
                     <p className="font-body text-sm text-gray-600 line-clamp-3">
                       {item.report || item.summary}

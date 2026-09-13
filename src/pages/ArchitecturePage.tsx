@@ -112,7 +112,7 @@ export default function ArchitecturePage() {
         <h1 className="font-heading text-4xl md:text-5xl font-bold text-white mb-4">Building Traditions</h1>
         <hr className="w-16 h-[3px] bg-gold-bright border-0 mx-auto my-4" />
         <p className="font-body text-lg text-white/80 max-w-2xl mx-auto">
-          Jamaican Anglican churches span three centuries of building traditions — from Georgian colonial cathedrals to post-independence concrete sanctuaries.
+          Jamaican Anglican churches span three centuries of building traditions — from Georgian colonial parish churches to post-independence concrete sanctuaries.
         </p>
       </section>
 
@@ -152,7 +152,7 @@ export default function ArchitecturePage() {
                       src={responsiveSrc(exemplar.image.url, 1000, { height: 380, crop: 'fill' })}
                       srcSet={buildSrcSet(exemplar.image.url, { widths: [600, 800, 1000, 1200], height: 380, crop: 'fill' })}
                       sizes="(max-width: 768px) 100vw, 768px"
-                      alt={`${exemplar.church.name} — a representative example of ${style.title} architecture`}
+                      alt={`${exemplar.church.displayName ?? exemplar.church.name} — a representative example of ${style.title} architecture`}
                       loading="lazy"
                       decoding="async"
                       width={1000}
@@ -173,7 +173,7 @@ export default function ArchitecturePage() {
                 ) : (
                   <>
                     <p className="text-xs text-gray-500 mb-3 font-body">
-                      {matches.length} {matches.length === 1 ? 'church' : 'churches'} whose narrative describes this style
+                      {matches.length} {matches.length === 1 ? 'church' : 'churches'} in this style
                     </p>
                     <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
                       {matches.map(c => (
@@ -196,7 +196,9 @@ export default function ArchitecturePage() {
           })}
 
           <p className="text-xs text-gray-500 italic font-body pt-6 border-t border-gray-200">
-            Styles are inferred at build time by keyword-matching each church's narrative. A church may appear under more than one style; ruins are excluded.
+            Styles are assigned at build time. Most come from architectural terms in each church's narrative; some
+            are set by hand, from Jamaica National Heritage Trust descriptions or from the date a church was built.
+            A church may appear under more than one style.
           </p>
         </div>
       </section>

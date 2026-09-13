@@ -5,7 +5,7 @@
     "title": "Allman Town: The first post-emancipation suburb",
     "summary": "",
     "report": "",
-    "category": "parish",
+    "category": "press",
     "parish": null,
     "source": "Jamaica Gleaner",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSm1EWU53a2g4bDd6MDF5WnQyV3B1S2ZKemFlb1VCaW1Da1VXLXhmbjI4ZmhHZzVsZ1hiM1VBa3ZCWTJwZ1VZSXg5U1EySGFtNl9iSzFUbzN1N1F4ODdFZnIySHlSNTg5Y0VwbjVWLXZfS2dWSE9lTTB1UkNJTmpqMllUUHk3LVl2QnNDTUJINXZoamtVT1E?oc=5"
@@ -16,7 +16,7 @@
     "title": "Anglican Church packs out for Caribbean ‘debut’ of Bob Marley Mass",
     "summary": "",
     "report": "",
-    "category": "parish",
+    "category": "press",
     "parish": null,
     "source": "Jamaica Gleaner",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYm5jZWdxWG5RTkhPWlg5R2tIWUVWdERWMmRXV3otRlZ2U3pYUDlNaUJXRGZCUHdBbkJZcmlqbzY4V21QT01UY3o5bXhOd0sycVlhbU5XaDJwNTdkbENzUUhYbEJ5NjhmR3hYbm5rZ3JBTVFHR1BQOXR0Nll3Qk9Xb01RYy1XeVZibDhUSlVVUW5LN2RWV2VvWWsyMVJrWDdTbk1YZHJ0allOQQ?oc=5"
@@ -44,17 +44,6 @@
     "url": ""
   },
   {
-    "id": "synod-2026-delegates",
-    "date": "2026-05-20",
-    "title": "Diocesan Synod 2026",
-    "summary": "The annual Diocesan Synod will be held in Spanish Town in May 2026. Parish vestries are invited to nominate lay delegates no later than 15 April.",
-    "report": "",
-    "category": "diocese",
-    "parish": null,
-    "source": "Anglican Diocese of Jamaica",
-    "url": ""
-  },
-  {
     "id": "the-sacrament-of-confirmation",
     "date": "2026-05-19",
     "title": "THE SACRAMENT OF CONFIRMATION",
@@ -66,8 +55,19 @@
     "url": "https://www.anglicandioceseja.org/the-sacrament-of-confirmation/"
   },
   {
+    "id": "ungodly-cruel",
+    "date": "2026-04-09",
+    "title": "‘Ungodly, cruel’",
+    "summary": "",
+    "report": "",
+    "category": "press",
+    "parish": null,
+    "source": "Jamaica Gleaner",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mbTBDMmRKWWxQbDJjQjJBQ05VLVhGbkVrUTFQRnYxMTRFeGFwWUpvM2FWbVlWWnVFbXdpOGpuUnBiZF9ua2IxTzgzSHplRldqWHd3UUd5MzNMOXR2RkxfeXZvQmo4UWVEZWs1a3UzNA?oc=5"
+  },
+  {
     "id": "easter-message-from-the-bishop",
-    "date": "2026-05-01",
+    "date": "2026-04-05",
     "title": "EASTER MESSAGE FROM THE BISHOP",
     "summary": "We arrive again at that point in the church’s liturgical year, Easter Sunday, when we heighten our celebration of the resurrection of our Lord Jesus Christ. It is a time of alleluias, bright colours, joyful music, and gorgeous flowers. However, our celebrations should not stop with our decorations a",
     "report": "",
@@ -75,39 +75,6 @@
     "parish": null,
     "source": "Anglican Diocese of Jamaica",
     "url": "https://www.anglicandioceseja.org/easter-message-from-the-bishop/"
-  },
-  {
-    "id": "letter-to-the-church-after-hurricane-melissa",
-    "date": "2026-05-01",
-    "title": "Letter to the Church- After Hurricane Melissa",
-    "summary": "Our nation and the Diocese continue to come to grips with the magnitude of the destruction wrought by Hurricane Melissa, especially in central and western Jamaica. We offer our prayers and full support to the thousands of people affected by this disaster.",
-    "report": "",
-    "category": "diocese",
-    "parish": null,
-    "source": "Anglican Diocese of Jamaica",
-    "url": "https://www.anglicandioceseja.org/letter-to-the-church-after-hurricane-melissa/"
-  },
-  {
-    "id": "holy-week-2026",
-    "date": "2026-04-13",
-    "title": "Holy Week & Easter Services Across the Diocese",
-    "summary": "Palm Sunday through Easter Day services will be held at parishes across the island. The Bishop will preside at the Cathedral of St. Jago de la Vega for the Chrism Mass on Maundy Thursday and the Easter Vigil.",
-    "report": "",
-    "category": "diocese",
-    "parish": null,
-    "source": "Anglican Diocese of Jamaica",
-    "url": ""
-  },
-  {
-    "id": "ungodly-cruel",
-    "date": "2026-04-09",
-    "title": "‘Ungodly, cruel’",
-    "summary": "",
-    "report": "",
-    "category": "parish",
-    "parish": null,
-    "source": "Jamaica Gleaner",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mbTBDMmRKWWxQbDJjQjJBQ05VLVhGbkVrUTFQRnYxMTRFeGFwWUpvM2FWbVlWWnVFbXdpOGpuUnBiZF9ua2IxTzgzSHplRldqWHd3UUd5MzNMOXR2RkxfeXZvQmo4UWVEZWs1a3UzNA?oc=5"
   },
   {
     "id": "melissa-recovery-update",
@@ -126,20 +93,20 @@
     "title": "Sligoville – The roots of freedom",
     "summary": "",
     "report": "",
-    "category": "parish",
+    "category": "press",
     "parish": null,
     "source": "Jamaica Gleaner",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeklYaHJ1bXMxT1N0MVBLZlE5SE5PZGdFUVFEa3N5SjVMa2tKNFZteTdHMjNhREEtNHNlT04zQzV5T1pqVWVVQWdtN3QyWUNrdDdvc3NjcHJPbjlUdEtrUkdxVEJMbUtxQ1ZyeGlQQ1gtbGM1Z2I5eTNXNHVEaEp0TjBYOVpvOGM?oc=5"
   },
   {
-    "id": "rector-appointment-st-andrew",
-    "date": "2026-02-14",
-    "title": "New Appointment: Rector of St. Andrew Parish Church",
-    "summary": "The Bishop has announced the appointment of the Rev. Marcus Thompson as Rector of St. Andrew Parish Church, effective 1 March 2026.",
+    "id": "letter-to-the-church-after-hurricane-melissa",
+    "date": "2025-10-31",
+    "title": "Letter to the Church- After Hurricane Melissa",
+    "summary": "Our nation and the Diocese continue to come to grips with the magnitude of the destruction wrought by Hurricane Melissa, especially in central and western Jamaica. We offer our prayers and full support to the thousands of people affected by this disaster.",
     "report": "",
-    "category": "clergy",
-    "parish": "St. Andrew",
+    "category": "diocese",
+    "parish": null,
     "source": "Anglican Diocese of Jamaica",
-    "url": ""
+    "url": "https://www.anglicandioceseja.org/letter-to-the-church-after-hurricane-melissa/"
   }
 ]

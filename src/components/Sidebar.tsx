@@ -17,7 +17,9 @@ export default function Sidebar() {
   const [klass, setKlass] = useQueryState('class', '')
   const [status, setStatus] = useQueryState('status', '')
   const [needsphoto, setNeedsphoto] = useQueryState('needsphoto', '')
-  const [, setId] = useQueryState('id', '')
+  // Picking a church is a destination (Back returns to the previous one);
+  // the filters above only refine the view, so they replace in place.
+  const [, setId] = useQueryState('id', '', 'push')
 
   const [catalog, setCatalog] = useState<ChurchRow[]>([])
   const [fuse, setFuse] = useState<Fuse<ChurchRow> | null>(null)
@@ -41,7 +43,7 @@ export default function Sidebar() {
   }), [catalog, parish, klass, status, needsphoto])
 
   // The list used to hard-stop at 50 and tell the reader to "narrow down" — but
-  // the default, unfiltered view is all 305 churches, so the cap bit hardest on
+  // the default, unfiltered view is every church, so the cap bit hardest on
   // the very first thing a visitor sees. Page through instead.
   const [limit, setLimit] = useState(PAGE)
   useEffect(() => { setLimit(PAGE) }, [parish, klass, status, needsphoto])

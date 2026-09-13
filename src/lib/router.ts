@@ -20,7 +20,9 @@ export function to(path: string): string {
 }
 
 function currentRoute(): string {
-  let p = decodeURI(location.pathname)
+  let p = location.pathname
+  // A malformed escape (a truncated %E0%A4, say) must not crash the app on load.
+  try { p = decodeURI(p) } catch { /* keep the raw path */ }
   if (p.startsWith(BASE)) p = '/' + p.slice(BASE.length)
   else if (p === BASE_NOSLASH) p = '/'
   if (!p.startsWith('/')) p = '/' + p
@@ -62,16 +64,23 @@ if (typeof document !== 'undefined') {
   })
 }
 
-const store = {
-  subscribe: (cb: () => void) => {
-    listeners.add(cb)
-    return () => listeners.delete(cb)
-  },
-  getSnapshot: () => _route,
+/**
+ * Subscribe to every navigation — link clicks, navigate(), back/forward, and
+ * query-string updates made through notifyNavigation(). Stable identity, so it
+ * can be handed straight to useSyncExternalStore.
+ */
+export function subscribeNavigation(cb: () => void) {
+  listeners.add(cb)
+  return () => { listeners.delete(cb) }
+}
+
+/** Tell subscribers the location changed. Call after a pushState/replaceState made outside this module. */
+export function notifyNavigation() {
+  notify()
 }
 
 export function useRoute() {
-  return useSyncExternalStore(store.subscribe, store.getSnapshot)
+  return useSyncExternalStore(subscribeNavigation, () => _route)
 }
 
 /**
@@ -81,7 +90,9 @@ export function useRoute() {
  */
 export function navigate(path: string, opts?: { replace?: boolean }) {
   const href = path.startsWith(BASE) || /^https?:/.test(path) ? path : to(path)
-  if (href !== location.href) {
+  // Compare absolute URLs: `href` is usually path-only and `location.href`
+  // never is, so a direct comparison always differed and pushed duplicates.
+  if (new URL(href, location.href).href !== location.href) {
     if (opts?.replace) history.replaceState({}, '', href)
     else history.pushState({}, '', href)
     notify()

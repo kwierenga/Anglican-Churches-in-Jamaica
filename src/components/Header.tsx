@@ -43,8 +43,11 @@ export default function Header() {
         {/* Logo / brand */}
         <a href={to('/')} className="flex items-center gap-2 text-white no-underline shrink-0">
           <span className="text-gold-bright text-xl" aria-hidden="true">&#10013;</span>
+          {/* An independent heritage project, not the Diocese — the footer says
+              so, and the brand must not say otherwise. The full name only fits
+              where the nav is collapsed into the menu. */}
           <span className="font-heading text-lg font-semibold text-white tracking-wide">
-            Diocese of Jamaica
+            Anglican Churches<span className="hidden sm:inline lg:hidden"> in Jamaica</span>
           </span>
         </a>
 

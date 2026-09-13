@@ -2,10 +2,18 @@ import type { MapAdapter, ChurchFeature } from './MapAdapter'
 import type { FeatureCollection, Point } from 'geojson'
 let __esri: any
 
+type ChurchCollection = FeatureCollection<Point, ChurchFeature['properties']>
+
 export default class ArcGISAdapter implements MapAdapter {
   private view: any
   private layer: any
-  private data!: FeatureCollection<Point, ChurchFeature['properties']>
+  /**
+   * Every church, as first plotted. Filters always start from this — they used
+   * to start from the previous filter's output, so clearing a parish could
+   * never bring the other parishes back.
+   */
+  private fullData?: ChurchCollection
+  private data!: ChurchCollection
   private onSelect?: (id: string)=>void
 
   async init(el: HTMLElement, opts?: { onSelectChurch?: (id: string)=>void }) {
@@ -30,7 +38,8 @@ export default class ArcGISAdapter implements MapAdapter {
     this.view = new __esri.MapView({ map, container: el, center: [-77.3,18.1], zoom: 8 })
   }
 
-  plot(fc: FeatureCollection<Point, ChurchFeature['properties']>){
+  plot(fc: ChurchCollection){
+    if(!this.fullData) this.fullData = fc
     this.data = fc
     if(this.layer){ this.view.map.remove(this.layer) }
     const blob = new Blob([JSON.stringify(fc)], { type: 'application/json' })
@@ -46,7 +55,7 @@ export default class ArcGISAdapter implements MapAdapter {
   fitToAll(){ this.view.goTo(this.layer.fullExtent, { duration: 400 }) }
   fitToParish(parish: string){
     // client extent from data
-    const coords = this.data.features
+    const coords = (this.fullData ?? this.data).features
       .filter(f=>f.properties!.parish.toLowerCase()===parish.toLowerCase())
       .map(f=>[f.geometry.coordinates[0], f.geometry.coordinates[1]])
     if(coords.length){
@@ -56,13 +65,13 @@ export default class ArcGISAdapter implements MapAdapter {
     }
   }
   flyToChurch(id: string){
-    const f = this.data.features.find(x=>x.properties!.id===id)
+    const f = (this.fullData ?? this.data).features.find(x=>x.properties!.id===id)
     if(!f) return
     this.view.goTo({ center: [f.geometry.coordinates[0], f.geometry.coordinates[1]], zoom: 16 }, { duration: 400 })
   }
   setFilter(fn: (p: ChurchFeature['properties']) => boolean){
-    const filtered = { ...this.data, features: this.data.features.filter(f=>fn(f.properties!)) }
-    this.plot(filtered as any)
+    const base = this.fullData ?? this.data
+    this.plot({ ...base, features: base.features.filter(f=>fn(f.properties!)) })
   }
   setEditMode(_enabled: boolean, _onMove?: (lat: number, lng: number) => void) {
     // Edit mode not supported in ArcGIS adapter

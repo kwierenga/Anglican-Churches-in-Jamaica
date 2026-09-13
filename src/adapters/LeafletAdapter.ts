@@ -123,7 +123,11 @@ export default class LeafletAdapter implements MapAdapter {
       const [lng, lat] = f.geometry.coordinates
       const p = f.properties!
       const marker = L.circleMarker([lat, lng], markerStyle(p))
-      const label = p.name + (p.classification === 'ruin' ? ' (ruin)' : '')
+      // displayName: most dedications are shared ("St. Paul's" ×15), so a bare
+      // name doesn't say which church a marker is. A ruin can be one by status
+      // as well as by classification — markerStyle already treats it so.
+      const isRuin = p.classification === 'ruin' || p.status === 'ruin'
+      const label = (p.displayName ?? p.name) + (isRuin ? ' (ruin)' : '')
       marker.on('click', () => this.onSelect?.(p.id))
       marker.bindTooltip(label)
       markers.push(marker)
@@ -201,7 +205,8 @@ export default class LeafletAdapter implements MapAdapter {
       weight: 3,
       fillOpacity: 0.4,
     }).addTo(this.map)
-    this.highlight.bindTooltip(f.properties!.name, { permanent: true, direction: 'top', offset: [0, -16] })
+    const p = f.properties!
+    this.highlight.bindTooltip(p.displayName ?? p.name, { permanent: true, direction: 'top', offset: [0, -16] })
 
     this.map.flyTo(latlng, 18, { duration: 3 })
     if (this.topo && this.satellite) {
@@ -211,7 +216,9 @@ export default class LeafletAdapter implements MapAdapter {
   }
 
   setFilter(fn: (p: ChurchFeature['properties']) => boolean){
-    // Don't clear highlight — filter changes shouldn't deselect a church
+    // Don't clear highlight — filter changes shouldn't deselect a church.
+    // Doesn't move the view either: MapPanel frames the result (parish view or
+    // fit-to-markers) straight after, and fitting here overrode the parish view.
     const filtered = { ...this.fullData, features: this.fullData.features.filter(f=>fn(f.properties!)) }
     this.data = filtered
     if (this.markerLayer) {
@@ -220,8 +227,6 @@ export default class LeafletAdapter implements MapAdapter {
       this.markerLayer = L.layerGroup().addTo(this.map)
     }
     for (const m of this.buildMarkers(filtered)) m.addTo(this.markerLayer)
-    const b = this.dataBounds()
-    if (b) this.map.fitBounds(b, { padding:[20,20] })
   }
 
   setEditMode(enabled: boolean, onMove?: (lat: number, lng: number) => void) {

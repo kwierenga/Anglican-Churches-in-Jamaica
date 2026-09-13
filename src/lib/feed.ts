@@ -10,6 +10,23 @@ const SOURCE_HOME: Record<string, string> = {
   'Jamaica Gleaner': 'https://jamaica-gleaner.com/',
 }
 
+/**
+ * Today's date on the island, as YYYY-MM-DD. Events are Jamaican, so "upcoming"
+ * is judged by Jamaica's calendar: a UTC date turned tomorrow's events into past
+ * news from 7 pm local time. Call it at render time, not at module load, so a
+ * page left open overnight doesn't keep yesterday's split.
+ */
+export function todayInJamaica(): string {
+  return new Date().toLocaleDateString('en-CA', { timeZone: 'America/Jamaica' })
+}
+
+/** '2026-04-05' -> '5 April 2026'; '' for a missing or malformed date, never "Invalid Date". */
+export function formatFeedDate(date: string): string {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return ''
+  const d = new Date(`${date}T00:00:00`)
+  return isNaN(d.getTime()) ? '' : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
+}
+
 export interface FeedLink {
   href: string
   external: boolean

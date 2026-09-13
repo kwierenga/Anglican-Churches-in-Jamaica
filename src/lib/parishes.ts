@@ -11,9 +11,11 @@ export const PARISHES: ParishInfo[] = [
     slug: 'kingston',
     name: 'Kingston',
     region: 'South coast',
-    heroImage: 'st-andrew-1_souv07',
+    // Kingston Parish Church. This was St. Andrew's Half-Way-Tree photograph —
+    // the same image as the St. Andrew parish below.
+    heroImage: 'v1776212461/churches/kingston-parish-church-st-thomas-the-apostle-kingston-parade-king-st-kingston-1',
     blurb:
-      'The capital parish. Kingston rose from the ruins of Port Royal after the 1692 earthquake on 200 acres purchased from Sir William Beeston — Colonel Barry\u2019s Hog Crawle — and became Jamaica\u2019s official capital in 1872.',
+      'The capital parish. Kingston rose from the ruins of Port Royal after the 1692 earthquake on 200 acres purchased from Sir William Beeston — Colonel Barry’s Hog Crawle — and became Jamaica’s official capital in 1872.',
   },
   {
     slug: 'st-andrew',
@@ -21,7 +23,7 @@ export const PARISHES: ParishInfo[] = [
     region: 'South coast',
     heroImage: 'st-andrew-1_souv07',
     blurb:
-      'Originally called Liguanea, St. Andrew was one of the original 1664 parishes. St. Andrew Parish Church at Half-Way-Tree (founded 1664, current building 1700) is the oldest surviving Anglican church in Jamaica. Amalgamated with Kingston as the Corporate Area in 1923.',
+      'Originally called Liguanea, St. Andrew was one of the original 1664 parishes. St. Andrew Parish Church at Half-Way-Tree (founded 1664, current building 1700) is one of the oldest Anglican churches in Jamaica, with registers that begin in 1664. Amalgamated with Kingston as the Corporate Area in 1923.',
   },
   {
     slug: 'st-thomas',
@@ -29,7 +31,7 @@ export const PARISHES: ParishInfo[] = [
     region: 'South-east',
     heroImage: 'morant-bay-1_iipt39',
     blurb:
-      'Great sugar parish of eastern Jamaica. Christ Church Morant Bay (1865) sits beside the courthouse where Paul Bogle\u2019s Rebellion began — the most consequential civil uprising in 19th-century Jamaica and the event that ended the House of Assembly.',
+      'Great sugar parish of eastern Jamaica. Christ Church, Morant Bay, was still being built in 1865 when Paul Bogle’s Rebellion broke out at the courthouse nearby — the most consequential civil uprising in 19th-century Jamaica and the event that ended the House of Assembly. The church was consecrated in 1874.',
   },
   {
     slug: 'portland',
@@ -37,7 +39,7 @@ export const PARISHES: ParishInfo[] = [
     region: 'North-east',
     heroImage: 'port-antonio-1_axr4uq',
     blurb:
-      'Formed in 1723 from parts of St. George and St. Thomas in the East. Home to Moore Town, the main settlement of the Windward Maroons, where Nanny received a 500-acre treaty grant in 1746.',
+      'Formed in 1723 from parts of St. George and St. Thomas in the East. Home to Moore Town, the main settlement of the Windward Maroons, on the 500 acres patented to their leader Nanny in 1740.',
   },
   {
     slug: 'st-mary',
@@ -45,7 +47,7 @@ export const PARISHES: ParishInfo[] = [
     region: 'North coast',
     heroImage: 'port-maria-1_vbewjz',
     blurb:
-      'Site of Tacky\u2019s Revolt (1760), the most significant slave rebellion in the British West Indies between 1733 and the Haitian Revolution. Holy Trinity Retreat (c. 1835) is the oldest standing Anglican church in the parish.',
+      'Site of Tacky’s Revolt (1760), the most significant slave rebellion in the West Indies between the 1733 St. John insurrection and the Haitian Revolution. Holy Trinity Retreat (c. 1835) is the oldest standing Anglican church in the parish.',
   },
   {
     slug: 'st-ann',
@@ -53,7 +55,7 @@ export const PARISHES: ParishInfo[] = [
     region: 'North coast',
     heroImage: 'st-anns-bay-1_vflxsr',
     blurb:
-      'Jamaica\u2019s "Garden Parish". Cradle of the nation from its Spanish settlement at Sevilla la Nueva. Birthplace of National Hero Marcus Garvey and of Bob Marley. St. Mark\u2019s Brown\u2019s Town (1805) was founded by the Irish planter Hamilton Brown.',
+      'Jamaica’s "Garden Parish". Cradle of the nation from its Spanish settlement at Sevilla la Nueva. Birthplace of National Hero Marcus Garvey and of Bob Marley. St. Mark’s Brown’s Town (1805) was founded by the Irish planter Hamilton Brown.',
   },
   {
     slug: 'trelawny',
@@ -61,7 +63,7 @@ export const PARISHES: ParishInfo[] = [
     region: 'North coast',
     heroImage: 'falmouth-1_f1ngmy',
     blurb:
-      'Carved from St. James in 1770. Falmouth — laid out in 1769 on land donated by John Tharp — is one of the finest surviving Georgian towns in the Caribbean. St. Peter\u2019s Parish Church (1794–96) is its Anglican centrepiece.',
+      'Carved from St. James in 1770. Falmouth — laid out in 1769 on land bought from Edward Barrett — is one of the finest surviving Georgian towns in the Caribbean. St. Peter’s Parish Church (1794–96), built on land Barrett gave, is its Anglican centrepiece.',
   },
   {
     slug: 'st-james',
@@ -69,7 +71,7 @@ export const PARISHES: ParishInfo[] = [
     region: 'North coast',
     heroImage: 'montego-bay-1_j6tuwf',
     blurb:
-      'Montego Bay is Jamaica\u2019s second city. St. James Parish Church in Sam Sharpe Square stands where the 1831–32 Baptist War was led by National Hero Sam Sharpe, a Baptist deacon executed in the square in 1832.',
+      'Montego Bay is Jamaica’s second city. St. James Parish Church, begun in 1775, stands a short walk from Sam Sharpe Square, where National Hero Sam Sharpe — the Baptist deacon who led the 1831–32 Baptist War — was executed in 1832.',
   },
   {
     slug: 'hanover',
@@ -77,7 +79,7 @@ export const PARISHES: ParishInfo[] = [
     region: 'North-west',
     heroImage: 'lucea-1_ylkphu',
     blurb:
-      'Formed in 1723 from parts of both Westmoreland and St. James. Hanover Parish Church at Lucea stands opposite the harbour and Fort Charlotte. Rev. Henry Clarke founded the Westmoreland Building Society in 1874 — Jamaica\u2019s first — from Grange Hill.',
+      'Formed in 1723 from parts of both Westmoreland and St. James. Hanover Parish Church at Lucea, built in 1725, is the oldest building in the parish and stands opposite the harbour and Fort Charlotte.',
   },
   {
     slug: 'westmoreland',
@@ -85,7 +87,7 @@ export const PARISHES: ParishInfo[] = [
     region: 'West',
     heroImage: 'savannah-la-mar-1_lljfrb',
     blurb:
-      'Jamaica\u2019s westernmost parish. St. George\u2019s Savanna-la-Mar has faced repeated catastrophic hurricanes (1748, 1780, 1790, 1912). Peter Beckford\u2019s name survives at Petersfield.',
+      'Jamaica’s westernmost parish. St. George’s Savanna-la-Mar has faced repeated catastrophic hurricanes (1748, 1780, 1912). Peter Beckford’s name survives at Petersfield.',
   },
   {
     slug: 'st-elizabeth',
@@ -93,7 +95,7 @@ export const PARISHES: ParishInfo[] = [
     region: 'South-west',
     heroImage: 'black-river-2_jjvifi',
     blurb:
-      'Created as one of the original 1664 parishes. Black River was once the wealthiest town in Jamaica thanks to logwood exports. St. John\u2019s Black River is a yellow-brick landmark of the south-west coast. Hurricane Melissa (2025) struck this coast hardest.',
+      'One of Jamaica’s early parishes, recorded by 1671. Black River was once the wealthiest town in Jamaica thanks to logwood exports. St. John’s Black River is a yellow-brick landmark of the south-west coast. Hurricane Melissa (2025) struck this coast hardest.',
   },
   {
     slug: 'manchester',
@@ -101,7 +103,7 @@ export const PARISHES: ParishInfo[] = [
     region: 'Central highlands',
     heroImage: 'mandeville-1_iil8jb',
     blurb:
-      'Created in December 1814 and named for the Duke of Manchester, then Governor. Mandeville was laid out at 2,000 ft elevation as a cool-climate administrative centre. St. Mark\u2019s Mandeville\u2019s organ loft was used as a jail during the 1831–32 Baptist War.',
+      'Created in December 1814 and named for the Duke of Manchester, then Governor. Mandeville was laid out at 2,000 ft elevation as a cool-climate administrative centre. St. Mark’s Mandeville’s organ loft was used as a jail during the 1831–32 Baptist War.',
   },
   {
     slug: 'clarendon',
@@ -109,7 +111,7 @@ export const PARISHES: ParishInfo[] = [
     region: 'South-central',
     heroImage: 'may-pen-1_qnspzn',
     blurb:
-      'Absorbed the ancient parish of Vere in 1867 under Law 20. May Pen — named for Rev. William May (b. 1695) — became the parish capital in 1887. St. Peter\u2019s Alley (1671) is the third-oldest Anglican church in Jamaica.',
+      'Absorbed the ancient parish of Vere in 1867 under Law 20, which made May Pen — named for Rev. William May (b. 1695) — its chief town; the parish capital moved there from Chapelton in 1938. St. Peter’s, Alley (parish founded 1671, present church c. 1715) is the third-oldest surviving Anglican church in Jamaica.',
   },
   {
     slug: 'st-catherine',
@@ -117,7 +119,7 @@ export const PARISHES: ParishInfo[] = [
     region: 'South-central',
     heroImage: 'spanish-town-1_fdfjqi',
     blurb:
-      'Contains Spanish Town — Jamaica\u2019s capital from 1538 to 1872 — and the Cathedral of St. Jago de la Vega, the oldest Anglican cathedral site in the Western Hemisphere. Bishop Lipscomb was enthroned here as first Bishop of Jamaica on 15 February 1825.',
+      'Contains Spanish Town — Jamaica’s capital from 1534 to 1872 — and the Cathedral of St. Jago de la Vega, the oldest Anglican cathedral in the former British colonies. Bishop Lipscomb was enthroned here as first Bishop of Jamaica on 15 February 1825.',
   },
 ]
 

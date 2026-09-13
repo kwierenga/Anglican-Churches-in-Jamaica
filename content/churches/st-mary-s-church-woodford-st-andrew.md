@@ -4,7 +4,7 @@
 St. Mary's Anglican Church is a small rural church serving the community of **Woodford** in the hills of St. Andrew parish — a quiet community in the agricultural hinterland historically associated with **coffee** and provision farming.
 
 ## History
-**English conquest (1655) and St. Andrew parish (1664).** Penn and Venables's English expedition captured Jamaica from Spain in May **1655**. **St. Andrew parish was established in 1664** with a 600-acre glebe granted in 1667 by Charles II. The parish church at Half Way Tree was, until disestablishment of the Anglican Church in **1870**, the only Anglican church in the parish; it then established mission stations across the interior to reach a dispersed farming population.
+**English conquest (1655) and St. Andrew parish (1664).** Penn and Venables's English expedition captured Jamaica from Spain in May **1655**. **St. Andrew parish was established in 1664** with a 600-acre glebe granted in 1667 by Charles II. For more than a century and a half after 1664, the parish church at Half Way Tree was the only Anglican church in the parish; mission stations were later established across the interior to reach a dispersed farming population.
 
 **Port Royal, the 1692 earthquake, and the founding of Kingston (1693).** The **Great Earthquake of 7 June 1692** destroyed two-thirds of Port Royal; the new city of **Kingston** was formally established on **22 July 1692**, with the Assembly constituting Kingston as a parish in **1693**.
 

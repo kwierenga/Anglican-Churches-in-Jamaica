@@ -36,7 +36,9 @@ export function setSeo(input: SeoInput = {}) {
   const title = input.title ? `${input.title} — Anglican Churches in Jamaica` : DEFAULTS.title
   const description = input.description || DEFAULTS.description
   const image = input.image || DEFAULTS.image
-  const url = input.url || location.href
+  // The clean page URL — no query string or hash, trailing slash as on the
+  // prerendered pages — so the canonical matches whichever one a crawler sees.
+  const url = input.url || `${location.origin}${location.pathname.replace(/\/?$/, '/')}`
   const type = input.type || 'website'
 
   document.title = title

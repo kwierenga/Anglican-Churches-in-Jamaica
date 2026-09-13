@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { marked } from 'marked'
 import L from 'leaflet'
 import { useRoute, to } from '../lib/router'
@@ -15,7 +15,10 @@ let _mediaIndex: MediaIndex | null = null
 async function getMediaIndex(): Promise<MediaIndex> {
   if (_mediaIndex) return _mediaIndex
   const res = await fetch(`${import.meta.env.BASE_URL}data/build/media-index.json`)
-  _mediaIndex = res.ok ? await res.json() : {}
+  // Cache only a successful load. Caching a failure as {} left every church
+  // saying "No photograph yet" for the rest of the session.
+  if (!res.ok) return {}
+  _mediaIndex = await res.json()
   return _mediaIndex!
 }
 
@@ -32,7 +35,8 @@ let _clergyIndex: Record<string, { id: string }[]> | null = null
 async function getClergyForChurch(id: string): Promise<string[]> {
   if (!_clergyIndex) {
     const res = await fetch(`${import.meta.env.BASE_URL}data/build/clergy-index.json`)
-    _clergyIndex = res.ok ? await res.json() : {}
+    if (!res.ok) return []
+    _clergyIndex = await res.json()
   }
   return Object.entries(_clergyIndex!)
     .filter(([, mentions]) => mentions.some(m => m.id === id))
@@ -97,6 +101,11 @@ export default function ChurchDetailPage() {
   const lightboxCloseRef = useRef<HTMLButtonElement | null>(null)
   const articleRef = useRef<HTMLElement | null>(null)
 
+  // Stable across re-renders. React 19 compares this prop by object identity and
+  // rewrites innerHTML whenever it changes — an inline {__html} on every render
+  // meant opening the photo lightbox wiped the linkified narrative.
+  const articleHtml = useMemo(() => ({ __html: html }), [html])
+
   const satelliteMapRef = useCallback((el: HTMLDivElement | null) => {
     if (mapInstanceRef.current) {
       mapInstanceRef.current.remove()
@@ -156,18 +165,24 @@ export default function ChurchDetailPage() {
 
   useEffect(() => {
     if (!slug) return
+    // Set once the reader has moved on, so a slow response can't write this
+    // church's content or <title> over the page that replaced it.
+    let cancelled = false
     setLoading(true)
     Promise.all([
       fetch(`${import.meta.env.BASE_URL}content/churches/${slug}.md`).then(r => r.ok ? r.text() : ''),
       getMediaIndex(),
       getChurchGeo(slug),
     ]).then(([md, idx, churchGeo]) => {
+      if (cancelled) return
       setHtml(md ? (marked.parse(md) as string) : '<p>Church not found.</p>')
       const images = idx[slug]?.filter(m => m.type === 'image') ?? []
       setMedia(images)
       setGeo(churchGeo)
 
-      if (md && churchGeo) {
+      if (!md) {
+        setSeo({ title: 'Church not found' })
+      } else if (churchGeo) {
         const firstPara = md.split(/\n\s*\n/).find(p => !p.startsWith('#') && !p.startsWith('**') && p.trim().length > 40)
         const description = firstPara
           ? firstPara.replace(/[*_`[\]]/g, '').replace(/\s+/g, ' ').trim().slice(0, 200)
@@ -183,14 +198,16 @@ export default function ChurchDetailPage() {
         })
       }
     }).catch(() => {
-      setHtml('<p>Failed to load church details.</p>')
+      if (!cancelled) setHtml('<p>Failed to load church details.</p>')
     }).finally(() => {
-      setLoading(false)
+      if (!cancelled) setLoading(false)
     })
 
-    getClergyForChurch(slug).then(setClergy).catch(() => setClergy([]))
+    getClergyForChurch(slug)
+      .then(names => { if (!cancelled) setClergy(names) })
+      .catch(() => { if (!cancelled) setClergy([]) })
 
-    return () => { resetSeo() }
+    return () => { cancelled = true; resetSeo() }
   }, [slug])
 
   const styles = geo?.styles ?? []
@@ -202,9 +219,14 @@ export default function ChurchDetailPage() {
   )
 
   // Mark the intro/lead paragraph crimson, then auto-link parishes + clergy.
+  // This effect owns those DOM changes, so each run starts from the pristine
+  // narrative: clergy names arrive after the first pass, and re-decorating an
+  // already-linked article would link every term's second occurrence too.
+  // `loading` is a dependency because the article only mounts once it's false.
   useEffect(() => {
     const root = articleRef.current
     if (!root || !html) return
+    root.innerHTML = html
 
     // The first top-level paragraph that isn't the bold "Parish · Class · status"
     // meta line is the church's introduction — render it as a crimson lead.
@@ -220,14 +242,14 @@ export default function ChurchDetailPage() {
       ...clergy.map(name => ({ text: name, href: `${to('/clergy')}?q=${encodeURIComponent(name)}` })),
     ].sort((a, b) => b.text.length - a.text.length)
     linkifyArticle(root, terms)
-  }, [html, clergy])
+  }, [html, clergy, loading])
 
   return (
     <main className="max-w-4xl mx-auto px-4 py-10">
       <nav aria-label="Breadcrumb" className="font-body text-sm text-gray-500 mb-6 flex flex-wrap items-center gap-1.5">
         <a href={to('/')} className="text-crimson hover:text-crimson-dark">Home</a>
         <span className="text-gray-300">/</span>
-        <a href={to('/churches')} className="text-crimson hover:text-crimson-dark">Directory</a>
+        <a href={to('/churches')} className="text-crimson hover:text-crimson-dark">Churches</a>
         {geo && (
           <>
             <span className="text-gray-300">/</span>
@@ -332,7 +354,7 @@ export default function ChurchDetailPage() {
                        prose-headings:font-heading prose-headings:text-crimson
                        prose-p:font-body prose-p:text-gray-700
                        prose-a:text-crimson prose-a:underline prose-a:underline-offset-2"
-            dangerouslySetInnerHTML={{ __html: html }}
+            dangerouslySetInnerHTML={articleHtml}
           />
 
           {geo && (

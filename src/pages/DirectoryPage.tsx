@@ -3,12 +3,13 @@ import Sidebar from '../components/Sidebar'
 import MapPanel from '../components/MapPanel'
 import ChurchCard from '../components/ChurchCard'
 import Button from '../components/Button'
+import Badge from '../components/Badge'
 import { useQueryState } from '../lib/state'
 import { getCatalog, loadSearchIndex } from '../lib/search'
 import type { ChurchRow } from '../lib/schemas'
 
 export default function DirectoryPage() {
-  const [id, setId] = useQueryState('id', '')
+  const [id, setId] = useQueryState('id', '', 'push')
 
   // Track catalog in local state so the component re-renders when data loads.
   const [catalog, setCatalog] = useState<ChurchRow[]>(getCatalog())
@@ -82,9 +83,7 @@ export default function DirectoryPage() {
               <div className="font-heading font-semibold leading-tight truncate">{selected.name}</div>
               <div className="text-xs text-white/80 truncate">{selected.town ? `${selected.town}, ` : ''}{selected.parish}</div>
             </div>
-            <span className="ml-auto text-xs font-semibold px-2 py-0.5 rounded bg-white/15 text-white border border-white/30 whitespace-nowrap">
-              {selected.status}
-            </span>
+            <Badge tone="onDark" className="ml-auto">{selected.status}</Badge>
             <button
               onClick={() => setId('')}
               aria-label="Close church details"

@@ -51,7 +51,8 @@ export default function ParishPage() {
   }, [catalog, info])
 
   useEffect(() => {
-    if (!info) return
+    // Otherwise an unknown slug kept the previous page's <title>.
+    if (!info) { setSeo({ title: 'Parish not found' }); return }
     setSeo({
       title: `${info.name} parish`,
       description: info.blurb,

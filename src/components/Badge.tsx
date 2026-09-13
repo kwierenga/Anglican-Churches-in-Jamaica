@@ -12,6 +12,8 @@ import type { ReactNode } from 'react'
 export type BadgeTone =
   // church state
   | 'active' | 'inactive' | 'ruin' | 'classification'
+  // any state, on a crimson or navy band
+  | 'onDark'
   // feed state + categories
   | 'event' | 'diocese' | 'parish' | 'clergy' | 'obituary' | 'neutral'
   // data coverage
@@ -23,6 +25,8 @@ const TONES: Record<BadgeTone, string> = {
   inactive:       'bg-navy/10 text-navy/70 border border-navy/20',
   ruin:           'bg-crimson/10 text-crimson border border-crimson/30',
   classification: 'bg-crimson/10 text-crimson',
+  // The light tones above wash out on a coloured header; this one doesn't.
+  onDark:         'bg-white/15 text-white border border-white/30',
 
   // ── Feed ──────────────────────────────────────────────────────
   // "Upcoming" is a time state, not a category, so it gets the one solid

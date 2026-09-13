@@ -29,10 +29,12 @@ const template = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8')
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
+// Replacements below use functions, not strings: in a replacement string `$&`,
+// `$1` and friends are patterns, so a description containing "$" would corrupt the page.
 function setMeta(html: string, attr: 'name' | 'property', key: string, content: string): string {
   const re = new RegExp(`(<meta ${attr}="${key}"[^>]*content=")[^"]*(")`)
-  if (re.test(html)) return html.replace(re, `$1${esc(content)}$2`)
-  return html.replace('</head>', `    <meta ${attr}="${key}" content="${esc(content)}" />\n  </head>`)
+  if (re.test(html)) return html.replace(re, (_m, open: string, close: string) => `${open}${esc(content)}${close}`)
+  return html.replace('</head>', () => `    <meta ${attr}="${key}" content="${esc(content)}" />\n  </head>`)
 }
 
 interface Page {
@@ -41,7 +43,7 @@ interface Page {
   description: string
   image?: string
   type?: string
-  /** Point the canonical elsewhere — used by the retired /sources -> /about redirect. */
+  /** Point the canonical elsewhere — used by the retired /sources and the /map alias. */
   canonical?: string
   /** Keep out of the index and the sitemap (maintainer pages, redirect stubs). */
   noindex?: boolean
@@ -53,7 +55,7 @@ function render(p: Page): string {
   const canonical = p.canonical ?? url
   const image = p.image || DEFAULT_IMAGE
   let h = template
-  h = h.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`)
+  h = h.replace(/<title>[\s\S]*?<\/title>/, () => `<title>${esc(title)}</title>`)
   h = setMeta(h, 'name', 'description', p.description)
   h = setMeta(h, 'property', 'og:title', title)
   h = setMeta(h, 'property', 'og:description', p.description)
@@ -66,7 +68,7 @@ function render(p: Page): string {
     `    <meta name="twitter:title" content="${esc(title)}" />\n` +
     `    <meta name="twitter:description" content="${esc(p.description)}" />\n` +
     `    <meta name="twitter:image" content="${esc(image)}" />\n  </head>`
-  h = h.replace('</head>', inject)
+  h = h.replace('</head>', () => inject)
   return h
 }
 
@@ -91,27 +93,30 @@ function descFromMd(md: string, fallback: string): string {
 const ogImage = (url: string) => url.replace('/upload/', '/upload/w_1200,h_630,c_fill,f_auto,q_auto/')
 
 // ── Static pages ────────────────────────────────────────────────────
+// Keep titles and descriptions in step with STATIC_META in src/App.tsx.
+const DIRECTORY_DESC = 'Browse, search and filter all Anglican churches in Jamaica on an interactive map.'
+const ABOUT_DESC = 'About this project, and the principal UK and Jamaican sources drawn on in the church narratives.'
+
 const STATIC: Page[] = [
   { route: '', title: '', description: 'Explore Anglican churches across Jamaica — maps, histories, photos, and heritage information for cathedrals, churches, chapels, and ruins.' },
-  { route: 'churches/', title: 'Church Directory', description: 'Browse, search and filter all Anglican churches in Jamaica on an interactive map.' },
+  { route: 'churches/', title: 'Church Directory', description: DIRECTORY_DESC },
+  // /map is an alias of the directory the app still routes. Without its own
+  // file a hard refresh fell through to GitHub's 404 status.
+  { route: 'map/', title: 'Church Directory', noindex: true, canonical: SITE + 'churches/', description: DIRECTORY_DESC },
   { route: 'parishes/', title: 'Parishes', description: 'The fourteen civil parishes of Jamaica and their Anglican churches.' },
   { route: 'architecture/', title: 'Architecture', description: 'Browse Jamaican Anglican churches by architectural style — Georgian, Gothic Revival, vernacular Caribbean, estate chapels, and post-war modernist.' },
   { route: 'clergy/', title: 'Clergy Index', description: 'Index of clergy — bishops, archbishops, rectors, and priests — named in the church narratives.' },
   { route: 'history/', title: 'History', description: 'The history of the Anglican Church in Jamaica from 1655 to the present.' },
-  { route: 'about/', title: 'About & Sources', description: 'About this project, and the full list of UK and Jamaican sources cited in the church narratives.' },
+  { route: 'about/', title: 'About & Sources', description: ABOUT_DESC },
   { route: 'news/', title: 'News & Events', description: 'Recent news and upcoming events from the Anglican Diocese of Jamaica and the Cayman Islands.' },
   { route: 'glossary/', title: 'Glossary', description: 'Terms and vocabulary used across the site.' },
   // Retired: the bibliography lives on /about. The file stays so inbound links
-  // and the old sitemap entry resolve; the app redirects and the canonical points home.
-  {
-    route: 'sources/', title: 'About & Sources', noindex: true,
-    canonical: SITE + 'about/',
-    description: 'About this project, and the full list of UK and Jamaican sources cited in the church narratives.',
-  },
+  // and the old sitemap entry resolve; the app redirects and the canonical points to /about.
+  { route: 'sources/', title: 'About & Sources', noindex: true, canonical: SITE + 'about/', description: ABOUT_DESC },
   // Maintainer punch-list — reachable by URL, not linked and not indexed.
   {
     route: 'data/', title: 'Data Coverage', noindex: true,
-    description: 'Maintainer punch-list of what each church entry still needs — photos, fuller histories, structured facts.',
+    description: 'Maintainer punch-list of what each church entry still needs — photographs, photo credits, architectural style and structured facts.',
   },
 ]
 

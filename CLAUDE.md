@@ -27,7 +27,7 @@ Because the URLs are real, `scripts/prerender.ts` must emit a matching `dist/<ro
 ### Data Pipeline
 
 CSV files in `data/` are the source of truth:
-- `data/churches.csv` — 305 churches with id, name, parish, classification, status, coordinates
+- `data/churches.csv` — 302 churches with id, name, parish, classification, status, coordinates
 - `data/media.csv` — image/video links (Cloudinary URLs) keyed by church_id
 
 `scripts/build-data.ts` validates CSVs with Zod schemas (`src/lib/schemas.ts`) and outputs to `data/build/`:
@@ -36,13 +36,15 @@ CSV files in `data/` are the source of truth:
 - `media-index.json` — media grouped by church ID
 - `architecture-index.json` / `clergy-index.json` — derived from the narratives
 
-Church history content lives as markdown files in `content/churches/` — one per church, all 305 present.
+Church history content lives as markdown files in `content/churches/` — one per church, all 302 present.
 
-**`displayName`:** the 305 churches share only ~118 distinct dedications ("St. Paul's" ×15), so `build-data.ts` derives a `displayName` that appends the town wherever a dedication is shared. Use it anywhere a church name stands alone (search results, `<title>`, share cards, clergy index); use plain `name` only where the town is already displayed in an adjacent column. The build warns if any `displayName` is still ambiguous.
+Ids are URLs, so they are kept when a church's town or parish is corrected; an id's parish suffix is not a reliable guide to its parish — read the `parish` column.
+
+**`displayName`:** the 302 churches share only ~118 distinct dedications ("St. Paul's" ×15), so `build-data.ts` derives a `displayName` that appends the town wherever a dedication is shared (names are compared with apostrophes normalised). Use it anywhere a church name stands alone (search results, `<title>`, map tooltips, share cards, clergy index); use plain `name` only where the town is already displayed in an adjacent column. The build warns if any `displayName` is still ambiguous.
 
 ### News/Events Feed
 
-`scripts/fetch-news.ts` scrapes the Diocese (Cheerio) and Gleaner coverage (via Google News RSS, source-filtered). Items within 6 months are kept; future dates become Events, past dates become News. Existing manually-edited items in `data/feed.json` are preserved on merge, so hand-written entries survive. It also writes `data/feed-meta.json` (run timestamp + per-source health), which the News page reads to show when the feed was last checked. A GitHub Actions workflow triggers this weekly.
+`scripts/fetch-news.ts` scrapes the Diocese (Cheerio, with publish dates from its WordPress REST API) and Gleaner coverage (via Google News RSS, source-filtered). Items within 6 months are kept; undated items are dropped; future dates become Events, past dates become News, judged by Jamaica's calendar date (`todayInJamaica()` in `src/lib/feed.ts`). Existing manually-edited items in `data/feed.json` win on merge. The deploy workflow runs the scraper but never commits, so each run also carries forward the scraped items of the *deployed* feed; hand-written items come only from the repo. It also writes `data/feed-meta.json` (run timestamp + per-source health), which the News page reads to show when the feed was last checked. A GitHub Actions workflow triggers this weekly.
 
 ACNS (anglicannews.org) was a third source but is retired: the site returns 403 to non-browser clients regardless of User-Agent, and publishes no working RSS.
 

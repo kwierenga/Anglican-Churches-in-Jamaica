@@ -4,7 +4,7 @@
 St. John's Anglican Church serves **Palmers Cross**, a community on the south coastal plain of Clarendon — historically part of the old parish of Vere — and St. John's has served it for several generations.
 
 ## History
-**Founding of the parish (1664).** Clarendon parish was created in **1664**, nine years after the English seizure of Jamaica from Spain (**1655**), and named for **Sir Edward Hyde, 1st Earl of Clarendon** (1609–1674), Lord High Chancellor of England under Charles II. The original parish church was the **Church of the White Cross** at "The Cross" — Jamaica's third Anglican church. **St. Paul's Chapelton** was built as a chapel of ease in **1666** and became the parish church when the Cross Church was destroyed in **1815**.
+**Founding of the parish (1664).** Clarendon parish was created in **1664**, nine years after the English seizure of Jamaica from Spain (**1655**), and named for **Sir Edward Hyde, 1st Earl of Clarendon** (1609–1674), Lord High Chancellor of England under Charles II. The original parish church was the **Church of the White Cross** at "The Cross" — by tradition the third Anglican church founded in Jamaica. **St. Paul's Chapelton** was built as a chapel of ease in **1666** and became the parish church when the Cross Church was destroyed in **1815**.
 
 **Vere parish and the southern plain (1673–1867).** **Vere** was carved out as a separate sugar-plain parish in **1673**, taking in the southern coastal plain — including Palmers Cross. **St. Peter's Alley** (1671) was Vere's parish church, and Palmers Cross sat within Vere's economy of sugar estates worked by enslaved Africans. Vere was reabsorbed into Clarendon in **1867**, and **Law 20 of 1867** designated **May Pen** as chief town.
 

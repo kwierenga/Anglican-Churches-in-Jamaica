@@ -3,6 +3,7 @@ import type { FeatureCollection, Point } from 'geojson'
 import type { MapAdapter, ChurchFeature } from '../adapters/MapAdapter'
 import LeafletAdapter from '../adapters/LeafletAdapter'
 import { useQueryState } from '../lib/state'
+import { notifyNavigation } from '../lib/router'
 
 async function createAdapter(): Promise<MapAdapter> {
   if (import.meta.env.VITE_MAP_ADAPTER === 'arcgis') {
@@ -36,30 +37,31 @@ export default function MapPanel({ editing, onEditMove }: MapPanelProps){
   useEffect(()=>{
     let destroyed = false
     let adapterRef: MapAdapter | undefined
-    createAdapter().then(a => {
+    createAdapter().then(async a => {
       if (destroyed) { a.destroy(); return }
       adapterRef = a
-      setAdapter(a)
-      a.init(ref.current!, { onSelectChurch: (cid)=> {
+      // init can be async (ArcGIS loads its SDK first); plotting before it
+      // resolves would find no view to draw on.
+      await a.init(ref.current!, { onSelectChurch: (cid)=> {
         const p = new URLSearchParams(location.search); p.set('id', cid)
-        const hash = location.hash || ''
-        history.pushState({},'',`?${p.toString()}${hash}`); window.dispatchEvent(new PopStateEvent('popstate'))
+        // Selecting a church is a destination, so it gets a history entry.
+        history.pushState({}, '', `${location.pathname}?${p.toString()}${location.hash}`)
+        notifyNavigation()
       }})
-      fetch(`${import.meta.env.BASE_URL}data/build/churches.geo.json`).then(r=>{
-        if (!r.ok) return
-        return r.json()
-      }).then(fc=>{
-        if (!destroyed && fc) { setData(fc); a.plot(fc) }
-      }).catch(()=>{})
-    })
+      if (destroyed) return
+      setAdapter(a)
+      const r = await fetch(`${import.meta.env.BASE_URL}data/build/churches.geo.json`)
+      if (!r.ok) return
+      const fc = await r.json()
+      if (!destroyed) { setData(fc); a.plot(fc) }
+    }).catch(err => console.warn('Map failed to initialise:', err))
     return ()=>{ destroyed = true; adapterRef?.destroy() }
   },[])
 
-  useEffect(()=>{
-    if(!adapter || !data) return
-    if(parish) adapter.fitToParish(parish); else adapter.fitToAll()
-  },[parish, adapter, data])
-
+  // Filter, then frame the result, in one effect. Separately, a parish zoom ran
+  // first and the filter's own fit-to-markers immediately replaced it, so the
+  // tuned parish views never showed. While a church is selected the view stays
+  // on that church rather than jumping back out.
   useEffect(()=>{
     if(!adapter || !data) return
     adapter.setFilter(p=>{
@@ -69,7 +71,9 @@ export default function MapPanel({ editing, onEditMove }: MapPanelProps){
       const okPhoto  = needsphoto ? !(p.photos && p.photos > 0) : true
       return okParish && okClass && okStatus && okPhoto
     })
-  },[parish, klass, status, needsphoto, adapter, data])
+    if (id) return
+    if(parish) adapter.fitToParish(parish); else adapter.fitToAll()
+  },[parish, klass, status, needsphoto, id, adapter, data])
 
   // Edit mode: click map to reposition pin
   useEffect(() => {

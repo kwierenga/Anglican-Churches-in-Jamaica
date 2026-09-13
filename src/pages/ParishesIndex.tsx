@@ -27,7 +27,7 @@ export default function ParishesIndex() {
         <hr className="w-16 h-[3px] bg-gold-bright border-0 mx-auto my-4" />
         <p className="font-body text-lg text-white/80 max-w-2xl mx-auto">
           Jamaica&rsquo;s civil parishes are the framework of Anglican life on the island &mdash; each with its
-          own parish church, history, and cluster of chapels and missions.
+          own history, its principal church, and the congregations spread across its towns and hills.
         </p>
       </section>
 

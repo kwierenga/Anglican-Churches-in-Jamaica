@@ -51,15 +51,18 @@ if(errors>0){
 }
 
 // --- Display names -----------------------------------------------------------
-// The 305 churches share only ~118 distinct dedications ("St. Paul's" x15,
+// The ~300 churches share only ~118 distinct dedications ("St. Paul's" x15,
 // "St. Matthew's" x12), so a bare `name` is ambiguous everywhere it stands on
 // its own — search results, <title>, share cards, the clergy index. Disambiguate
 // only where it's needed: unique dedications stay clean, shared ones take their
 // town, and if the town still doesn't separate them the parish is appended too.
+// Compared with apostrophes normalised: rows typed with a curly ’ were counted
+// as unique, so "St. Agnes’" (Grange) and "St. Agnes'" (Priory) both stayed bare.
+const nameKey = (v: ChurchRow) => v.name.replace(/[‘’]/g, "'")
 const nameCount = new Map<string, number>()
-for (const v of valid) nameCount.set(v.name, (nameCount.get(v.name) ?? 0) + 1)
+for (const v of valid) nameCount.set(nameKey(v), (nameCount.get(nameKey(v)) ?? 0) + 1)
 
-const isShared = (v: ChurchRow) => (nameCount.get(v.name) ?? 0) > 1
+const isShared = (v: ChurchRow) => (nameCount.get(nameKey(v)) ?? 0) > 1
 const withTown = (v: ChurchRow) => (v.town ? `${v.name}, ${v.town}` : `${v.name} (${v.parish})`)
 
 const townCount = new Map<string, number>()
@@ -152,7 +155,9 @@ const STYLE_PATTERNS: Record<ArchStyle, RegExp> = {
   georgian: /\bgeorgian\b/i,
   gothic_revival: /\bgothic(?:\s+revival)?\b|\b(?:lancet|pointed\s+arch|buttress|flying\s+buttress|trefoil|quatrefoil|tracery|battlemented|crenellated)\b/i,
   vernacular: /\bvernacular\b|\blouvred\b|\bverandah\b|\btimber[-\s]?frame\b|\bshingle[d]?\s+roof\b|\bmasonry\s+(?:chapel|mission|church)\s+of\s+the\s+kind\b|\bmodest\s+masonry\s+(?:church|chapel|building)\b|\bmodest\s+(?:church|chapel)\s+of\s+the\s+kind\b|\bbuilt\s+by\s+the\s+anglican\s+diocese\s+(?:across|in)\s+rural\b|\bzinc\s+roof\b|\bgalvani[sz]ed\s+(?:roof|sheet)/i,
-  estate_chapel: /\b(?:sugar|coffee)\s+estate\s+chapel\b|\bestate\s+chapel\b|\bplantation\s+chapel\b|\bbuilt\s+(?:by|on)\s+the\s+(?:[A-Z][a-z]+\s+)?estate\b/i,
+  // `chapels?`: the only narrative that uses the term says "typical of Jamaican
+  // estate chapels", and the singular-only pattern left this style empty.
+  estate_chapel: /\b(?:sugar|coffee)\s+estate\s+chapels?\b|\bestate\s+chapels?\b|\bplantation\s+chapels?\b|\bbuilt\s+(?:by|on)\s+the\s+(?:[A-Z][a-z]+\s+)?estate\b/i,
   modernist: /\bmodernist\b|\bconcrete\b.{0,30}\b(?:post[-\s]?war|mid[-\s]?century|1950s|1960s|1970s|modern)\b|\bpost[-\s]?independence\s+concrete\b|\b(?:reinforced\s+concrete|concrete\s+block|breeze\s+block|a[-\s]?frame)\b.{0,80}\b(?:church|chapel)|\b(?:1960s|1970s|1980s)\b.{0,40}\bchurch\b/i,
 }
 
@@ -185,7 +190,7 @@ const MANUAL_STYLE_OVERRIDES: Record<string, ArchStyle[]> = {
   'hanover-parish-church-lucea-hanover': ['georgian'],
   // ~1715, "Georgian influences, quoins, castellations"
   'st-peter-s-church-alley-clarendon': ['georgian'],
-  // 1865 Nuttall-era brick parish church
+  // Brick parish church, under construction in 1865, consecrated 1874
   'christ-church-morant-bay-st-thomas': ['gothic_revival'],
   // 1814 cut stone (English ballast), castellated clock tower
   'st-george-s-buff-bay-portland': ['georgian'],
@@ -197,7 +202,7 @@ const MANUAL_STYLE_OVERRIDES: Record<string, ArchStyle[]> = {
   'st-paul-s-chapelton-clarendon': ['georgian'],                          // 1664
   'st-cyprians-august-town-st-andrew': ['georgian'],                      // 1821
   'st-andrew-parish-church-half-way-tree-st-andrew': ['georgian'],        // 1664
-  'st-james-parish-church-sam-sharpe-square-st-james': ['georgian'],      // 1774
+  'st-james-parish-church-sam-sharpe-square-st-james': ['georgian'],      // 1775
   // 1830–1880 -> Gothic Revival
   'st-john-s-sligoville-st-catherine': ['gothic_revival'],                // 1838
   'st-augustine-s-mountainside-st-elizabeth': ['gothic_revival'],         // 1838
@@ -277,8 +282,8 @@ if (fs.existsSync(CONTENT_DIR)) {
     }
     const text = fs.readFileSync(mdPath, 'utf8')
     const styles = MANUAL_STYLE_OVERRIDES[v.id] ?? extractStyles(text)
-    const isRuin = v.classification === 'ruin' || v.status === 'ruin'
-    // Estate chapel as standalone category only for classification=chapel
+    // Estate chapel only for chapels and churches: a cathedral, parish church or
+    // mission whose narrative mentions an estate isn't itself an estate chapel.
     const filteredStyles = styles.filter(s => s !== 'estate_chapel' || v.classification === 'chapel' || v.classification === 'church')
     stylesById[v.id] = filteredStyles
     const body = text.split(/^##\s+References\b/mi)[0]
@@ -289,9 +294,9 @@ if (fs.existsSync(CONTENT_DIR)) {
     sectionsById[v.id] = [...text.matchAll(/^##\s+(.+)$/gm)]
       .map(m => m[1].trim())
       .filter(t => !/^(references|recent coverage|sources)\b/i.test(t)).length
-    if (!isRuin) {
-      for (const s of filteredStyles) styleIndex[s].push(v.id)
-    }
+    // Ruins are indexed too. They used to be left out of the style lists while
+    // their church page still showed the style, linking to a list without them.
+    for (const s of filteredStyles) styleIndex[s].push(v.id)
     narrativeIndex.push({
       id: v.id, name: displayNameById[v.id] ?? v.name, parish: v.parish, classification: v.classification,
       status: v.status, town: v.town, styles: filteredStyles, clergy: extractClergy(text),
@@ -307,8 +312,8 @@ if (fs.existsSync(CONTENT_DIR)) {
       clergyIndex[name].push({ id: c.id, name: c.name, parish: c.parish })
     }
   }
-  // Keep only clergy named in 1+ narrative (all of them) but sort and drop single-mention
-  // spurious captures by requiring mention in at least one place; we already dedupe per-file.
+  // Sorted by surname. Every capture is kept, single mentions included — the only
+  // filtering is CLERGY_BLOCKLIST and trimToName in extractClergy, plus per-file dedupe.
   const clergyIndexSorted = Object.fromEntries(
     Object.entries(clergyIndex).sort(([a], [b]) => {
       // Sort by last token (surname)

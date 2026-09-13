@@ -4,7 +4,7 @@
 Holy Trinity Anglican Church served the **Spanish Town** community of St. Catherine as a second Anglican worship point alongside the **Cathedral of St. Jago de la Vega** — the parish church of St. Catherine, named the Cathedral of the Diocese in 1843.
 
 ## History
-**Spanish Villa de la Vega (1534) and English conquest (1655).** The Spanish founded **Villa de la Vega** in 1534 — Jamaica's capital from 1538 until **1872**. Penn and Venables's English expedition captured Jamaica in May **1655**. The Cathedral itself was built on the site of the Spanish Catholic church the British destroyed after the 1655 conquest; it was rebuilt in **1714** after hurricane damage in 1712, named the Cathedral of the Anglican Diocese of Jamaica in **1843**, and saw its tower added in 1817.
+**Spanish Villa de la Vega (1534) and English conquest (1655).** The Spanish founded **Villa de la Vega** in 1534 — Jamaica's capital from then until **1872**. Penn and Venables's English expedition captured Jamaica in May **1655**. The Cathedral itself was built on the site of the Spanish Catholic church the British destroyed after the 1655 conquest; it was rebuilt in **1714** after hurricane damage in 1712, named the Cathedral of the Anglican Diocese of Jamaica in **1843**, and saw its tower added in 1817.
 
 **Founding parishes.** Under English rule from 1655, **St. Catherine** was one of Jamaica's original parishes. The neighbouring early parishes of **St. John, St. Dorothy, and St. Thomas-in-the-Vale** were merged into expanded St. Catherine under **Law 20 of 1867**.
 

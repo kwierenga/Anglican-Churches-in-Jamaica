@@ -4,7 +4,7 @@
 St. Thomas-ye-Vale Anglican Church serves Bog Walk, a community in the Rio Cobre gorge on the main road between Spanish Town and the north coast of Jamaica. Confirmed at its Bog Walk Church Road location, the church is described by reviewers as a warm and welcoming congregation with a fantastic family feel. Bog Walk is a community defined by the spectacular Rio Cobre gorge that the main road passes through — one of the most dramatic landscapes on any Jamaican main road.
 
 ## History
-**Spanish Villa de la Vega (1534) and English conquest (1655).** The Spanish founded **Villa de la Vega** in 1534 — Jamaica's capital from 1538 until **1872**. Penn and Venables's English expedition captured Jamaica in May **1655**.
+**Spanish Villa de la Vega (1534) and English conquest (1655).** The Spanish founded **Villa de la Vega** in 1534 — Jamaica's capital from then until **1872**. Penn and Venables's English expedition captured Jamaica in May **1655**.
 
 **Founding parishes — including St. Thomas-in-the-Vale.** Under English rule from 1655, **St. Catherine** was one of Jamaica's original parishes. **St. Thomas-in-the-Vale** was established as a separate early parish covering the upland valley north of Spanish Town; the parish was merged into expanded St. Catherine under **Law 20 of 1867** (Governor Sir John Peter Grant's reduction from 22 to 14 parishes). Bog Walk sat in the old St. Thomas-in-the-Vale parish.
 

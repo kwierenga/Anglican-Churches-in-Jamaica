@@ -1,8 +1,8 @@
-import { lazy, Suspense, useEffect, type ReactElement } from 'react'
+import { lazy, Suspense, useEffect, useLayoutEffect, type ReactElement } from 'react'
 import { useRoute, navigate } from './lib/router'
 
-// Disable browser scroll-restoration globally so route changes always start
-// at top, regardless of how navigation happens (link click, back/forward).
+// Disable browser scroll-restoration globally; App scrolls every new route to
+// the top itself (below), however the navigation happened.
 if (typeof history !== 'undefined' && 'scrollRestoration' in history) {
   history.scrollRestoration = 'manual'
 }
@@ -24,17 +24,24 @@ const News = lazy(() => import('./pages/News'))
 const Glossary = lazy(() => import('./pages/Glossary'))
 const History = lazy(() => import('./pages/History'))
 const DataPage = lazy(() => import('./pages/DataPage'))
+const NotFound = lazy(() => import('./pages/NotFound'))
+
+// Keep in step with STATIC in scripts/prerender.ts, which writes the same
+// titles and descriptions into each page's HTML.
+const DIRECTORY_META = { title: 'Church Directory', description: 'Browse, search and filter all Anglican churches in Jamaica on an interactive map.' }
+const ABOUT_META = { title: 'About & Sources', description: 'About this project, and the principal UK and Jamaican sources drawn on in the church narratives.' }
 
 const STATIC_META: Record<string, { title?: string; description?: string }> = {
   '/': { },
-  '/churches': { title: 'Church Directory', description: 'Browse, search and filter all Anglican churches in Jamaica on an interactive map.' },
-  '/map': { title: 'Church Directory', description: 'Browse, search and filter all Anglican churches in Jamaica on an interactive map.' },
+  '/churches': DIRECTORY_META,
+  '/map': DIRECTORY_META,
   '/parishes': { title: 'Parishes', description: 'The fourteen civil parishes of Jamaica and their Anglican churches.' },
   '/history': { title: 'History', description: 'The history of the Anglican Church in Jamaica from 1655 to the present.' },
-  '/about': { title: 'About & Sources', description: 'About this project, and the full list of UK and Jamaican sources cited in the church narratives.' },
+  '/about': ABOUT_META,
+  '/sources': ABOUT_META,
   '/news': { title: 'News & Events', description: 'Recent news and upcoming events from the Anglican Diocese of Jamaica and the Cayman Islands.' },
   '/glossary': { title: 'Glossary', description: 'Terms and vocabulary used across the site.' },
-  '/data': { title: 'Data Coverage', description: 'Maintainer punch-list of what each church entry still needs — photos, fuller histories, structured facts.' },
+  '/data': { title: 'Data Coverage', description: 'Maintainer punch-list of what each church entry still needs — photographs, photo credits, architectural style and structured facts.' },
   '/architecture': { title: 'Architecture', description: 'Browse Jamaican Anglican churches by architectural style — Georgian, Gothic Revival, vernacular Caribbean, estate chapels, and post-war modernist.' },
   '/clergy': { title: 'Clergy Index', description: 'Index of clergy — bishops, archbishops, rectors, and priests — named in the church narratives.' },
 }
@@ -48,10 +55,17 @@ export default function App() {
     if (route === '/sources') navigate('/about', { replace: true })
   }, [route])
 
+  // Start each new route at the top. Without this, following a footer link
+  // opened the next page part-way down. (Church and directory pages add their
+  // own resets for content that arrives after the first paint.)
+  useLayoutEffect(() => {
+    if (!location.hash) window.scrollTo(0, 0)
+  }, [route])
+
   useEffect(() => {
     if (route.startsWith('/church/') || route.startsWith('/parish/')) return
-    const meta = STATIC_META[route] ?? {}
-    setSeo(meta)
+    // An unknown route gets an honest title, not the homepage's.
+    setSeo(STATIC_META[route] ?? { title: 'Page not found' })
   }, [route])
 
   let page: ReactElement
@@ -84,7 +98,7 @@ export default function App() {
   } else if (route === '/data') {
     page = <DataPage />
   } else {
-    page = <HomePage />
+    page = <NotFound />
   }
 
   // Directory page has its own full-screen layout, no footer

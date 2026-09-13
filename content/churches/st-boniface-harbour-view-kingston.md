@@ -1,5 +1,5 @@
 # St. Boniface, Harbour View
-**Kingston** · Church · active
+**St. Andrew** · Church · active
 
 St. Boniface Anglican Church stands on St. Thomas Main Road in Harbour View, Kingston 17, serving one of Jamaica's most distinctive post-independence communities at the eastern gateway to Kingston Harbour. The church is the main cure of a circuit that includes St. Peter's, Port Royal and the mission of St. Martin's, Bull Bay — a geographically remarkable grouping that spans modern suburbia, a historic fishing village with over three centuries of history, and a rural coastal settlement.
 

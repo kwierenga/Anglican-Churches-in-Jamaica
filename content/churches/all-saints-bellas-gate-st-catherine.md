@@ -4,7 +4,7 @@
 All Saints' Anglican Church serves **Bellas Gate**, a rural community in the interior hill country of St. Catherine parish, west of Linstead. The church is one of a network of mission stations the Diocese of Jamaica established to serve the agricultural districts of the parish in the late nineteenth century. The Bellas Gate cemetery contains a small body of inscribed memorials catalogued in the Jamaican Ancestral Records project.
 
 ## History
-**Spanish Villa de la Vega (1534) and English conquest (1655).** The Spanish founded **Villa de la Vega** in 1534 — Jamaica's capital from 1538 until **1872**. Penn and Venables's English expedition captured Jamaica in May **1655**. **Spanish Town** (St. Jago de la Vega) became the colonial capital and seat of the Anglican establishment.
+**Spanish Villa de la Vega (1534) and English conquest (1655).** The Spanish founded **Villa de la Vega** in 1534 — Jamaica's capital from then until **1872**. Penn and Venables's English expedition captured Jamaica in May **1655**. **Spanish Town** (St. Jago de la Vega) became the colonial capital and seat of the Anglican establishment.
 
 **Founding parishes.** Under English rule from 1655, **St. Catherine** was one of Jamaica's original parishes. The neighbouring early parishes of **St. John, St. Dorothy, and St. Thomas-in-the-Vale** were merged into expanded St. Catherine under **Law 20 of 1867**, when Governor Sir John Peter Grant reduced Jamaica's twenty-two parishes to fourteen.
 

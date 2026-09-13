@@ -9,11 +9,6 @@ interface ClergyMention {
 
 type ClergyIndex = Record<string, ClergyMention[]>
 
-const TITLE_ORDER = [
-  'Archbishop', 'Bishop', 'Rt. Rev', 'Very Revd', 'Archdeacon',
-  'Dean', 'Canon', 'Rev', 'Father', 'Mother', 'Sister',
-]
-
 function splitTitleAndName(entry: string): { title: string; name: string; surname: string } {
   const match = entry.match(/^((?:Rt\.?\s+Revd?|Very\s+Revd?|Revd?\.?|Rev|Canon|Dean|Bishop|Archbishop|Archdeacon|Father|Mother|Sister)\.?)\s+(.+)$/)
   if (!match) return { title: '', name: entry, surname: entry.split(/\s+/).pop() || entry }
@@ -63,7 +58,8 @@ export default function ClergyPage() {
 
   const groups = groupByInitial(entries)
   const totalUnique = Object.keys(index).length
-  const totalMentions = Object.values(index).reduce((s, a) => s + a.length, 0)
+  // Counted over what's shown, so the figure follows the search box.
+  const shownMentions = entries.reduce((s, [, mentions]) => s + mentions.length, 0)
 
   return (
     <main>
@@ -88,7 +84,7 @@ export default function ClergyPage() {
             />
             {!loading && (
               <p className="text-sm text-gray-500 font-body">
-                {entries.length} {entries.length === 1 ? 'person' : 'people'} &middot; {totalMentions} mentions
+                {entries.length} {entries.length === 1 ? 'entry' : 'entries'} &middot; {shownMentions} {shownMentions === 1 ? 'mention' : 'mentions'}
               </p>
             )}
           </div>
@@ -96,9 +92,7 @@ export default function ClergyPage() {
           {/* Alphabet jumplist */}
           {!loading && groups.length > 0 && (
             <nav aria-label="Alphabet index" className="flex flex-wrap gap-1 mb-8 text-sm">
-              {TITLE_ORDER.length > 0 && (
-                <span className="text-xs font-semibold text-gray-500 mr-2 self-center uppercase tracking-wider">Jump to</span>
-              )}
+              <span className="text-xs font-semibold text-gray-500 mr-2 self-center uppercase tracking-wider">Jump to</span>
               {groups.map(([initial]) => (
                 <button
                   key={initial}
@@ -150,7 +144,7 @@ export default function ClergyPage() {
           ))}
 
           <p className="text-xs text-gray-500 italic font-body pt-6 border-t border-gray-200">
-            The clergy index is generated at build time by scanning each church's narrative for titled names (Rev., Canon, Archdeacon, Bishop, etc.). References sections are excluded. Spelling variants (e.g. Rev / Revd) appear as separate entries.
+            The clergy index is generated at build time by scanning each church's narrative for titled names (Rev., Canon, Archdeacon, Bishop, etc.). References sections are excluded. Spelling variants (e.g. Rev / Revd) appear as separate entries, so one person can have more than one.
           </p>
         </div>
       </section>

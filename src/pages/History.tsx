@@ -18,8 +18,8 @@ export default function History() {
       <section className="bg-navy">
         <div className="max-w-site mx-auto flex flex-wrap justify-center">
           {[
-            { num: '1655', label: 'Year of British conquest' },
-            { num: '~300', label: 'Anglican churches on the island' },
+            { num: '1655', label: 'Year of English conquest' },
+            { num: '300+', label: 'Anglican churches on the island' },
             { num: '1824', label: 'Diocese of Jamaica established' },
           ].map((s, i) => (
             <div key={i} className="flex-1 min-w-[160px] text-center py-5 border-r border-white/10 last:border-r-0">
@@ -106,14 +106,14 @@ export default function History() {
             <p>
               The Anglican church buildings of this period &mdash; many of which still stand &mdash; reflect that wealth:
               cut stone construction, imported fittings, elaborate memorial tablets to planter families lining the
-              interior walls. The great parish churches built in this era &mdash; at Lucea, Falmouth, Spanish Town,
-              Black River, and elsewhere &mdash; were civic statements as much as places of worship.
+              interior walls. The great parish churches built in this era &mdash; at Half-Way-Tree, Spanish Town,
+              Lucea, Montego Bay, Falmouth, and elsewhere &mdash; were civic statements as much as places of worship.
             </p>
             <p>
-              The church at Lucea, dating from 1725 and now Jamaica's oldest surviving church building, was built
-              within two years of the parish of Hanover being constituted. Falmouth's St Peter's, completed in 1796,
-              was constructed at the height of Trelawny's sugar prosperity and remains one of the finest Georgian
-              churches in the Caribbean, complete with a clock tower that still chimes the hour.
+              The church at Lucea, dating from 1725 and now the oldest building in the parish of Hanover, was built
+              within two years of the parish being constituted. Falmouth&rsquo;s St Peter&rsquo;s, completed in 1796,
+              was constructed at the height of Trelawny&rsquo;s sugar prosperity and remains one of the finest Georgian
+              churches in the Caribbean.
             </p>
             <p>
               The Church of England in Jamaica during this period was almost entirely a church for the white colonial
@@ -215,9 +215,8 @@ export default function History() {
               The early bishops faced enormous challenges: a vast and dispersed population, inadequate church
               buildings, a climate hostile to English clergy, and the social disruptions of emancipation. The
               church's educational role became central to its mission: Anglican schools spread across the island,
-              many serving communities that had no other access to formal education. Institutions like Glenmuir
-              High School in May Pen and Rusea's High School in Lucea trace their roots directly to this Anglican
-              educational mission.
+              many serving communities that had no other access to formal education. By 1835 Bishop Lipscomb
+              reported 142 schools with 8,500 scholars across the diocese.
             </p>
             <p>
               Through the late nineteenth and early twentieth centuries, the diocese gradually shifted in character.
@@ -244,11 +243,11 @@ export default function History() {
               reinvent itself as a genuinely Jamaican church?
             </p>
             <p>
-              The answer came gradually, through Jamaican leadership. The appointment of Jamaican-born bishops,
-              the training of Jamaican clergy, and the development of liturgy and music that reflected Caribbean
-              culture rather than English convention all marked the church's transition. The Province of the West
-              Indies, established in 1883, had given the regional church a degree of autonomy within the Anglican
-              Communion.
+              The answer came gradually, through Jamaican leadership. The appointment of Jamaican-born bishops &mdash;
+              among them Percival Gibson, who founded Glenmuir High School in May Pen in 1958 &mdash; the training
+              of Jamaican clergy, and the development of liturgy and music that reflected Caribbean culture rather
+              than English convention all marked the church's transition. The Province of the West Indies,
+              established in 1883, had given the regional church a degree of autonomy within the Anglican Communion.
             </p>
             <p>
               The 1960s and 1970s were a period of profound cultural change in Jamaica, with Rastafarianism,
@@ -283,10 +282,12 @@ export default function History() {
             </p>
             <p>
               The church has also engaged, with varying degrees of openness, with its history of complicity in
-              slavery. The Church of England in Britain issued a formal apology for its role in the slave trade
-              in 2023. The Diocese of Jamaica, whose own history is inseparable from that of slavery, emancipation
-              and the long struggle for dignity and equality, continues to work out what that history means for
-              its identity, its mission, and its relationship with the Jamaican people it serves.
+              slavery. The General Synod of the Church of England formally apologised for the church&rsquo;s part
+              in the slave trade in 2006, and in 2023 the Church Commissioners published research into their own
+              historic links to transatlantic slavery and announced a fund in response. The Diocese of Jamaica, whose
+              own history is inseparable from that of slavery, emancipation and the long struggle for dignity and
+              equality, continues to work out what that history means for its identity, its mission, and its
+              relationship with the Jamaican people it serves.
             </p>
           </div>
           <blockquote className="border-l-4 border-gold pl-6 my-8 italic text-gray-600 font-body text-lg">

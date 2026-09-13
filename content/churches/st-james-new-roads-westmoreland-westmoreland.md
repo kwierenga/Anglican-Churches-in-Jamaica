@@ -1,7 +1,7 @@
 # St. James', New Roads (Westmoreland)
 **Westmoreland** · Church · active
 
-St. James' Anglican Church at New Roads is a rural mission church in Westmoreland parish. The 1900 Handbook of Jamaica records "New Road & 5 Mission Stations" as a cure under Rev. **E. D. Tinling**, and the 1891 Handbook records "New Road" with **206 registered members** under Rev. W. Heaver — establishing that the New Road circuit was a substantial pastoral district by the end of the nineteenth century. (Note: our community spelling, "New Roads," differs from the 1891/1900 Handbook spelling "New Road"; the two refer to the same place.) St. James' is now grouped within the Montego Bay Region's Westmoreland Deanery.
+St. James' Anglican Church at New Roads is a rural mission church in Westmoreland parish. The 1900 Handbook of Jamaica records "New Road & 5 Mission Stations" as a cure under Rev. **E. D. Tinling**, and the 1891 Handbook records "New Road" with **206 registered members** under Rev. W. Heaver — establishing that the New Road circuit was a substantial pastoral district by the end of the nineteenth century. The Handbooks' "New Road" is today's New Roads. St. James' is now grouped within the Montego Bay Region's Westmoreland Deanery.
 
 ## History
 **Founding of the parish (1703).** Westmoreland was officially formed in **1703** from the western portion of the older parish of St. Elizabeth, named for its position at the western part of the island. The parish capital, **Savanna-la-Mar** ("the savannah by the sea"), was founded around 1730. In **1723**, the new parish of Hanover was carved out of Westmoreland's northern section.

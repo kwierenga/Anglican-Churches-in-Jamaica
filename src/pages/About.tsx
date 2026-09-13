@@ -6,8 +6,9 @@ export default function About() {
       <h1 className="font-heading text-3xl font-bold text-crimson mb-6">About this Project</h1>
       <div className="font-body text-lg text-gray-700 leading-relaxed space-y-4">
         <p>
-          This website catalogues Anglican churches across Jamaica &mdash; from grand cathedrals built in the colonial era
-          to small mission chapels serving rural fishing villages, and even the ruins of churches long abandoned.
+          This website catalogues Anglican churches across Jamaica &mdash; from the colonial-era cathedral in Spanish Town
+          and the old parish churches to small mission chapels serving rural fishing villages, and even the ruins of
+          churches long abandoned.
           It brings together maps, photographs, short histories, and heritage information in one place.
         </p>
         <p>
@@ -19,7 +20,7 @@ export default function About() {
         <ul className="list-disc pl-6 space-y-2">
           <li><strong>Interactive map</strong> &mdash; Browse churches on a map. Click a marker to see details. Use the parish chips to filter by location.</li>
           <li><strong>Search &amp; filters</strong> &mdash; Search by name, or filter by parish, classification (cathedral, parish church, church, chapel, mission, ruin), and status.</li>
-          <li><strong>Church pages</strong> &mdash; Each church has a summary, history, architecture notes, clergy information, and notable facts, each with its own <em>References</em> section so readers can check the sources.</li>
+          <li><strong>Church pages</strong> &mdash; Each church has a summary and a history, and almost all add architecture notes, clergy information and notable facts, with a <em>References</em> section so readers can check the sources.</li>
           <li><strong>Photographs</strong> &mdash; Images are sourced from field visits and archives, hosted on Cloudinary.</li>
         </ul>
 
@@ -87,7 +88,7 @@ export default function About() {
           <li>
             <a href="http://anglicanhistory.org/wi/jm/" target="_blank" rel="noopener noreferrer" className="text-crimson hover:underline">
               Project Canterbury &mdash; Jamaica page
-            </a> &mdash; full text of A. M. Campbell&rsquo;s sermon at the consecration of Bishop Lipscombe (Lambeth Chapel, 25 July 1824);
+            </a> &mdash; full text of A. M. Campbell&rsquo;s sermon at the consecration of Bishop Lipscomb (Lambeth Chapel, 25 July 1824);
             Lipscomb&rsquo;s <em>Charge to Candidates for Holy Orders</em> in Spanish Town Cathedral (1825); and other
             nineteenth-century Jamaica pamphlets.
           </li>
