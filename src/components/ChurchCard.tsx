@@ -3,6 +3,7 @@ import { marked } from 'marked'
 import { useQueryState } from '../lib/state'
 import { buildSrcSet, responsiveSrc } from '../lib/cloudinary'
 import { contributeMailto } from '../lib/site'
+import { isMarkdown } from '../lib/content'
 import { to } from '../lib/router'
 import Button from './Button'
 import type { MediaRow } from '../lib/schemas'
@@ -47,7 +48,7 @@ export default function ChurchCard(){
     if(!id){ setPreview(null); setMedia([]); setStatus('empty'); return }
     setStatus('loading')
     Promise.all([
-      fetch(`${import.meta.env.BASE_URL}content/churches/${id}.md`).then(r=> r.ok ? r.text() : ''),
+      fetch(`${import.meta.env.BASE_URL}content/churches/${id}.md`).then(r=> isMarkdown(r) ? r.text() : ''),
       getMediaIndex()
     ]).then(([md, idx])=>{
       setMedia(idx[id]?.filter(m=>m.type==='image') ?? [])

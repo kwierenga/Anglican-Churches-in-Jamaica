@@ -7,6 +7,7 @@ import { buildSrcSet, responsiveSrc } from '../lib/cloudinary'
 import { slugifyParish, PARISHES } from '../lib/parishes'
 import { contributeMailto } from '../lib/site'
 import { linkifyArticle } from '../lib/linkify'
+import { isMarkdown } from '../lib/content'
 import Button from '../components/Button'
 import type { MediaRow } from '../lib/schemas'
 
@@ -170,7 +171,7 @@ export default function ChurchDetailPage() {
     let cancelled = false
     setLoading(true)
     Promise.all([
-      fetch(`${import.meta.env.BASE_URL}content/churches/${slug}.md`).then(r => r.ok ? r.text() : ''),
+      fetch(`${import.meta.env.BASE_URL}content/churches/${slug}.md`).then(r => isMarkdown(r) ? r.text() : ''),
       getMediaIndex(),
       getChurchGeo(slug),
     ]).then(([md, idx, churchGeo]) => {

@@ -27,7 +27,7 @@ Because the URLs are real, `scripts/prerender.ts` must emit a matching `dist/<ro
 ### Data Pipeline
 
 CSV files in `data/` are the source of truth:
-- `data/churches.csv` — 302 churches with id, name, parish, classification, status, coordinates
+- `data/churches.csv` — 299 churches with id, name, parish, classification, status, coordinates
 - `data/media.csv` — image/video links (Cloudinary URLs) keyed by church_id
 
 `scripts/build-data.ts` validates CSVs with Zod schemas (`src/lib/schemas.ts`) and outputs to `data/build/`:
@@ -36,11 +36,11 @@ CSV files in `data/` are the source of truth:
 - `media-index.json` — media grouped by church ID
 - `architecture-index.json` / `clergy-index.json` — derived from the narratives
 
-Church history content lives as markdown files in `content/churches/` — one per church, all 302 present.
+Church history content lives as markdown files in `content/churches/` — one per church, all 299 present.
 
 Ids are URLs, so they are kept when a church's town or parish is corrected; an id's parish suffix is not a reliable guide to its parish — read the `parish` column.
 
-**`displayName`:** the 302 churches share only ~118 distinct dedications ("St. Paul's" ×15), so `build-data.ts` derives a `displayName` that appends the town wherever a dedication is shared (names are compared with apostrophes normalised). Use it anywhere a church name stands alone (search results, `<title>`, map tooltips, share cards, clergy index); use plain `name` only where the town is already displayed in an adjacent column. The build warns if any `displayName` is still ambiguous.
+**`displayName`:** the 299 churches share only ~118 distinct dedications ("St. Paul's" ×15), so `build-data.ts` derives a `displayName` that appends the town wherever a dedication is shared (names are compared with apostrophes normalised). Use it anywhere a church name stands alone (search results, `<title>`, map tooltips, share cards, clergy index); use plain `name` only where the town is already displayed in an adjacent column. The build warns if any `displayName` is still ambiguous.
 
 ### News/Events Feed
 

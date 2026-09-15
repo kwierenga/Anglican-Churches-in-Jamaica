@@ -10,6 +10,11 @@
  */
 export interface LinkTerm { text: string; href: string }
 
+// Parish names double as dedications and old parish names — "St. Thomas the
+// Apostle", "St. Catherine of Alexandria", "St. Thomas-in-the-Vale", "St. Thomas
+// Mission" — and linking those to the civil parish page is wrong.
+const NOT_A_PARISH_MENTION = /^(?:\s+the\s+(?:Apostle|Evangelist|Baptist|Divine|Martyr|Great|Less|Virgin)\b|\s+of\s+[A-Z]|\s+Mission\b|\s+Magdalene\b|-in-the-)/
+
 function wordBoundedIndex(haystack: string, needle: string): number {
   let from = 0
   while (true) {
@@ -19,7 +24,8 @@ function wordBoundedIndex(haystack: string, needle: string): number {
     const after = haystack[idx + needle.length] ?? ''
     const okBefore = !/[A-Za-z0-9]/.test(before)
     const okAfter = !/[A-Za-z0-9'’]/.test(after)
-    if (okBefore && okAfter) return idx
+    const okContext = !NOT_A_PARISH_MENTION.test(haystack.slice(idx + needle.length))
+    if (okBefore && okAfter && okContext) return idx
     from = idx + needle.length
   }
 }

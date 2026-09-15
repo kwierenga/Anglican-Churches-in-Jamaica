@@ -8,7 +8,7 @@ Hanover was established on 12 November 1723 from parts of Westmoreland and St. J
 
 Emancipation came in 1834, with full freedom on 1 August 1838. By the 1860s the Anglican presence at Green Island had grown into a full parochial cure. The 1865 Jamaica Almanac records Rev. Henry Gibbes Lawson as Rector at Green Island on a salary of £340 — equal to that of the Island Curate — placing Green Island on a footing with the larger parish centres of western Jamaica. Lawson was still rector in 1870.
 
-Disestablishment in 1870 withdrew state funding from the Church of England in Jamaica and reconstituted it as a self-supporting Diocese. Green Island continued as a parochial centre through the transition. The 1891 Handbook records Rev. J. K. Collymore as clergyman at Green Island, with 306 registered members, 87 baptisms, and 10 marriages in that year — a congregation second only to Lucea among Hanover Anglican churches. By 1900 the incumbent was Rev. J. N. Somerville.
+Disestablishment in 1870 withdrew state funding from the Church of England in Jamaica and reorganised it on the voluntary principle under its own Synod. Green Island continued as a parochial centre through the transition. The 1891 Handbook records Rev. J. K. Collymore as clergyman at Green Island, with 306 registered members, 87 baptisms, and 10 marriages in that year — a congregation second only to Lucea among Hanover Anglican churches. By 1900 the incumbent was Rev. J. N. Somerville.
 
 Jamaica's independence on 6 August 1962 found Holy Trinity an established community church within the western Hanover deanery, serving a town whose economy had shifted over a century from sugar-port commerce to small-scale fishing and farming.
 

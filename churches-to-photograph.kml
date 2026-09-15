@@ -24,7 +24,7 @@
     </IconStyle>
   </Style>
     <Folder>
-      <name>Kingston metro (29)</name>
+      <name>Kingston metro (27)</name>
       <Placemark>
         <name>St. Matthew's — Allman Town</name>
         <description>St. Matthew's, Allman Town (Kingston). 1 photo — needs more. Status: active.</description>
@@ -56,16 +56,10 @@
         <Point><coordinates>-76.75621,17.97438,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>St. Cyprian’s — August Town</name>
-        <description>St. Cyprian’s, August Town (St. Andrew). 1 photo — needs more. Status: active.</description>
+        <name>St. Cyprian's — August Town</name>
+        <description>St. Cyprian's, August Town (St. Andrew). 1 photo — needs more. Status: active.</description>
         <styleUrl>#crimson</styleUrl>
         <Point><coordinates>-76.737715,17.990734,0</coordinates></Point>
-      </Placemark>
-      <Placemark>
-        <name>St. Gabriel's — Brandon Hill</name>
-        <description>St. Gabriel's, Brandon Hill (St. Andrew). No photos yet. Status: inactive.</description>
-        <styleUrl>#crimson</styleUrl>
-        <Point><coordinates>-76.8212,18.0123,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Philip's — Brandon Hill</name>
@@ -83,7 +77,7 @@
         <name>St. Peter's — Clifton</name>
         <description>St. Peter's, Clifton (St. Andrew). No photos yet. Status: active.</description>
         <styleUrl>#crimson</styleUrl>
-        <Point><coordinates>-76.7923,18.0823,0</coordinates></Point>
+        <Point><coordinates>-76.68208,18.06749,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Luke's Church — Cross Roads</name>
@@ -104,22 +98,16 @@
         <Point><coordinates>-76.81476,18.04287,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>St. Cuthbert's — Hunt's Bay</name>
-        <description>St. Cuthbert's, Hunt's Bay (St. Andrew). No photos yet. Status: inactive.</description>
-        <styleUrl>#crimson</styleUrl>
-        <Point><coordinates>-76.8512,17.9923,0</coordinates></Point>
-      </Placemark>
-      <Placemark>
         <name>St. Matthew's — Jack's Hill</name>
         <description>St. Matthew's, Jack's Hill (St. Andrew). No photos yet. Status: active.</description>
         <styleUrl>#crimson</styleUrl>
-        <Point><coordinates>-76.7712,18.0512,0</coordinates></Point>
+        <Point><coordinates>-76.75663,18.05003,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Clement's — Kencot</name>
         <description>St. Clement's, Kencot (St. Andrew). 1 photo — needs more. Status: active.</description>
         <styleUrl>#crimson</styleUrl>
-        <Point><coordinates>-76.8123,18.0023,0</coordinates></Point>
+        <Point><coordinates>-76.79698,17.99916,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Mary's Chapel — Lawrencefield</name>
@@ -131,7 +119,7 @@
         <name>St. Thomas Mission — Majesty Gardens</name>
         <description>St. Thomas Mission, Majesty Gardens (St. Andrew). No photos yet. Status: active.</description>
         <styleUrl>#crimson</styleUrl>
-        <Point><coordinates>-76.8212,17.9923,0</coordinates></Point>
+        <Point><coordinates>-76.83295,18.00023,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Mary the Virgin — Marverly</name>
@@ -143,7 +131,7 @@
         <name>St. Stephen's — Maryland</name>
         <description>St. Stephen's, Maryland (St. Andrew). No photos yet. Status: active.</description>
         <styleUrl>#crimson</styleUrl>
-        <Point><coordinates>-76.7823,18.1212,0</coordinates></Point>
+        <Point><coordinates>-76.73845,18.05576,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Michael's — Mavis Bank</name>
@@ -161,13 +149,13 @@
         <name>St. James' — Mount James</name>
         <description>St. James', Mount James (St. Andrew). 1 photo — needs more. Status: active.</description>
         <styleUrl>#crimson</styleUrl>
-        <Point><coordinates>-76.8512,18.0823,0</coordinates></Point>
+        <Point><coordinates>-76.78719,18.11426,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Martin's — Padmore</name>
         <description>St. Martin's, Padmore (St. Andrew). No photos yet. Status: active.</description>
         <styleUrl>#crimson</styleUrl>
-        <Point><coordinates>-76.8412,18.0912,0</coordinates></Point>
+        <Point><coordinates>-76.84457,18.0823,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Jude's — Stony Hill</name>
@@ -185,7 +173,7 @@
         <name>St. Bartholomew's — Tom's River</name>
         <description>St. Bartholomew's, Tom's River (St. Andrew). No photos yet. Status: active.</description>
         <styleUrl>#crimson</styleUrl>
-        <Point><coordinates>-76.7923,18.1112,0</coordinates></Point>
+        <Point><coordinates>-76.8334,18.16124,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Paul's — Tower Hill</name>
@@ -201,24 +189,18 @@
       </Placemark>
     </Folder>
     <Folder>
-      <name>Kgn↔Ocho corridor (48)</name>
+      <name>Kgn↔Ocho corridor (45)</name>
       <Placemark>
         <name>St. George's — Bartons</name>
         <description>St. George's, Bartons (St. Catherine). No photos yet. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.0912,18.0623,0</coordinates></Point>
+        <Point><coordinates>-77.13672,18.03669,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>All Saints' — Bellas Gate</name>
         <description>All Saints', Bellas Gate (St. Catherine). 1 photo — needs more. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.0712,18.0823,0</coordinates></Point>
-      </Placemark>
-      <Placemark>
-        <name>St. George's — Blackstonedge</name>
-        <description>St. George's, Blackstonedge (St. Catherine). 1 photo — needs more. Status: inactive.</description>
-        <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.0723,18.1212,0</coordinates></Point>
+        <Point><coordinates>-77.16051,18.04587,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Lawrence's — Camperdown</name>
@@ -227,22 +209,10 @@
         <Point><coordinates>-77.1584,18.22276,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>St. Paul's — Clapham</name>
-        <description>St. Paul's, Clapham (St. Catherine). No photos yet. Status: active.</description>
-        <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.07673,18.29395,0</coordinates></Point>
-      </Placemark>
-      <Placemark>
         <name>St. Barnabas' — Crescent</name>
         <description>St. Barnabas', Crescent (St. Catherine). No photos yet. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.0412,18.0234,0</coordinates></Point>
-      </Placemark>
-      <Placemark>
-        <name>St. Faith's — Faith's</name>
-        <description>St. Faith's, Faith's (St. Catherine). No photos yet. Status: active.</description>
-        <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.0823,18.1312,0</coordinates></Point>
+        <Point><coordinates>-76.98296,18.04413,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>SS Michael and George's — Freetown</name>
@@ -251,10 +221,10 @@
         <Point><coordinates>-77.14595,17.917912,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>St. Paul's — Goffe / Goba (district)</name>
-        <description>St. Paul's, Goffe / Goba (district) (St. Catherine). No photos yet. Status: inactive.</description>
+        <name>St. Paul's — Goba</name>
+        <description>St. Paul's, Goba (St. Catherine). No photos yet. Status: inactive.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.0212,18.1023,0</coordinates></Point>
+        <Point><coordinates>-76.92545,18.18479,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>All Saints' — Guy's Hill</name>
@@ -266,13 +236,13 @@
         <name>St. Mark's — Ham Walk</name>
         <description>St. Mark's, Ham Walk (St. Catherine). No photos yet. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.0512,18.0512,0</coordinates></Point>
+        <Point><coordinates>-76.95775,18.219,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Saviour's — Harewood</name>
         <description>St. Saviour's, Harewood (St. Catherine). 1 photo — needs more. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.0512,18.0923,0</coordinates></Point>
+        <Point><coordinates>-76.94687,18.18117,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Joseph's — Innswood/McCook's Pen</name>
@@ -293,12 +263,6 @@
         <Point><coordinates>-77.16023,18.09127,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>St. John's Church — Linstead</name>
-        <description>St. John's Church, Linstead (St. Catherine). No photos yet. Status: active.</description>
-        <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.03264,18.13456,0</coordinates></Point>
-      </Placemark>
-      <Placemark>
         <name>Church of the Holy Trinity — Linstead</name>
         <description>Church of the Holy Trinity, Linstead (St. Catherine). 1 photo — needs more. Status: active.</description>
         <styleUrl>#blue</styleUrl>
@@ -308,31 +272,31 @@
         <name>St. Mark's — Macca Tree</name>
         <description>St. Mark's, Macca Tree (St. Catherine). No photos yet. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.0512,18.1512,0</coordinates></Point>
+        <Point><coordinates>-77.10716,18.04424,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Andrew's — Marley Hill</name>
         <description>St. Andrew's, Marley Hill (St. Catherine). 1 photo — needs more. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-76.9512,18.1212,0</coordinates></Point>
+        <Point><coordinates>-77.13913,18.06582,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Phillip's — Morris Hall</name>
         <description>St. Phillip's, Morris Hall (St. Catherine). 1 photo — needs more. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.0512,18.0823,0</coordinates></Point>
+        <Point><coordinates>-76.93835,18.13244,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Boniface — Mount Industry</name>
         <description>St. Boniface, Mount Industry (St. Catherine). No photos yet. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-76.9412,18.0923,0</coordinates></Point>
+        <Point><coordinates>-76.9151,18.1448,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Matthew's — Mount Moreland</name>
         <description>St. Matthew's, Mount Moreland (St. Catherine). No photos yet. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-76.9923,18.0312,0</coordinates></Point>
+        <Point><coordinates>-76.93045,18.06152,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Holy Trinity — Old Harbour</name>
@@ -350,13 +314,13 @@
         <name>St. Peter's — Old Works</name>
         <description>St. Peter's, Old Works (St. Catherine). No photos yet. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-76.9712,18.0712,0</coordinates></Point>
+        <Point><coordinates>-77.10911,18.06729,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. George's — Point Hill</name>
         <description>St. George's, Point Hill (St. Catherine). 1 photo — needs more. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.0712,18.0712,0</coordinates></Point>
+        <Point><coordinates>-77.10759,18.08988,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Church of Reconciliation — Portmore</name>
@@ -366,9 +330,15 @@
       </Placemark>
       <Placemark>
         <name>Holy Trinity — Spanish Town</name>
-        <description>Holy Trinity, Spanish Town (St. Catherine). No photos yet. Status: inactive.</description>
+        <description>Holy Trinity, Spanish Town (St. Catherine). No photos yet. Status: active.</description>
         <styleUrl>#blue</styleUrl>
         <Point><coordinates>-76.9623,17.9923,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Faith's — St. Faith's</name>
+        <description>St. Faith's, St. Faith's (St. Catherine). No photos yet. Status: active.</description>
+        <styleUrl>#blue</styleUrl>
+        <Point><coordinates>-76.8911,18.12805,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Simon's — Top Hill</name>
@@ -380,7 +350,7 @@
         <name>St. Augustine's — Watermount</name>
         <description>St. Augustine's, Watermount (St. Catherine). No photos yet. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-77.0023,18.0823,0</coordinates></Point>
+        <Point><coordinates>-77.10279,18.06229,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Alban's — Albion Mountain</name>
@@ -404,13 +374,13 @@
         <name>St. Agatha's — Bromley</name>
         <description>St. Agatha's, Bromley (St. Mary). No photos yet. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-76.8823,18.2712,0</coordinates></Point>
+        <Point><coordinates>-76.83239,18.24305,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Margaret's — Clifton Lodge</name>
         <description>St. Margaret's, Clifton Lodge (St. Mary). No photos yet. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-76.9212,18.3823,0</coordinates></Point>
+        <Point><coordinates>-77.05636,18.37574,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Patrick's — Devon Pen</name>
@@ -446,13 +416,13 @@
         <name>St. Margaret's — Long Road</name>
         <description>St. Margaret's, Long Road (St. Mary). No photos yet. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-76.7712,18.2512,0</coordinates></Point>
+        <Point><coordinates>-76.75118,18.21431,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Martin's — Martin</name>
         <description>St. Martin's, Martin (St. Mary). No photos yet. Status: active.</description>
         <styleUrl>#blue</styleUrl>
-        <Point><coordinates>-76.9923,18.2623,0</coordinates></Point>
+        <Point><coordinates>-76.86616,18.29056,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Elizabeth's — Mason Hall</name>
@@ -492,18 +462,24 @@
       </Placemark>
     </Folder>
     <Folder>
-      <name>St. Ann / Ocho Rios (14)</name>
+      <name>St. Ann / Ocho Rios (16)</name>
       <Placemark>
         <name>St. Luke's — Aboukir</name>
         <description>St. Luke's, Aboukir (St. Ann). 1 photo — needs more. Status: active.</description>
         <styleUrl>#green</styleUrl>
-        <Point><coordinates>-77.3623,18.3412,0</coordinates></Point>
+        <Point><coordinates>-77.35917,18.25378,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Andrew's — Bamboo</name>
         <description>St. Andrew's, Bamboo (St. Ann). No photos yet. Status: active.</description>
         <styleUrl>#green</styleUrl>
-        <Point><coordinates>-77.3023,18.3623,0</coordinates></Point>
+        <Point><coordinates>-77.26429,18.39216,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. George's — Blackstonedge</name>
+        <description>St. George's, Blackstonedge (St. Ann). 1 photo — needs more. Status: active.</description>
+        <styleUrl>#green</styleUrl>
+        <Point><coordinates>-77.01541,18.25948,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. David's — Brittonville</name>
@@ -521,13 +497,19 @@
         <name>St. John's Mission — Chalky Hill</name>
         <description>St. John's Mission, Chalky Hill (St. Ann). No photos yet. Status: active.</description>
         <styleUrl>#green</styleUrl>
-        <Point><coordinates>-77.1412,18.3897,0</coordinates></Point>
+        <Point><coordinates>-77.1629,18.38395,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Mark's — Chester</name>
         <description>St. Mark's, Chester (St. Ann). No photos yet. Status: active.</description>
         <styleUrl>#green</styleUrl>
-        <Point><coordinates>-77.1512,18.4023,0</coordinates></Point>
+        <Point><coordinates>-77.25964,18.43765,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Paul's — Clapham</name>
+        <description>St. Paul's, Clapham (St. Ann). No photos yet. Status: active.</description>
+        <styleUrl>#green</styleUrl>
+        <Point><coordinates>-77.07673,18.29395,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Matthew's — Claremont</name>
@@ -539,7 +521,7 @@
         <name>St. James' — Gibraltar</name>
         <description>St. James', Gibraltar (St. Ann). 1 photo — needs more. Status: active.</description>
         <styleUrl>#green</styleUrl>
-        <Point><coordinates>-77.3412,18.3412,0</coordinates></Point>
+        <Point><coordinates>-77.42823,18.35419,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Francis Church — Hiattsfield</name>
@@ -579,7 +561,7 @@
       </Placemark>
     </Folder>
     <Folder>
-      <name>St. Elizabeth (14)</name>
+      <name>St. Elizabeth (13)</name>
       <Placemark>
         <name>St. Martin's — Accompong</name>
         <description>St. Martin's, Accompong (St. Elizabeth). 1 photo — needs more. Status: active.</description>
@@ -611,14 +593,8 @@
         <Point><coordinates>-77.5902,17.8868,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>St. Matthew's — Burnt Savanna</name>
-        <description>St. Matthew's, Burnt Savanna (St. Elizabeth). No photos yet. Status: active.</description>
-        <styleUrl>#purple</styleUrl>
-        <Point><coordinates>-77.755279,18.014899,0</coordinates></Point>
-      </Placemark>
-      <Placemark>
         <name>All Saints' — Newell</name>
-        <description>All Saints', Newell (St. Elizabeth). 1 photo — needs more. Status: inactive.</description>
+        <description>All Saints', Newell (St. Elizabeth). 1 photo — needs more. Status: active.</description>
         <styleUrl>#purple</styleUrl>
         <Point><coordinates>-77.747066,17.931478,0</coordinates></Point>
       </Placemark>
@@ -626,7 +602,7 @@
         <name>St. Matthew's — Orange Grove</name>
         <description>St. Matthew's, Orange Grove (St. Elizabeth). No photos yet. Status: active.</description>
         <styleUrl>#purple</styleUrl>
-        <Point><coordinates>-77.6312,17.9412,0</coordinates></Point>
+        <Point><coordinates>-77.755279,18.014899,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Holy Spirit — Pepper / Hermons</name>

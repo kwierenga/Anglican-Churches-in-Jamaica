@@ -4,15 +4,15 @@
 St. John's Anglican Church serves **Bybrook**, a small farming district in the hill country of Portland parish.
 
 ## History
-**English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland coast remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729.
+**English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland hinterland remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729.
 
-**The First Maroon War (1728–1739) and Nanny.** The **Windward Maroons** under **Quao** and **Nanny** controlled the Blue Mountains and John Crow Mountains. The **1740 treaty** granted **Nanny a 500-acre land grant** that forms the present site of **Moore Town**. **Nanny of the Maroons** became Jamaica's only female National Hero in October 1975.
+**The First Maroon War (1728–1739) and Nanny.** The **Windward Maroons** under **Quao** and **Nanny** controlled the Blue Mountains and John Crow Mountains. A 1740 land patent granted Nanny 500 acres, land that forms the present site of **Moore Town**. **Nanny of the Maroons** was declared Jamaica's only female National Hero in 1975.
 
-**Slavery and the planter church.** Sugar estates dominated the fertile coastal lowlands and river valleys; coffee thrived in the hills. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
+**Slavery and the planter church.** Sugar estates occupied the fertile coastal lowlands and river valleys; coffee thrived in the hills. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
 
-**Sam Sharpe (1831), Emancipation (1838).** During the **1831 Sam Sharpe (Christmas) Rebellion**, planters and Anglican clergy formed the **Colonial Church Union** to "wipe non-conformist preachers off the face of the earth"; **Sam Sharpe** was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica. Emancipation came in 1834, with full freedom on **1 August 1838**. **Christ Church Port Antonio** was completed around **1840** under Bishop **Christopher Lipscomb**.
+**Sam Sharpe (1831), Emancipation (1838).** In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, planters and Anglican clergy formed the **Colonial Church Union** to silence Nonconformist missionaries and destroy their chapels; **Sam Sharpe** was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica. Emancipation came in 1834, with full freedom on **1 August 1838**. **Christ Church Port Antonio** was completed around **1840** under Bishop **Christopher Lipscomb**.
 
-**Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1911**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Port Antonio market; the first shipment of **1,450 stems** reached Jersey City in **1871**, launching the international banana trade. Baker's Boston Fruit Company became **United Fruit Company in 1899**.
+**Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; the cargo of 160 bunches reached Jersey City eleven days later, launching the international banana trade. Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
 **Foundation of St. John's.** Bybrook sits in the interior hills of Portland, part of the agricultural landscape of the parish. The Anglican Diocese established St. John's as a mission station for this community, and it has grown into a regular congregation listed on the diocesan deanery roll.
 
@@ -27,7 +27,7 @@ St. John's is a masonry church of modest proportions, representative of Anglican
 Bybrook has been served within the **Portland deanery** under shared clergy arrangements. Lay leaders sustain the church's pastoral life between clerical visits.
 
 ## Notable Facts
-The dedication to **St. John** — most commonly the Evangelist (feast 27 December), occasionally the Baptist (24 June) — is among the most widespread in the Anglican tradition, carried across the diocese wherever rural congregations were established.
+The dedication to **St. John** — either the Evangelist (feast 27 December) or the Baptist (24 June) — is among the most widespread in the Anglican tradition, carried across the diocese wherever rural congregations were established.
 
 ## References
 - National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
