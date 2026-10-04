@@ -14,20 +14,20 @@ St. Bartholomew's Anglican Church serves **Tom's River**, a small residential an
 
 **1872 capital, 1907 earthquake, 1923 KSAC.** The capital moved from Spanish Town to **Kingston in 1872**. The **14 January 1907 earthquake** destroyed much of Kingston; under Nuttall's reconstruction programme, ten churches were consecrated within a single month in **January 1911**. The **Kingston and St. Andrew Corporation (KSAC)** unified the two parishes for civic administration in **1923**.
 
-**Foundation of St. Bartholomew's.** Tom's River sits in the northern hill country of St. Andrew, in the elevated terrain beyond the Stony Hill area. The Anglican Diocese established St. Bartholomew's to serve this hill community as part of its post-Emancipation rural mission expansion. The name **Tom's River** likely preserves the memory of a colonial estate owner or settler.
+**Foundation of St. Bartholomew's.** Tom's River sits in the northern hill country of St. Andrew, in the elevated terrain beyond the Stony Hill area. St. Bartholomew's serves this hill community; no foundation date has been traced, and Tom's River does not appear among the St. Andrew stations listed in the 1891 Handbook of Jamaica. The name **Tom's River** may preserve the memory of a colonial estate owner or settler.
 
-**Twentieth century and Independence.** Jamaica's independence on **6 August 1962** found St. Bartholomew's a settled hill mission.
+**Twentieth century and Independence.** Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to St. Andrew, with the Blue Mountain approaches creating significant flood and landslide risk during major storm events.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to St. Andrew, with the steep hills of northern St. Andrew creating significant flood and landslide risk during major storm events.
 
 ## Architecture
-St. Bartholomew's is a modest masonry chapel of the kind erected by the Anglican Diocese across rural St. Andrew in the late 19th and early 20th centuries. The interior position offers some shelter from coastal surge while remaining exposed to wind and heavy rainfall during major storm events.
+No documented account of St. Bartholomew's building has been found. The inland position offers some shelter from coastal surge while remaining exposed to wind and heavy rainfall during major storm events.
 
 ## Clergy
-Tom's River has been served within the **northern St. Andrew deanery circuit** under shared clergy arrangements.
+St. Bartholomew's belongs to the **Stony Hill Cure** of the St. Andrew Deanery, sharing clergy with St. Jude's, Stony Hill, and its other hill churches.
 
 ## Notable Facts
-**Bartholomew's** feast day (**24 August**) falls in the height of the Atlantic hurricane season. Tom's River's hill position means direct surge is not a primary risk, but the heavy orographic rainfall of the Blue Mountain approaches creates significant flood and landslide risk during major hurricane events.
+**Bartholomew's** feast day (**24 August**) falls in the height of the Atlantic hurricane season. Tom's River's hill position means direct surge is not a primary risk, but the heavy rainfall of the northern St. Andrew hills creates significant flood and landslide risk during major hurricane events.
 
 ## References
 - National Library of Jamaica — The History of Kingston and St. Andrew: [nlj.gov.jm](https://nlj.gov.jm/)

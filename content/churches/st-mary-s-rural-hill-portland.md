@@ -14,17 +14,17 @@ St. Mary's Anglican Church serves **Rural Hill**, a small community in the inter
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
-**Foundation of St. Mary's.** Rural Hill developed as a small farming settlement in the interior hills of Portland, part of the agricultural landscape that extended inland from the banana-producing coastal plain. The Anglican Diocese established St. Mary's as a mission chapel to serve the Rural Hill community, dedicated to the Virgin Mary and thus carrying the same dedication as the adjacent parish to the west.
+**Foundation of St. Mary's.** Rural Hill developed as a small farming settlement in the interior hills of Portland, part of the agricultural landscape that extended inland from the banana-producing coastal plain. Rural Hill had its own Anglican clergyman by **1865**, when the Rev. Charles F. Gray was Island Stipendiary Curate there (the district was then counted in St. Thomas-in-the-East); in 1891 and 1900 it was served with Manchioneal and Boston by the Rev. C. C. Douce. The dedication to the Virgin Mary is shared with the neighbouring parish of St. Mary.
 
-**Twentieth century and Independence.** **Hurricane Gilbert (1988)** caused serious landslide damage across Portland's interior. The **1903 hurricane** had earlier damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio. Jamaica's independence on **6 August 1962** found St. Mary's a settled rural mission.
+**Twentieth century and Independence.** **Hurricane Gilbert (1988)** caused serious landslide damage across Portland's interior. The **1903 hurricane** had earlier damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought heavy rain and wind to Portland; the Rural Hill community and congregation were in the affected zone.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay well east of the storm's track across western and central Jamaica.
 
 ## Architecture
-St. Mary's is a small masonry chapel in the interior hills of Portland, set in the Rural Hill farming community. The church's elevated position gives it some natural protection from coastal surge while exposing it to the heavy orographic rainfall that characterises Portland's interior — one of the wettest parishes in Jamaica. The area's hilly terrain creates landslide and road-closure risk during major storm events.
+St. Mary's stands in the interior hills of Portland, in the Rural Hill farming community; no published description of the building has been found. The hill setting is exposed to the heavy orographic rainfall that characterises Portland's interior — one of the wettest parishes in Jamaica. The area's hilly terrain creates landslide and road-closure risk during major storm events.
 
 ## Clergy
-Rural Hill has been served within the **Portland deanery** under shared clergy arrangements. The interior location means the church depends on lay leaders for its regular pastoral life between clerical visits.
+Rural Hill is served within the **Portland deanery** under shared clergy arrangements, as it has been since at least 1891, when it shared a priest with Manchioneal and Boston.
 
 ## Notable Facts
 **Portland** is consistently recorded as one of the wettest parishes in Jamaica, with the Blue Mountains and John Crow Mountains generating extraordinary annual rainfall totals in the interior. Rural Hill sits in this high-rainfall landscape. The dedication to **St. Mary the Virgin** is shared with Jamaica's neighbouring **St. Mary parish** and with the Rose Hill chapel elsewhere in the Portland interior.

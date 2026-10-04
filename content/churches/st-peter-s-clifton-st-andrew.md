@@ -12,17 +12,17 @@ St. Peter's Anglican Church serves **Clifton**, a small district in the eastern 
 
 **1872 capital, 1907 earthquake, 1923 KSAC.** The capital moved from Spanish Town to **Kingston in 1872**. The **14 January 1907 earthquake** destroyed much of Kingston; under Nuttall's reconstruction programme, ten churches were consecrated within a single month in **January 1911**. The **Kingston and St. Andrew Corporation (KSAC)** unified the two parishes for civic administration in **1923**.
 
-**Foundation of St. Peter's.** Clifton sits in the eastern hill country of St. Andrew, in the residential and agricultural landscape that extends from the suburban fringe toward the Blue Mountain foothills. The Anglican Diocese established St. Peter's as part of its ministry network in eastern St. Andrew, dedicated to the prince of the apostles.
+**Foundation of St. Peter's.** Clifton sits in the eastern hill country of St. Andrew, in the residential and agricultural landscape that extends from the suburban fringe toward the Blue Mountain foothills. St. Peter's was already a substantial congregation by 1891, when the *Handbook of Jamaica* lists Clifton with its own clergyman, the Rev. W. B. Magnan; in 1900 the Rev. T. P. George served Clifton together with Mavis Bank.
 
-**Twentieth century and Independence.** Jamaica's independence on **6 August 1962** found St. Peter's a settled hillside mission.
+**Twentieth century and Independence.** Jamaica became independent on **6 August 1962**.
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to St. Andrew.
 
 ## Architecture
-St. Peter's is a modest masonry chapel of the kind erected by the Anglican Diocese across rural St. Andrew in the late 19th and early 20th centuries. The interior position offers some shelter from coastal surge while remaining exposed to wind and heavy rainfall during major storm events.
+St. Peter's is a hill-country church; no description of its building has been found in the sources reviewed. The inland position offers some shelter from coastal surge while remaining exposed to wind and heavy rainfall during major storm events.
 
 ## Clergy
-Clifton has been served within the **eastern St. Andrew deanery circuit** under shared clergy arrangements.
+Clifton is served within the **Kingston Region's St. Andrew Deanery**, historically sharing its clergy with Mavis Bank.
 
 ## Notable Facts
 The eastern hill country of St. Andrew forms the transition zone between the urban metropolitan area and the rural Blue Mountain communities. The dedication to **St. Peter the apostle** (feast day **29 June** with St. Paul) — chief of the twelve, traditionally the first bishop of Rome — is one of the most common Anglican dedications.

@@ -4,7 +4,7 @@
 All Saints' Anglican Church serves **The Abbey** (listed by the diocese simply as "Abbey"), a district of St. Thomas parish in the cure served from Holy Trinity, Trinityville; its exact location has not been confirmed in the sources reviewed. The unusual community name may preserve a connection to a colonial estate. The dedication to **All Saints** (feast day **1 November**) is one of the most universal in the Anglican calendar.
 
 ## History
-**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes. The parish was originally **"St. Thomas-in-the-East"** to distinguish it from St. Thomas-in-the-Vale (now part of St. Catherine), and absorbed the old parish of **St. David** under the 1867 reorganisation. The first rector was appointed in **1666**.
+**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes. The parish was originally **"St. Thomas-in-the-East"** to distinguish it from St. Thomas-in-the-Vale (now part of St. Catherine), and absorbed the old parish of **St. David** under the 1867 reorganisation. Its first minister, a Mr. Nicholas, was assigned by the Council in **1664**; he settled at Port Morant and had died by that October.
 
 **Sugar economy and slavery.** St. Thomas was one of Jamaica's great sugar parishes. Large estates — Stokes Hall, Golden Grove, Albion, Holland — dominated the landscape, worked by enslaved Africans throughout the colonial period. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
 

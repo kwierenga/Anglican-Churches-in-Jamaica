@@ -1,7 +1,7 @@
 # St. Paul's, Tower Hill
 **St. Andrew** · Church · active
 
-St. Paul's Anglican Church serves **Tower Hill**, a residential community in southern St. Andrew in the urban residential zone between Half-Way-Tree and the Kingston waterfront.
+St. Paul's Anglican Church serves **Tower Hill**, a residential community in south-western St. Andrew, in the urban districts west of Kingston.
 
 ## History
 **English conquest (1655) and St. Andrew parish (1664).** Penn and Venables's English expedition captured Jamaica from Spain in May **1655**. **St. Andrew parish was established in 1664**; its rectory later received a 600-acre glebe.
@@ -12,17 +12,17 @@ St. Paul's Anglican Church serves **Tower Hill**, a residential community in sou
 
 **1872 capital, 1907 earthquake, 1923 KSAC.** The capital moved from Spanish Town to **Kingston in 1872**. The **14 January 1907 earthquake** destroyed much of Kingston; under Nuttall's reconstruction programme, ten churches were consecrated within a single month in **January 1911**. The **Kingston and St. Andrew Corporation (KSAC)** unified the two parishes for civic administration in **1923**.
 
-**Foundation of St. Paul's.** Tower Hill developed as a residential neighbourhood in the urban expansion of St. Andrew toward the south, part of the broader metropolitan growth of Kingston and its environs. The Anglican Diocese established St. Paul's to serve this community, providing a local place of Anglican worship in the southern urban zone of the parish.
+**Foundation of St. Paul's.** Tower Hill developed as a residential neighbourhood in the urban expansion of St. Andrew toward the south, part of the broader metropolitan growth of Kingston and its environs. St. Paul's serves this community; no foundation date has been traced, but a "Tower Hill Mission" was being served by a supplementary minister from 1977.
 
-**Twentieth century and Independence.** Jamaica's independence on **6 August 1962** found St. Paul's a settled urban mission.
+**Twentieth century and Independence.** Jamaica became independent on **6 August 1962**.
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to Kingston.
 
 ## Architecture
-St. Paul's is a modest masonry chapel of the kind erected by the Anglican Diocese across the urban districts of St. Andrew. The structure is functional rather than ornate — a simple rectangular nave, a modest entrance, and a small churchyard — suited to an urban congregation of modest means.
+No documented account of St. Paul's building has been found.
 
 ## Clergy
-Tower Hill has been served within the **southern St. Andrew deanery circuit** under shared clergy arrangements.
+St. Paul's belongs to the cure of **St. Mary the Virgin, Marverly**, in the St. Andrew Deanery, together with the Church of the Resurrection, Duhaney Park.
 
 ## Notable Facts
 **St. Paul's** dedication connects this urban community church to one of the most celebrated figures in Christian history — the apostle whose letters form a substantial portion of the New Testament and whose missionary journeys established Christian communities across the Mediterranean world (feast days **25 January** for the Conversion and **29 June** with St. Peter).

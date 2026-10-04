@@ -14,17 +14,17 @@ St. Mark's Anglican Church serves **Boston**, a community on the north coast of 
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; the cargo of 160 bunches reached Jersey City eleven days later, launching the international banana trade. Baker's Boston Fruit Company became **United Fruit Company in 1899**, and Boston Bay was part of the banana-growing district that made Portland prosperous.
 
-**Foundation of St. Mark's.** The Anglican Diocese established St. Mark's as part of its coastal mission network, serving the fishing and farming families of the Boston community. The community developed its own culinary tradition — jerk pork pit-smoked and sold roadside — that eventually brought Boston Bay international recognition.
+**Foundation of St. Mark's.** St. Mark's was established to serve Boston and Priestman's Bay; no record of its foundation date has been found, but by **1878** it was served by the **Rev. D. K. Moodie**, curate of St. Mark's, and in 1891 the *Handbook of Jamaica* lists Boston with 271 registered members under **C. C. Douce**, who also served Manchioneal and Rural Hill. The community developed its own culinary tradition — jerk pork pit-smoked and sold roadside — that eventually brought Boston Bay international recognition.
 
-**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio; **Errol Flynn** owned Navy Island from the 1940s. Jamaica's independence on **6 August 1962** found St. Mark's a settled coastal mission.
+**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio; **Errol Flynn** owned Navy Island from the 1940s. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. **Hurricane Ivan (2004)** had earlier struck the Portland coast severely; Melissa tracked along the north coast and Boston Bay was in the storm's direct path, making St. Mark's coastal position vulnerable to surge damage.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay far to the east of the landfall, but the storm's rains brought flooding and landslides to the parish.
 
 ## Architecture
-St. Mark's is a coastal church on the Portland north coast, confirmed by Google Places at Boston Bay on the coastal road. The beach and coastal position creates storm surge exposure during hurricane passages, and the steep hills immediately behind the coastal strip create compound risk from landslides during heavy rainfall.
+No detailed description of the building has been found. St. Mark's stands near Boston Bay on the coastal road; its churchyard holds burials going back to the nineteenth century. The beach and coastal position creates storm surge exposure during hurricane passages, and the steep hills immediately behind the coastal strip create compound risk from landslides during heavy rainfall.
 
 ## Clergy
-Boston has been served within the **Portland deanery circuit**. The coastal community maintains an active congregation through the local fishing and farming families.
+St. Mark's is in the **Portland deanery** of the Diocese's **Kingston Region**, one of the churches in the cure of **St. Mary's, Rural Hill**, with Manchioneal, Sherwood Forest and Windsor Forest — a grouping that echoes 1891, when one clergyman served Manchioneal, Rural Hill and Boston.
 
 ## Notable Facts
 **Boston Bay's** claim to be the home of Jamaican jerk cooking gives this small community an outsized international reputation. The **jerk pits at Boston Bay** are a major attraction for visitors driving the coastal road through Portland. The dedication to **St. Mark** — the Evangelist (feast day **25 April**) — is shared with the Manchester parish church at Mandeville.

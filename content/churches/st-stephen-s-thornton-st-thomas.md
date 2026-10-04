@@ -4,7 +4,7 @@
 St. Stephen's Anglican Church serves **Thornton**, a small community in the hills about eight kilometres north of Morant Bay, in St. Thomas parish. The dedication to **St. Stephen the Deacon**, the first Christian martyr (feast day **26 December**), is found in several Jamaican Anglican churches.
 
 ## History
-**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with the first rector appointed in **1666**.
+**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with its first minister, a Mr. Nicholas, assigned by the Council in **1664** (he settled at Port Morant and had died by that October).
 
 **Sugar economy and slavery.** St. Thomas was one of Jamaica's great sugar parishes — but the northern interior near the Blue Mountains had a distinct agricultural character. **Coffee growing** has historically been important in the Blue Mountain foothills of St. Thomas. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
 

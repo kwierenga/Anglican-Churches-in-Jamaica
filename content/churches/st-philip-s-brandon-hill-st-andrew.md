@@ -12,14 +12,14 @@ St. Philip's Anglican Church serves **Brandon Hill**, an upland community in the
 
 **1872 capital, 1907 earthquake, 1923 KSAC.** The capital moved from Spanish Town to **Kingston in 1872**. The **14 January 1907 earthquake** destroyed much of Kingston; under Nuttall's reconstruction programme, ten churches were consecrated within a single month in **January 1911**. The **Kingston and St. Andrew Corporation (KSAC)** unified the two parishes for civic administration in **1923**.
 
-**Foundation of St. Philip's.** After disestablishment, the Diocese was organised under its own canons and resources and could expand its mission network through deanery and cure structures. Mission chapels and cures grew up across the parish's rural districts to serve communities that had previously had to travel to the parish church for ministry. St. Philip's at Brandon Hill belongs to that wider rural extension.
+**Foundation of St. Philip's.** After disestablishment, the Diocese was organised under its own canons and resources and could expand its mission network through deanery and cure structures. Mission chapels and cures grew up across the parish's rural districts to serve communities that had previously had to travel to the parish church for ministry. St. Philip's at Brandon Hill belongs to that wider rural extension: the 1891 *Handbook of Jamaica* already lists a congregation at Brandon Hill, served together with Mount James by the Rev. J. Campbell, and the 1900 Handbook again pairs Mount James and Brandon Hill.
 
-**Twentieth century and Independence.** Jamaica's independence on **6 August 1962** found St. Philip's a settled hill mission.
+**Twentieth century and Independence.** Jamaica became independent on **6 August 1962**.
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to St. Andrew.
 
 ## Architecture
-St. Philip's is a small rural masonry chapel of the kind erected by the Diocese for mission stations across the St. Andrew uplands. The hill-country position creates wind exposure during storm passages.
+St. Philip's is a small rural church; no description of its building has been found in the sources reviewed. The hill-country position creates wind exposure during storm passages.
 
 ## Clergy
 St. Philip's Brandon Hill is served within the **Kingston Region's St. Andrew Deanery**.

@@ -1,7 +1,7 @@
 # St. Michael's, Fruitful Vale
 **Portland** · Church · active
 
-St. Michael's Anglican Church serves **Fruitful Vale**, a community in the interior of Portland parish. The descriptive name reflects the genuine agricultural productivity of Portland's high-rainfall interior valleys.
+St. Michael's Anglican Church serves **Fruitful Vale**, a community in the interior of Portland parish. The descriptive name presumably reflects the genuine agricultural productivity of Portland's high-rainfall interior valleys.
 
 ## History
 **English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland hinterland remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729.
@@ -14,20 +14,20 @@ St. Michael's Anglican Church serves **Fruitful Vale**, a community in the inter
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
-**Foundation of St. Michael's.** Fruitful Vale sits in an interior valley of Portland, in the agricultural landscape south-east of Port Antonio. The name reflects the valley's genuine agricultural productivity — Portland's interior valleys receive extraordinarily high rainfall and support dense tropical vegetation and farming. The Anglican Diocese established St. Michael's as a mission chapel for the Fruitful Vale community.
+**Foundation of St. Michael's.** Fruitful Vale sits in an interior valley of Portland, in the Swift River valley south-west of Port Antonio. In 1853 Fruitful Vale was one of four Portland properties licensed to the Rio Grande Copper Mine Company. The name presumably reflects the valley's genuine agricultural productivity — Portland's interior valleys receive extraordinarily high rainfall and support dense tropical vegetation and farming. St. Michael's is a mission serving the Fruitful Vale community; no record of its foundation date has been found, though an Anglican elementary school was recorded at Fruitful Vale in 1889.
 
-**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio. Jamaica's independence on **6 August 1962** found St. Michael's a settled rural mission.
+**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought extraordinary rainfall to Portland's interior; valley communities like Fruitful Vale were particularly vulnerable to flooding.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay far to the east of the landfall, but the storm's rains brought flooding and landslides to the parish.
 
 ## Architecture
-St. Michael's is a modest masonry chapel of the kind erected by the Anglican Diocese across rural Portland in the late 19th and early 20th centuries. The structure is functional rather than ornate — a simple rectangular nave, a modest entrance, and a small churchyard — suited to a rural congregation of modest means. The elevated terrain channels wind during storm passages and makes good drainage essential to the building's longevity.
+No detailed description of the building has been found.
 
 ## Clergy
-Fruitful Vale has been served within the **Portland deanery** under shared clergy arrangements. The interior valley location means the church depends on lay leaders for regular pastoral care.
+Fruitful Vale is served within the **Portland deanery** of the Diocese's **Kingston Region**.
 
 ## Notable Facts
-Portland's interior valleys are among the most fertile and rain-rich environments in Jamaica, with annual rainfall totals that can exceed **5,000mm** in parts of the Blue Mountain and John Crow Mountain catchments. **Fruitful Vale's** name reflects the genuine agricultural richness of such valleys. The dedication to **St. Michael the Archangel** — leader of the heavenly host, commemorated at **Michaelmas on 29 September** — is a common Anglican choice for hilltop or elevated sites.
+Portland's interior valleys are among the most fertile and rain-rich environments in Jamaica, with annual rainfall totals that can exceed **5,000mm** in parts of the Blue Mountain and John Crow Mountain catchments. **Fruitful Vale's** name reflects the genuine agricultural richness of such valleys. The dedication to **St. Michael the Archangel** — leader of the heavenly host, commemorated at **Michaelmas on 29 September** — is traditionally associated with hilltop or elevated sites.
 
 ## References
 - National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)

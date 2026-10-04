@@ -1,7 +1,7 @@
 # St. Mary's, Rose Hill
 **Portland** · Church · active
 
-St. Mary's Anglican Church serves **Rose Hill**, a community in the rural interior of Portland parish. The chapel is one of a network of small mission stations the Diocese of Jamaica established across the Portland interior in the late nineteenth century to serve the parish's small-farming and banana-economy population.
+St. Mary's Anglican Church serves **Rose Hill**, a community in the rural interior of Portland parish. It is one of a number of small Anglican worship points across the Portland interior serving the parish's farming communities.
 
 ## History
 **English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland hinterland remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729.
@@ -14,23 +14,23 @@ St. Mary's Anglican Church serves **Rose Hill**, a community in the rural interi
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. The parish's economy was transformed after **1870**, when the American **Captain Lorenzo Dow Baker** shipped a first cargo of 160 bunches of Jamaican bananas to Jersey City, beginning a banana boom that defined Portland's late-nineteenth- and early-twentieth-century economy. Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
-**Foundation of St. Mary's Rose Hill.** The dispersed banana workforce settled across the parish's hill country, and the Diocese of Jamaica responded by extending its mission network into the interior — chapels at Comfort Castle, Sherwood Forest, Birnamwood, **Rose Hill**, Maidstone, and other small districts each grew up to serve the surrounding communities. No substantive foundational date or architectural history for St. Mary's Rose Hill has been identified in the public heritage sources reviewed.
+**Foundation of St. Mary's Rose Hill.** Small Anglican chapels grew up across the parish's hill country — at Comfort Castle, Sherwood Forest, Birnamwood, **Rose Hill**, Maidstone and other districts — to serve the surrounding communities. No substantive foundational date or architectural history for St. Mary's Rose Hill has been identified in the public heritage sources reviewed.
 
-**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio; **Errol Flynn** owned Navy Island from the 1940s. Jamaica's independence on **6 August 1962** found St. Mary's a settled rural mission.
+**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio; **Errol Flynn** owned Navy Island from the 1940s. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought heavy rain to Portland's interior; the Rose Hill community was in the affected zone.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay well east of the storm's track across western and central Jamaica.
 
 ## Architecture
-St. Mary's is a small rural masonry chapel of the kind erected by the Diocese for mission stations across rural Portland. The interior position offers some shelter from coastal storm surge, but the heavy rainfall typical of Portland's interior makes drainage and roof maintenance significant ongoing concerns.
+No published description of St. Mary's building has been found. The interior position offers some shelter from coastal storm surge, but the heavy rainfall typical of Portland's interior makes drainage and roof maintenance significant ongoing concerns.
 
 ## Clergy
-St. Mary's Rose Hill is served within the **Eastern Jamaica Region's Portland Deanery**, grouped with the cure churches and missions of the Portland Anglican network.
+St. Mary's Rose Hill is served within the **Portland deanery** of the diocese's **Kingston Region**, grouped with the cure churches and missions of the Portland Anglican network.
 
 ## Notable Facts
 The dedication to **St. Mary the Virgin** — mother of Jesus, commemorated on multiple feast days in the Anglican calendar including the **Annunciation (25 March)** and the **Assumption / "Falling Asleep" (15 August)** — is a common Anglican dedication. (St. Mary the Virgin gives her name to Jamaica's neighbouring **St. Mary parish**.)
 
 ## References
-- Diocese of Jamaica & The Cayman Islands — Eastern Jamaica Region directory: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=632)
+- Diocese of Jamaica & The Cayman Islands — Kingston Region directory: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=632)
 - Jamaica National Heritage Trust — Portland Parish heritage sites: [jnht.com](http://www.jnht.com/portland.php)
 - Parish Histories of Jamaica Project — *The History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/wp-content/uploads/2019/08/The-History-of-Portland.pdf)
 - Wikipedia — Portland Parish: [en.wikipedia.org](https://en.wikipedia.org/wiki/Portland_Parish)

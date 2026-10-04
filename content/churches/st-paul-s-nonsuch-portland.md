@@ -14,20 +14,20 @@ St. Paul's Anglican Church serves the **Nonsuch** area of Portland, a community 
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
-**Foundation of St. Paul's Nonsuch.** The Nonsuch district of Portland lies in the interior hill country inland from the east Portland coast, in a landscape of karst limestone, small farms, and limited road access. The Anglican Diocese established St. Paul's as a mission chapel for the Nonsuch community, serving the local farming families in the post-Emancipation period. The presence of both a ruined chapel (St. Peter's) and an active church (St. Paul's) at Nonsuch suggests the community sustained Anglican worship across multiple sites and periods.
+**Foundation of St. Paul's Nonsuch.** The Nonsuch district of Portland lies in the interior hill country inland from the east Portland coast, in a landscape of karst limestone, small farms, and limited road access. St. Paul's serves the Nonsuch community as a mission church; its founding date is not recorded in the sources reviewed. The presence of both a ruined chapel (St. Peter's) and an active church (St. Paul's) at Nonsuch suggests the community sustained Anglican worship across multiple sites and periods.
 
-**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio. Jamaica's independence on **6 August 1962** found St. Paul's a settled mission.
+**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought serious wind and rain impacts to eastern Portland; the Nonsuch community was in the affected zone.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay well east of the storm's track across western and central Jamaica.
 
 ## Architecture
-St. Paul's is a small masonry chapel in the limestone karst landscape of interior eastern Portland. The building is set in a community with difficult access — Nonsuch sits in the hill country away from the main coastal road — and the church's construction reflects the practical requirements of a rural interior chapel in this terrain. The karst landscape creates distinctive local conditions, including sink holes and cave systems, that shape the physical environment of the church.
+St. Paul's stands in the limestone karst landscape of interior eastern Portland, in hill country away from the main coastal road. No published description of the building has been found. The karst landscape creates distinctive local conditions, including sink holes and cave systems, that shape the physical environment of the church.
 
 ## Clergy
-Nonsuch has been served within the **Portland deanery** under shared clergy arrangements. The interior location likely means the church depends significantly on lay leaders for its regular pastoral life.
+Nonsuch has been served within the **Portland deanery** under shared clergy arrangements. 
 
 ## Notable Facts
-**Nonsuch** is notable for the **Nonsuch Caves**, a heritage tourism site developed in the limestone cave system of the area. The co-existence of Anglican church ruins and an active church at the same location speaks to the continuity of community worship in Nonsuch across more than a century. The dedication to **St. Paul** — the Apostle to the Gentiles, whose feast day is **29 June** — is shared with the parish church of upper Clarendon at Chapelton.
+**Nonsuch** is notable for the **Nonsuch Caves**, a heritage tourism site developed in the limestone cave system of the area. The co-existence of Anglican church ruins and an active church at the same location suggests the community has had more than one Anglican worship point. The dedication to **St. Paul** — the Apostle to the Gentiles, whose feast day is **29 June** — is shared with St. Paul's, Chapelton, in Clarendon, among others.
 
 ## References
 - National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)

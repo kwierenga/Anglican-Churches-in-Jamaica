@@ -4,7 +4,7 @@
 St. Barnabas' Anglican Church serves **Port Morant**, a coastal community in eastern St. Thomas parish. Port Morant was historically one of the main shipping ports of eastern St. Thomas, with a natural harbour that served the sugar estates of the **Plantain Garden River valley**.
 
 ## History
-**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with the first rector appointed in **1666**.
+**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with its first minister, a Mr. Nicholas, assigned by the Council in **1664** (he settled at Port Morant and had died by that October).
 
 **Sugar economy and slavery.** Port Morant, where the first English settlers under Luke Stokes landed in 1656, developed as an important export port for eastern St. Thomas, serving the sugar estates of the Plantain Garden River valley. Great estates — **Stokes Hall, Golden Grove, Albion, Holland** — dominated the landscape, worked by enslaved Africans throughout the colonial period. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds. In **1793**, after first calling at Port Royal, **Captain Bligh** landed the last of his **breadfruit plants** from **Tahiti** at Port Morant, from where they were carried six miles overland to the Bath botanic garden; this was his second breadfruit voyage, in HMS *Providence*, after the famous Mutiny on the Bounty. The breadfruit was introduced to Jamaica as a food source for the enslaved population.
 

@@ -5,7 +5,7 @@ import { uniqueValues } from '../lib/utils'
 import { loadSearchIndex, getCatalog } from '../lib/search'
 import { parishColor } from '../lib/parishes'
 import Button from './Button'
-import Badge, { statusTone } from './Badge'
+import Badge, { statusTone, CONDITION_LABEL } from './Badge'
 import type { ChurchRow } from '../lib/schemas'
 
 /** Churches added to the list per "show more" click. */
@@ -145,6 +145,11 @@ export default function Sidebar() {
               <div className="flex items-center gap-2 mt-0.5">
                 <span className="text-xs text-gray-500">{c.town ? `${c.town}, ` : ''}{c.parish}</span>
                 <Badge tone={statusTone(c.status)} className="text-[10px] px-1.5">{c.status}</Badge>
+                {c.building_condition && (
+                  <Badge tone={c.building_condition} className="text-[10px] px-1.5">
+                    {CONDITION_LABEL[c.building_condition]}
+                  </Badge>
+                )}
               </div>
             </button>
           ))}

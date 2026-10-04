@@ -18,7 +18,7 @@ function gaps(c: ChurchRow) {
     // No structured fact at all. Requiring all three optional columns flagged
     // every church — patron saint and heritage are still empty everywhere — so
     // "fully documented" could never appear.
-    facts: !c.founding_year && !c.patron_saint && !c.heritage,
+    facts: !c.founded && !c.built && !c.consecrated && !c.patron_saint && !c.heritage,
     // Provenance, tracked separately from coverage: an uncredited image is a
     // licensing risk, not a missing photo.
     credit: (c.uncredited ?? 0) > 0,
@@ -43,7 +43,7 @@ export default function DataPage() {
       if (g.style) s.style++
       if (g.facts) s.facts++
       if (!g.photo && !g.style && !g.facts && !g.credit) s.complete++
-      if (c.founding_year) s.founding++
+      if (c.founded || c.built || c.consecrated) s.founding++
       if (c.patron_saint) s.patron++
       if (c.heritage) s.heritage++
       if (g.credit) s.creditChurches++
@@ -108,7 +108,7 @@ export default function DataPage() {
               sub={`${stats.uncreditedImages} of ${stats.totalImages} unknown`}
             />
             <Stat label="Arch. style" value={`${pct(stats.total - stats.style)}%`} sub={`${stats.style} missing`} />
-            <Stat label="Founding year" value={`${pct(stats.founding)}%`} sub={`${stats.founding} filled`} />
+            <Stat label="Dates" value={`${pct(stats.founding)}%`} sub={`${stats.founding} filled`} />
             <Stat label="Patron saint" value={`${pct(stats.patron)}%`} sub={`${stats.patron} filled`} />
             <Stat label="Heritage note" value={`${pct(stats.heritage)}%`} sub={`${stats.heritage} filled`} />
           </div>

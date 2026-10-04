@@ -1,10 +1,10 @@
 # St. Martin's Mission, Bull Bay
-**St. Thomas** · Mission · active
+**St. Thomas** · Church · active
 
 St. Martin's Anglican Mission serves the **Bull Bay** community on the south coast of Jamaica, ten miles east of Kingston on the boundary between St. Andrew and St. Thomas. The mission has been ministering in the Bull Bay community since the **1800s**.
 
 ## History
-**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with the first rector appointed in **1666**.
+**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with its first minister, a Mr. Nicholas, assigned by the Council in **1664** (he settled at Port Morant and had died by that October).
 
 **Sugar economy and slavery.** St. Thomas was one of Jamaica's great sugar parishes. Large estates — Stokes Hall, Golden Grove, Albion, Holland — dominated the landscape, worked by enslaved Africans throughout the colonial period. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
 

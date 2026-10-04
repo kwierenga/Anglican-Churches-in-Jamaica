@@ -4,7 +4,7 @@
 St. Matthias' Anglican Church serves **Middleton**, a small farming district in St. Thomas parish.
 
 ## History
-**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with the first rector appointed in **1666**.
+**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with its first minister, a Mr. Nicholas, assigned by the Council in **1664** (he settled at Port Morant and had died by that October).
 
 **Sugar economy and slavery.** Middleton sits in the parish whose colonial-era plantation landscape stretched from the coast at Morant Bay up into the Blue Mountain foothills and the slopes of John Crow Mountain. Great estates — Stokes Hall, Golden Grove, Albion, Holland — dominated the landscape, worked by enslaved Africans throughout the colonial period. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
 

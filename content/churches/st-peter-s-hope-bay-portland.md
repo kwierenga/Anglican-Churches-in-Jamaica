@@ -14,17 +14,17 @@ St. Peter's Anglican Church serves **Hope Bay**, a small coastal community on th
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
-**Foundation of St. Peter's.** Hope Bay sits on the coastal plain of western Portland, on the main coastal road between the hills of St. Margaret's Bay and the more substantial town of Buff Bay. The Anglican Diocese established St. Peter's to serve the Hope Bay fishing and farming community, with the dedication to the fisherman apostle carrying particular resonance for a coastal congregation.
+**Foundation of St. Peter's.** Hope Bay sits on the coastal plain of western Portland, on the main coastal road between the hills of St. Margaret's Bay and the more substantial town of Buff Bay. By **1830** there were enough settlers at Hope Bay to justify an Anglican chapel: a diocesan committee reported that local people — and perhaps the owners of nearby estates — had contributed towards its construction, with a grant from the House of Assembly, and the building was completed and ready for consecration that year. It became St. Peter's, which by 1870 could hold 500 people; a school, St. Peter's Elementary, was later attached. The **Rev. Thomas Banbury** came as curate around 1875, was rector by 1878, and the *Handbook of Jamaica* still lists him at Hope Bay in 1891 and 1900.
 
-**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio. Jamaica's independence on **6 August 1962** found St. Peter's a settled coastal mission.
+**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa tracked along this coast; Hope Bay was in the storm's direct path.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay far to the east of the landfall, but the storm's rains brought flooding and landslides to the parish.
 
 ## Architecture
-St. Peter's is a coastal church directly exposed to the Caribbean Sea on Portland's north coast. The flat coastal position at Hope Bay creates storm surge vulnerability during hurricane passages, and the proximity of hills creates compound risk from heavy rainfall and landslides.
+No detailed description of the present building has been found. St. Peter's is a coastal church exposed to the Caribbean Sea on Portland's north coast. The flat coastal position at Hope Bay creates storm surge vulnerability during hurricane passages, and the proximity of hills creates compound risk from heavy rainfall and landslides.
 
 ## Clergy
-Hope Bay has been served within the **Portland deanery coast circuit**. The community maintains its congregation through the local fishing and farming families.
+St. Peter's is in the **Portland deanery** of the Diocese's **Kingston Region**, one of the churches in the cure of **St. George's, Buff Bay**. In the nineteenth century it had its own clergy: Thomas Banbury was rector from about 1878 and still listed at Hope Bay in 1900.
 
 ## Notable Facts
 The dedication to **St. Peter** is particularly fitting for a fishing community — Peter was a fisherman on the Sea of Galilee before being called by Christ, and has been invoked as patron by fishing communities across the Christian world (feast day **29 June** with St. Paul). Hope Bay's coastal position makes it one of the more surge-exposed communities on Portland's north coast.

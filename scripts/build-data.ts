@@ -42,6 +42,12 @@ for(const r of rows){
     warn(`Row id="${row.id}" uses unrecognized parish "${row.parish}". Check spelling.`)
   }
 
+  // town feeds displayName, so a note in it ("Savanna-la-Mar (Parish Church)")
+  // ends up in every title and search result.
+  if (/[()]|\bDistrict\b/.test(row.town)) {
+    warn(`Row id="${row.id}" town "${row.town}" holds a note — keep it to the place name`)
+  }
+
   valid.push(row)
 }
 
@@ -339,7 +345,11 @@ function meta(v: ChurchRow) {
     words: wordsById[v.id] ?? 0,
     refs: refsById[v.id] ?? 0,
     sections: sectionsById[v.id] ?? 0,
-    ...(v.founding_year != null ? { founding_year: v.founding_year } : {}),
+    ...(v.founded != null ? { founded: v.founded } : {}),
+    ...(v.built != null ? { built: v.built } : {}),
+    ...(v.consecrated != null ? { consecrated: v.consecrated } : {}),
+    ...(v.dates_source ? { dates_source: v.dates_source } : {}),
+    ...(v.building_condition ? { building_condition: v.building_condition } : {}),
     ...(v.patron_saint ? { patron_saint: v.patron_saint } : {}),
     ...(v.heritage ? { heritage: v.heritage } : {}),
   }

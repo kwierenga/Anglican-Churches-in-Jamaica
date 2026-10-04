@@ -4,7 +4,7 @@
 St. David's Anglican Church serves **Yallahs**, one of the larger communities on the south coast of St. Thomas parish, just east of the mouth of the **Yallahs River** in the western part of the parish. The **Yallahs Ponds** — two hypersaline ponds separated from the sea by a narrow spit — lie nearby. The dedication is to **St. David**, patron saint of Wales (feast day **1 March**).
 
 ## History
-**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with the first rector appointed in **1666**. The 1867 reorganisation absorbed the **old parish of St. David** into St. Thomas — and this Yallahs church, St. David's, had been that parish's church.
+**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with its first minister, a Mr. Nicholas, assigned by the Council in **1664** (he settled at Port Morant and had died by that October). The 1867 reorganisation absorbed the **old parish of St. David** into St. Thomas — and this Yallahs church, St. David's, had been that parish's church.
 
 **Sugar economy and slavery.** Yallahs lies in the western part of St. Thomas parish, in the area that formed the old parish of St. David, which stretched west to Bull Bay; its early congregation included the owners and settlers of nearby sugar estates such as Albion, on the west bank of the Yallahs River. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
 

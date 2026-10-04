@@ -3,6 +3,7 @@ export default function Glossary() {
   // is defined here, as are the church offices and bodies the narratives name.
   const terms = [
     ['Archdeacon', 'A senior priest who assists the bishop in overseeing the clergy, churches and property of an archdeaconry — a large division of the diocese.'],
+    ['Building damaged / destroyed', 'The state of the building, shown separately from the congregation’s status. Most are Hurricane Melissa losses (October 2025): the congregation carries on, often worshipping elsewhere, while the building is repaired or rebuilt.'],
     ['Canon', 'A title given to senior priests, traditionally members of the cathedral chapter and often conferred in recognition of long service.'],
     ['Cathedral', 'The principal church of a diocese, containing the bishop’s seat (cathedra). The Diocese’s cathedral is St. Jago de la Vega in Spanish Town.'],
     ['Chapel', 'A smaller place of worship — on an estate, at a school or institution, or serving as a chapel of ease.'],
@@ -15,7 +16,7 @@ export default function Glossary() {
     ['Emancipation', 'The end of slavery in the British Empire. In Jamaica it came in two stages: the Abolition Act took effect on 1 August 1834, and full freedom followed on 1 August 1838.'],
     ['Inactive', 'A church that still stands but is not known to hold regular services. A church can be inactive without being a ruin.'],
     ['Independence', 'Jamaica became an independent nation on 6 August 1962.'],
-    ['Mission', 'A congregation established to extend Anglican ministry to a district without a church of its own, usually served from a nearby church rather than by its own rector.'],
+    ['Mission', 'A congregation established to extend Anglican ministry to a district without a church of its own, usually served from a nearby church rather than by its own rector. Most rural congregations in Jamaica are missions of a cure. On this site it is not a classification — classification says what the building is — so each narrative states which cure a mission belongs to.'],
     ['Parish', 'One of Jamaica’s 14 civil parishes, the island’s units of local government. Anglican church life was organised around them from the 1660s, and this site groups churches by civil parish.'],
     ['Parish church', 'The principal Anglican church of a civil parish, historically the seat of its rector and the centre of the parish’s religious and civic life. In St. Catherine that role is filled by the Cathedral.'],
     ['Province', 'A group of dioceses under an archbishop. The Diocese of Jamaica and the Cayman Islands belongs to the Church in the Province of the West Indies, founded in 1883.'],

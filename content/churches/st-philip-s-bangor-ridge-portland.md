@@ -1,7 +1,7 @@
 # St. Philip's, Bangor Ridge
 **Portland** · Church · active
 
-St. Philip's Anglican Church serves **Bangor Ridge**, a community in the elevated hill country of Portland parish. The name preserves a Welsh or Irish colonial connection — **Bangor** is most famously a cathedral city in Wales (and there is also a Bangor in Northern Ireland).
+St. Philip's Anglican Church serves **Bangor Ridge**, a community in the elevated hill country of western Portland, south of Buff Bay; the diocesan directory lists it as "St. Philip's – Fairfield, Bangor Ridge". The name may preserve a Welsh or Irish colonial connection — **Bangor** is most famously a cathedral city in Wales (and there is also a Bangor in Northern Ireland).
 
 ## History
 **English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland hinterland remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729.
@@ -14,20 +14,20 @@ St. Philip's Anglican Church serves **Bangor Ridge**, a community in the elevate
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
-**Foundation of St. Philip's.** Bangor Ridge developed as an interior hill community of Portland, part of the agricultural landscape that extended through the hills of the parish. The Anglican Diocese established St. Philip's as a mission chapel for this community, dedicated to the apostle Philip. The church's history is rooted in the post-Emancipation mission work of the Diocese in Portland's interior communities.
+**Foundation of St. Philip's.** Bangor Ridge developed as an interior hill community of Portland, part of the agricultural landscape that extended through the hills of the parish. St. Philip's, dedicated to the apostle Philip, is a mission serving this community; no record of its foundation date has been found. The 1891 *Handbook of Jamaica* lists a Portland mission station at **Fairfield**, served by a catechist, and an Anglican elementary school was recorded at Fairfield in 1889 — probably the same place, though this has not been confirmed.
 
-**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Jamaica's independence on **6 August 1962** found St. Philip's a settled rural mission.
+**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought serious rain and wind impacts to Portland's interior; the Bangor Ridge community was in the affected zone.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay far to the east of the landfall, but the storm's rains brought flooding and landslides to the parish.
 
 ## Architecture
-St. Philip's is a small masonry chapel in the elevated hill country of Portland. The building sits in the hilly terrain of Bangor Ridge, in a landscape subject to the heavy rainfall of Portland's interior and the landslide risk that accompanies major storm events in this high-rainfall zone.
+No detailed description of the building has been found. The church sits in the hilly terrain of Bangor Ridge, in a landscape subject to the heavy rainfall of Portland's interior and the landslide risk that accompanies major storm events in this high-rainfall zone.
 
 ## Clergy
-Bangor Ridge has been served within the **Portland deanery** under shared clergy arrangements. Lay leaders sustain the church's regular pastoral life between clerical visits.
+St. Philip's is in the **Portland deanery** of the Diocese's **Kingston Region**, one of the churches in the cure of **St. George's, Buff Bay**, alongside Birnamwood, Belvedere, Rose Hill, Hope Bay and Orange Bay.
 
 ## Notable Facts
-The name **Bangor Ridge** is one of several Welsh-associated place names in Jamaica, alongside many Irish and Scottish names, reflecting the diverse origins of the colonial settlers who named estates across the island. The dedication to **St. Philip the Apostle** — one of the Twelve, traditionally martyred at Hierapolis (feast day **1 May** in the Anglican calendar, jointly with St. James the Less) — is found at several other Jamaican Anglican churches.
+The name **Bangor Ridge** may be one of several Welsh- or Irish-associated place names in Jamaica, alongside many Scottish names, reflecting the diverse origins of the colonial settlers who named estates across the island. The dedication to **St. Philip the Apostle** — one of the Twelve, traditionally martyred at Hierapolis (feast day **1 May** in the Anglican calendar, jointly with St. James the Less) — is found at several other Jamaican Anglican churches.
 
 ## References
 - National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)

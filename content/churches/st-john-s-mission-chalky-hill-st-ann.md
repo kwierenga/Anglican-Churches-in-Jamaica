@@ -1,5 +1,5 @@
 # St. John's Mission, Chalky Hill
-**St. Ann** · Mission · active
+**St. Ann** · Church · active
 
 St. John's Mission serves the community of **Chalky Hill**, a rural district in St. Ann in the hilly interior south of Ocho Rios — a small agricultural community in the ridge country between the north-coast tourist corridor and the southern agricultural plain. St. John's was established as an Anglican mission chapel to serve this dispersed hill community.
 

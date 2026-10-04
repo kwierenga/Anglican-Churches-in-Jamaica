@@ -1,5 +1,5 @@
 # St. Paul's, Goba
-**St. Catherine** · Mission · inactive
+**St. Catherine** · Church · inactive
 
 St. Paul's is recorded as a former Anglican mission at **Goba**, in the hills of eastern St. Catherine near Harewood. The 1891 Handbook of Jamaica lists a mission station at Goba; the "St. Paul's" dedication has not been confirmed in any source found, and the station does not appear in the current diocesan directory.
 

@@ -1,5 +1,5 @@
 # St. Margaret's, Middlesex
-**St. Elizabeth** · Mission · active
+**St. Elizabeth** · Church · active
 
 St. Margaret's Anglican Church stands at **Middlesex**, a small farming district in southwest St. Elizabeth set between **Lacovia** and **Whitehall**, some three kilometres north of the **Holland Bamboo Avenue** stretch of the A2. Diocesan directories list it simply as "St. Margaret's, Middlesex"; it has often been associated instead with **Middle Quarters**, the better-known village some four kilometres to the southwest. The church is a mission of the **St. Thomas' Cure in Lacovia** within the Diocese of Jamaica's Montego Bay Region, where the directory groups it immediately with Holy Trinity, Whitehall and St. Jude's, Slipe — the two churches nearest to it.
 

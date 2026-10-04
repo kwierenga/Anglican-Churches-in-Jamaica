@@ -25,14 +25,28 @@ export const ChurchRowSchema = z.object({
   id: z.string().min(1, 'id required'),
   name: z.string().min(1, 'name required'),
   parish: z.string().min(1, 'parish required'),
-  classification: z.enum(['cathedral','parish_church','church','chapel','mission','ruin']),
+  // What the building is. "Mission" is deliberately not a class: nearly every
+  // congregation without its own rector is a mission of some cure, the data
+  // can't say which, and the narratives already describe the cure relationship.
+  classification: z.enum(['cathedral','parish_church','church','chapel','ruin']),
+  // The congregation's state. The building's state is building_condition.
   status: z.enum(['active','inactive','ruin']),
   lat: z.coerce.number().min(17, 'lat must be within Jamaica').max(19, 'lat must be within Jamaica'),
   lng: z.coerce.number().min(-79, 'lng must be within Jamaica').max(-75, 'lng must be within Jamaica'),
   town: z.string().default(''),
-  // Optional structured metadata (#3) — real columns, surfaced in the church
-  // page Key Facts panel. Absent today; fill in churches.csv over time.
-  founding_year: z.preprocess(emptyToUndef, z.coerce.number().int().min(1500).max(2100).optional()),
+  // Optional structured metadata — real columns, surfaced in the church page
+  // Key Facts panel. The three dates mean different things and must not be
+  // conflated: a parish founded in 1671 can worship in a building of 1911.
+  // Fill one only when a source supports it, and cite it in dates_source.
+  /** Year the congregation, mission or parish was first established. */
+  founded: z.preprocess(emptyToUndef, z.coerce.number().int().min(1500).max(2100).optional()),
+  /** Year the present building was built or completed. */
+  built: z.preprocess(emptyToUndef, z.coerce.number().int().min(1500).max(2100).optional()),
+  /** Year the present building was consecrated. */
+  consecrated: z.preprocess(emptyToUndef, z.coerce.number().int().min(1500).max(2100).optional()),
+  dates_source: z.preprocess(emptyToUndef, z.string().optional()),
+  /** Set only when the building is damaged or lost while the congregation carries on. */
+  building_condition: z.preprocess(emptyToUndef, z.enum(['damaged','destroyed']).optional()),
   patron_saint: z.preprocess(emptyToUndef, z.string().optional()),
   heritage: z.preprocess(emptyToUndef, z.string().optional()),
   // Derived in build-data (not CSV columns); present in search-index.json.

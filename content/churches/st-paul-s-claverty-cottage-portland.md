@@ -1,7 +1,7 @@
 # St. Paul's, Claverty Cottage
 **Portland** · Church · active
 
-St. Paul's Anglican Church serves the **Claverty Cottage** community in Portland parish, a small farming district in the interior hills south-east of Port Antonio. A second Anglican worship point (St. Catherine's) is also recorded at Claverty Cottage, suggesting the district has historically supported more than one chapel.
+St. Paul's Anglican Church serves the **Claverty Cottage** community in Portland parish, a small farming district in the interior hills of western Portland, in the Spanish River and Bybrook area south of Buff Bay.
 
 ## History
 **English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland hinterland remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729.
@@ -14,20 +14,20 @@ St. Paul's Anglican Church serves the **Claverty Cottage** community in Portland
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
-**Foundation of St. Paul's.** Claverty Cottage sits in the interior hill country of Portland south-east of Port Antonio, in the farming communities that developed in the post-Emancipation period. The Anglican Diocese established St. Paul's as a mission chapel for this area. The presence of two Anglican entries for Claverty Cottage suggests the district is geographically dispersed or has historically maintained two separate worship points for different parts of the community.
+**Foundation of St. Paul's.** Claverty Cottage sits in the interior hill country of western Portland, among the farming communities that developed in the post-Emancipation period. St. Paul's is a chapel-of-ease serving this area; no record of its foundation date has been found, but the 1891 *Handbook of Jamaica* lists Claverty Cottage as a mission station served by a catechist, and by 1890 St. Paul's is recorded among Portland's Anglican chapels. In the later twentieth century the Claverty Cottage and Shirley Castle lands became the site of the Blue Mountain Coffee Development Project.
 
-**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio. Jamaica's independence on **6 August 1962** found St. Paul's a settled rural mission.
+**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought serious rain and wind impacts to this part of Portland.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay far to the east of the landfall, but the storm's rains brought flooding and landslides to the parish.
 
 ## Architecture
-St. Paul's is a modest masonry chapel of the kind erected by the Anglican Diocese across rural Portland in the late 19th and early 20th centuries. The structure is functional rather than ornate — a simple rectangular nave, a modest entrance, and a small churchyard — suited to a rural congregation of modest means. The interior position offers some shelter from coastal surge while remaining exposed to wind and heavy rainfall during major storm events.
+No detailed description of the building has been found. The interior position offers some shelter from coastal surge while remaining exposed to wind and heavy rainfall during major storm events.
 
 ## Clergy
-Claverty Cottage has been served within the **Portland deanery** under shared clergy arrangements. Lay leaders sustain the church's pastoral life between clerical visits.
+St. Paul's is listed as a chapel-of-ease ("Claverty Cottage C/E") in the **Portland deanery** of the Diocese's **Kingston Region**.
 
 ## Notable Facts
-The name **Claverty Cottage** is among the more distinctive community names in Portland, one of many unusual estate-derived names preserved in the parish's human geography. The dedication to **St. Paul** — the Apostle to the Gentiles, whose feast day is **29 June** — is one of the great Anglican dedications.
+The name **Claverty Cottage** is among the more distinctive community names in Portland, one of many unusual estate-derived names preserved in the parish's human geography. The dedication to **St. Paul** — the Apostle to the Gentiles, commemorated on **25 January** (his conversion) and with St. Peter on **29 June** — is one of the great Anglican dedications.
 
 ## References
 - National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)

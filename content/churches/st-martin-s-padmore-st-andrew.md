@@ -1,7 +1,7 @@
 # St. Martin's, Padmore
 **St. Andrew** · Church · active
 
-St. Martin's Anglican Church serves **Padmore**, a residential and agricultural district in the elevated terrain of northern St. Andrew. The dedication to **Martin of Tours**, the soldier-saint associated with generosity (feast day **11 November**), gives this church a patron celebrated for practical charity.
+St. Martin's Anglican Church serves **Padmore**, a residential and agricultural district in the hills of north-western St. Andrew. The dedication to **Martin of Tours**, the soldier-saint associated with generosity (feast day **11 November**), gives this church a patron celebrated for practical charity.
 
 ## History
 **English conquest (1655) and St. Andrew parish (1664).** Penn and Venables's English expedition captured Jamaica from Spain in May **1655**. **St. Andrew parish was established in 1664**; its rectory later received a 600-acre glebe.
@@ -12,20 +12,20 @@ St. Martin's Anglican Church serves **Padmore**, a residential and agricultural 
 
 **1872 capital, 1907 earthquake, 1923 KSAC.** The capital moved from Spanish Town to **Kingston in 1872**. The **14 January 1907 earthquake** destroyed much of Kingston; under Nuttall's reconstruction programme, ten churches were consecrated within a single month in **January 1911**. The **Kingston and St. Andrew Corporation (KSAC)** unified the two parishes for civic administration in **1923**.
 
-**Foundation of St. Martin's.** Padmore sits in the northern interior of St. Andrew, in the hill country that rises toward the Blue Mountains from the suburban fringe of Kingston. The Anglican Diocese established St. Martin's to serve this community, providing a local worship point in the northern hills. The community's name may preserve a connection to a historical estate or proprietor.
+**Foundation of St. Martin's.** Padmore sits in the hills of north-western St. Andrew, beyond the suburban fringe of Kingston. St. Martin's serves this community as a mission; no foundation date has been traced, and Padmore does not appear among the St. Andrew stations listed in the 1891 Handbook of Jamaica. The community's name may preserve a connection to a historical estate or proprietor.
 
-**Twentieth century and Independence.** Jamaica's independence on **6 August 1962** found St. Martin's a settled hillside mission.
+**Twentieth century and Independence.** Jamaica became independent on **6 August 1962**.
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to St. Andrew.
 
 ## Architecture
-St. Martin's is a modest masonry chapel of the kind erected by the Anglican Diocese across rural St. Andrew in the late 19th and early 20th centuries. The interior position offers some shelter from coastal surge while remaining exposed to wind and heavy rainfall during major storm events.
+No documented account of St. Martin's building has been found. The inland position offers some shelter from coastal surge while remaining exposed to wind and heavy rainfall during major storm events.
 
 ## Clergy
-Padmore has been served within the **northern St. Andrew deanery circuit** under shared clergy arrangements.
+St. Martin of Tours, Padmore, is a mission of the **Meadowbrook–Merrivale Cure** in the St. Andrew Deanery, with the Church of the Transfiguration, Havendale, and St. John the Evangelist, Merrivale.
 
 ## Notable Facts
-**St. Martin's Day (11 November)** is one of the traditional markers of the European agricultural calendar. In Jamaica, the dedication to Martin of Tours carries a different cultural resonance, associated with his act of dividing his cloak with a freezing beggar — a story of practical generosity that resonates with the pastoral character of rural mission churches.
+**St. Martin's Day (11 November)** is one of the traditional markers of the European agricultural calendar. Martin of Tours is best remembered for dividing his cloak with a freezing beggar — a story of practical generosity.
 
 ## References
 - National Library of Jamaica — The History of Kingston and St. Andrew: [nlj.gov.jm](https://nlj.gov.jm/)

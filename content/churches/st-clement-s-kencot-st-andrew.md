@@ -1,7 +1,7 @@
 # St. Clement's, Kencot
 **St. Andrew** · Church · active
 
-St. Clement's Anglican Church serves the **Kencot** community in St. Andrew, a residential neighbourhood on the western edge of the parish adjoining Kingston. The dedication to **St. Clement of Rome**, the third Bishop of Rome and an early church father (feast day **23 November**), gives this urban parish a patron associated with the earliest generation of Christian leadership.
+St. Clement's Anglican Church serves the **Kencot** community in St. Andrew, a residential neighbourhood between Half-Way-Tree and Cross Roads in lower St. Andrew. The dedication to **St. Clement of Rome**, by tradition the fourth Bishop of Rome and an early church father (feast day **23 November**), gives this urban mission a patron associated with the earliest generation of Christian leadership.
 
 ## History
 **English conquest (1655) and St. Andrew parish (1664).** Penn and Venables's English expedition captured Jamaica from Spain in May **1655**. **St. Andrew parish was established in 1664** — one of Jamaica's original parishes; its rectory later received a 600-acre glebe.
@@ -14,20 +14,20 @@ St. Clement's Anglican Church serves the **Kencot** community in St. Andrew, a r
 
 **1872 capital, 1907 earthquake, 1923 KSAC.** The capital moved from Spanish Town to **Kingston in 1872**. The **14 January 1907 earthquake** destroyed much of Kingston; under Nuttall's reconstruction programme, ten churches were consecrated within a single month in **January 1911**. The **Kingston and St. Andrew Corporation (KSAC)** unified the two parishes for civic administration in **1923**.
 
-**Foundation of St. Clement's.** Kencot developed as a residential neighbourhood in the urban expansion of Kingston and St. Andrew through the 20th century. The Anglican Diocese established St. Clement's to serve this growing community as the metropolitan area expanded westward. The church sits in a community with mixed residential and commercial character, in the urban landscape connecting Half-Way-Tree to the Kingston waterfront.
+**Foundation of St. Clement's.** Kencot developed as a residential neighbourhood in the urban expansion of Kingston and St. Andrew through the 20th century. St. Clement's was established to serve this growing community as a mission of St. Andrew Parish Church, Half-Way-Tree, under which it is still listed; its founding date has not been found in the sources reviewed. The church sits in a community with mixed residential and commercial character, in the urban landscape between Half-Way-Tree and Cross Roads.
 
-**Twentieth century and Independence.** Bishop **Percival Gibson** (1956–1967) was the first black Jamaican Bishop of Jamaica. Jamaica's independence on **6 August 1962** found St. Clement's a settled urban parish.
+**Twentieth century and Independence.** Bishop **Percival Gibson** (1956–1967) was the first black Jamaican Bishop of Jamaica. Jamaica became independent on **6 August 1962**.
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to Kingston.
 
 ## Architecture
-St. Clement's is an urban church in the Kencot neighbourhood, in the densely settled residential and commercial zone of western St. Andrew. A second Anglican entry — **St. Clement's Mission** — is also recorded in Kencot nearby, suggesting the community has both a main church and a mission chapel.
+St. Clement's is an urban church in the Kencot neighbourhood, in the densely settled residential and commercial zone of lower St. Andrew. The diocese lists it as a mission of the Half-Way-Tree cure rather than a separate parish.
 
 ## Clergy
-Kencot has been served within the **St. Andrew deanery**. The urban density of the area supports a more substantial congregation than rural mission chapels.
+Kencot is served within the **Kingston Region's St. Andrew Deanery** by the clergy of St. Andrew Parish Church.
 
 ## Notable Facts
-**Kencot** is notable in Jamaican cultural history as one of the communities associated with the development of Kingston's urban popular culture. The neighbourhood is within the broader west Kingston zone that has produced significant contributions to Jamaican music, street culture, and community life.
+**Kencot** lies in the busy corridor between Half-Way-Tree and Cross Roads, close to the parish church whose clergy serve it.
 
 ## References
 - National Library of Jamaica — The History of Kingston and St. Andrew: [nlj.gov.jm](https://nlj.gov.jm/)

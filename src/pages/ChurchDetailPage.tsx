@@ -9,6 +9,7 @@ import { contributeMailto } from '../lib/site'
 import { linkifyArticle } from '../lib/linkify'
 import { isMarkdown } from '../lib/content'
 import Button from '../components/Button'
+import Badge, { CONDITION_LABEL } from '../components/Badge'
 import type { MediaRow } from '../lib/schemas'
 
 type MediaIndex = Record<string, MediaRow[]>
@@ -55,7 +56,11 @@ interface ChurchGeo {
   classification?: string
   status?: string
   styles?: string[]
-  founding_year?: number
+  founded?: number
+  built?: number
+  consecrated?: number
+  dates_source?: string
+  building_condition?: 'damaged' | 'destroyed'
   patron_saint?: string
   heritage?: string
 }
@@ -79,7 +84,11 @@ async function getChurchGeo(id: string): Promise<ChurchGeo | null> {
         classification: p.classification,
         status: p.status,
         styles: p.styles ?? [],
-        founding_year: p.founding_year,
+        founded: p.founded,
+        built: p.built,
+        consecrated: p.consecrated,
+        dates_source: p.dates_source,
+        building_condition: p.building_condition,
         patron_saint: p.patron_saint,
         heritage: p.heritage,
       }
@@ -216,7 +225,8 @@ export default function ChurchDetailPage() {
   // Show the panel only when it carries something the narrative doesn't already
   // say. Photograph count alone isn't a reason to open a "Key Facts" box.
   const hasKeyFacts = Boolean(
-    geo && (geo.founding_year || geo.patron_saint || geo.heritage || styles.length > 0)
+    geo && (geo.founded || geo.built || geo.consecrated || geo.building_condition ||
+            geo.patron_saint || geo.heritage || styles.length > 0)
   )
 
   // Mark the intro/lead paragraph crimson, then auto-link parishes + clergy.
@@ -327,7 +337,17 @@ export default function ChurchDetailPage() {
             <div className="mb-8 rounded-lg border border-gold/30 bg-parchment p-5">
               <h2 className="font-heading text-lg font-semibold text-crimson mb-3">Key Facts</h2>
               <dl className="grid sm:grid-cols-2 gap-x-8 gap-y-2 text-sm font-body">
-                <Fact k="Founded" v={geo.founding_year ? String(geo.founding_year) : undefined} />
+                <Fact k="Founded" v={geo.founded ? String(geo.founded) : undefined} />
+                <Fact k="Present building" v={geo.built ? String(geo.built) : undefined} />
+                <Fact k="Consecrated" v={geo.consecrated ? String(geo.consecrated) : undefined} />
+                {geo.building_condition && (
+                  <div>
+                    <dt className="text-gray-500">Building</dt>
+                    <dd className="mt-0.5">
+                      <Badge tone={geo.building_condition}>{CONDITION_LABEL[geo.building_condition]}</Badge>
+                    </dd>
+                  </div>
+                )}
                 <Fact k="Patron saint" v={geo.patron_saint} />
                 {styles.length > 0 && (
                   <div>
@@ -346,6 +366,9 @@ export default function ChurchDetailPage() {
                 <Fact k="Heritage" v={geo.heritage} />
                 {media.length > 0 && <Fact k="Photographs" v={String(media.length)} />}
               </dl>
+              {geo.dates_source && (geo.founded || geo.built || geo.consecrated) && (
+                <p className="mt-3 text-xs text-gray-500 font-body">Dates: {geo.dates_source}</p>
+              )}
             </div>
           )}
 

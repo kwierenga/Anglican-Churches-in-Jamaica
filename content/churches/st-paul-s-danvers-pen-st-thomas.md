@@ -4,7 +4,7 @@
 St. Paul's Anglican Church serves **Danvers Pen**, a small farming district in the interior of St. Thomas. The community's name preserves the plantation-era tradition of stock farms — a "pen" in Jamaican historical usage denoting a livestock-raising property.
 
 ## History
-**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with the first rector appointed in **1666**.
+**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with its first minister, a Mr. Nicholas, assigned by the Council in **1664** (he settled at Port Morant and had died by that October).
 
 **Sugar economy and slavery.** Danvers Pen's name suggests it grew from a livestock **pen**. Across Jamaica, pens raised cattle, horses, donkeys and mules for sale to the sugar estates as draught animals and fattened worn-out estate animals for the meat market, often on flatter land inland from the coastal estates. Great estates — Stokes Hall, Golden Grove, Albion, Holland — dominated the landscape, worked by enslaved Africans throughout the colonial period. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
 

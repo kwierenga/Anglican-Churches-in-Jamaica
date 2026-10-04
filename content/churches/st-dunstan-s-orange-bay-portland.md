@@ -1,7 +1,7 @@
 # St. Dunstan's, Orange Bay
 **Portland** · Church · active
 
-St. Dunstan's Anglican Church serves **Orange Bay**, a small coastal settlement on Portland's north coast. The dedication to **St. Dunstan of Canterbury** — the 10th-century Archbishop of Canterbury revered for his ecclesiastical reforms and as patron of goldsmiths, locksmiths, and armourers (feast day **19 May**) — is rarely commemorated in Jamaican churches, making this one of the most distinctive dedications in Jamaica's Anglican network.
+St. Dunstan's Anglican Church serves **Orange Bay**, a small coastal settlement on Portland's north coast. The dedication to **St. Dunstan of Canterbury** — the 10th-century Archbishop of Canterbury revered for his ecclesiastical reforms and as patron of goldsmiths, locksmiths, and armourers (feast day **19 May**) — is otherwise unknown among Jamaica's Anglican churches, making this one of the most distinctive dedications in the diocese.
 
 ## History
 **English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland hinterland remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729.
@@ -14,20 +14,20 @@ St. Dunstan's Anglican Church serves **Orange Bay**, a small coastal settlement 
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; the cargo of 160 bunches reached Jersey City eleven days later, launching the international banana trade. Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
-**Foundation of St. Dunstan's.** Orange Bay sits on the Portland north coast, a small community in the coastal plain of western Portland. The Anglican Diocese established St. Dunstan's as part of its coastal mission network, choosing the unusual dedication to the 10th-century Archbishop of Canterbury who reformed the English church and monastic life. The rarity of this dedication in Jamaica suggests a specific connection to an early patron or clergyman with ties to the Dunstan tradition.
+**Foundation of St. Dunstan's.** Orange Bay sits on the Portland north coast, a small community in the coastal plain of western Portland. When St. Dunstan's was founded is not recorded in the sources reviewed, nor why it received its unusual dedication to the 10th-century Archbishop of Canterbury who reformed English monastic life.
 
-**Twentieth century and Independence.** Tourism grew at Port Antonio from the late 19th century, with **Errol Flynn** owning Navy Island from the 1940s. The **1903 hurricane** damaged Christ Church and devastated the banana industry. Jamaica's independence on **6 August 1962** found St. Dunstan's a settled north-coast mission.
+**Twentieth century and Independence.** Tourism grew at Port Antonio from the late 19th century, with **Errol Flynn** owning Navy Island from the 1940s. The **1903 hurricane** damaged Christ Church and devastated the banana industry. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought serious coastal impacts to Portland's north coast; Orange Bay was in the storm's direct path.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay well east of the storm's track across western and central Jamaica.
 
 ## Architecture
 St. Dunstan's is a coastal church on the Portland north coast, exposed to the Caribbean Sea. The coastal plain position creates storm surge vulnerability during hurricane passages, and the proximity of hills creates compound landslide risk during heavy rainfall.
 
 ## Clergy
-Orange Bay has been served within the **western Portland deanery circuit**. The coastal community maintains its congregation through the local fishing and farming families.
+Orange Bay is served within the **Portland deanery** of the diocese's Kingston Region.
 
 ## Notable Facts
-**St. Dunstan's** unusual dedication — commemorating a medieval Archbishop of Canterbury (909–988 AD) revered for his craftsmanship (he was a smith and metalworker) as well as his ecclesiastical reforms — makes it one of the most distinctive church names in Jamaica's Anglican network. St. Dunstan is the patron saint of goldsmiths, locksmiths, and armourers.
+**St. Dunstan's** unusual dedication — commemorating a medieval Archbishop of Canterbury (c. 909–988) remembered by tradition as a skilled smith and metalworker as well as his ecclesiastical reforms — makes it one of the most distinctive church names in Jamaica's Anglican network. St. Dunstan is the patron saint of goldsmiths, locksmiths, and armourers.
 
 ## References
 - National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)

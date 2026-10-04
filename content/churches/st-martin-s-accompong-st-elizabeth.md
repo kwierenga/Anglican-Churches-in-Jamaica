@@ -1,5 +1,5 @@
 # St. Martin's, Accompong
-**St. Elizabeth** · Mission · active
+**St. Elizabeth** · Church · active
 
 St. Martin's Anglican Mission serves Accompong, the historic Leeward Maroon community in the Cockpit Country mountains of St. Elizabeth. Accompong is one of the most significant sites of Black resistance to slavery in the Americas — a community founded by enslaved Africans who freed themselves, fought the British Empire to a standstill, and won a peace treaty in 1739 that guaranteed their land and self-governance. The Anglican presence here is a later addition to a spiritual landscape shaped first by West African traditions and then by Presbyterian missionaries. The dedication to St. Martin of Tours — patron saint of soldiers and peacemakers — resonates powerfully with a community whose identity was forged in war and sealed in treaty.
 

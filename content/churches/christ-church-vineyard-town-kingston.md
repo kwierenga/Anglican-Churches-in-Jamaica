@@ -1,5 +1,5 @@
 # Christ Church, Vineyard Town
-**Kingston** · Church · inactive
+**Kingston** · Church · active
 
 Christ Church, Vineyard Town is one of the Anglican churches of Kingston, serving the **Vineyard Town** community in eastern Kingston at 6 Antrim Road, Kingston 3. The church is nationally identified with **Fr Sean Major-Campbell's annual Human Rights Service**, held on the Sunday nearest 10 December each year since 2014.
 
@@ -14,20 +14,20 @@ Christ Church, Vineyard Town is one of the Anglican churches of Kingston, servin
 
 **The 1907 earthquake and the 1923 KSAC merger.** The capital moved from Spanish Town to **Kingston in 1872**. The **14 January 1907** earthquake (magnitude 6.2) destroyed much of Kingston, killing over 1,000. Reconstruction under Nuttall's programme included the consecration of **ten churches within a single month in January 1911**. The **Kingston and St. Andrew Corporation (KSAC)** unified the two parishes for civic administration in **1923**.
 
-**Foundation of Christ Church.** Vineyard Town is an inner-city community of eastern Kingston whose name preserves the memory of market gardening that once characterised the flat land east of the city centre. Christ Church has served this community through the development of Kingston's eastern residential areas.
+**Foundation of Christ Church.** Vineyard Town is an inner-city community of eastern Kingston whose name comes from Vineyard Pen, the property (once owned by the Kingston developer William Thomas Connolley) from which it grew. Christ Church has served this community through the development of Kingston's eastern residential areas.
 
-**Twentieth century and Independence.** Jamaica's independence on **6 August 1962** under Bishop Percival Gibson — the first black Jamaican Bishop of Jamaica — found Christ Church a settled urban parish.
+**Twentieth century and Independence.** Jamaica became independent on **6 August 1962**, during the episcopate of Bishop Percival Gibson — the first black Jamaican Bishop of Jamaica.
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to Kingston.
 
 ## Architecture
-Christ Church is a masonry church in the urban landscape of eastern Kingston, serving the Vineyard Town community at 6 Antrim Road, Kingston 3.
+Christ Church stands in the urban landscape of eastern Kingston, serving the Vineyard Town community at 6 Antrim Road, Kingston 3.
 
 ## Clergy
 The cure has been served by **Sean Major-Campbell** within the Kingston deanery.
 
 ## Notable Facts
-Although the building is currently listed inactive, Christ Church Vineyard Town remains nationally identified with **Fr Sean Major-Campbell's annual Human Rights Service**, held on the Sunday nearest **10 December** each year since **2014** when his foot-washing of two lesbian congregants made front-page news. Bishop Leon Golding preached at the 2025 service.
+Christ Church Vineyard Town is nationally identified with **Fr Sean Major-Campbell's annual Human Rights Service**, held on the Sunday nearest **10 December** each year since **2014** when his foot-washing of two lesbian congregants made front-page news. Bishop Leon Golding preached at the 2025 service.
 
 ## References
 - National Library of Jamaica — The History of Kingston and St. Andrew (Port Royal 1692 earthquake, Kingston founded from Colonel Barry's Hog Crawle, 1872 capital, 1907 earthquake, 1923 KSAC amalgamation): [nlj.gov.jm](https://nlj.gov.jm/)
@@ -39,4 +39,4 @@ Although the building is currently listed inactive, Christ Church Vineyard Town 
 
 ## Recent coverage
 
-Although the building is currently listed inactive, Christ Church Vineyard Town remains nationally identified with Fr Sean Major-Campbell's annual Human Rights Service, held on the Sunday nearest 10 December each year since 2014 when his foot-washing of two lesbian congregants made front-page news ([Jamaica Gleaner, 15 Dec 2014](https://jamaica-gleaner.com/article/lead-stories/20141215/major-campbell-flock-clear-air-gays-church-0)). Bishop Leon Golding preached at the 2025 service ([Gleaner, 14 Dec 2025](https://jamaica-gleaner.com/article/news/20251214/sean-major-campbell-blessing-gay-unions)).
+Christ Church Vineyard Town is nationally identified with Fr Sean Major-Campbell's annual Human Rights Service, held on the Sunday nearest 10 December each year since 2014 when his foot-washing of two lesbian congregants made front-page news ([Jamaica Gleaner, 15 Dec 2014](https://jamaica-gleaner.com/article/lead-stories/20141215/major-campbell-flock-clear-air-gays-church-0)). Bishop Leon Golding preached at the 2025 service ([Gleaner, 14 Dec 2025](https://jamaica-gleaner.com/article/news/20251214/sean-major-campbell-blessing-gay-unions)).

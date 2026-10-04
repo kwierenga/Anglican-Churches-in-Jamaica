@@ -12,20 +12,20 @@ St. Mary's Anglican Church is a small rural church serving the community of **Wo
 
 **1872 capital, 1907 earthquake, 1923 KSAC.** The capital moved from Spanish Town to **Kingston in 1872**. The **14 January 1907 earthquake** destroyed much of Kingston; under Nuttall's reconstruction programme, ten churches were consecrated within a single month in **January 1911**. The **Kingston and St. Andrew Corporation (KSAC)** unified the two parishes for civic administration in **1923**.
 
-**Foundation of St. Mary's Woodford.** The origins of St. Mary's lie in the post-Emancipation expansion of Anglican ministry into the rural districts of St. Andrew. The Diocese's connection to Woodford is documented through clergy such as **Reverend Canon Harpaul**, who served as priest in charge of Woodford and other St. Andrew missions. The church reflects the broader story of how freed people and their descendants built new community institutions in the decades after 1838.
+**Foundation of St. Mary's Woodford.** The origins of St. Mary's lie in the expansion of Anglican ministry into the rural districts of St. Andrew. The **1891 Handbook of Jamaica** lists Woodford with 163 registered members, served by H. S. Isaacs together with The Grove, and in 1900 D. W. Bland served "The Grove and Woodford". The Diocese's connection to Woodford is documented through clergy such as **Reverend Canon Harpaul**, who served as priest in charge of Woodford and other St. Andrew missions. The church reflects the broader story of how freed people and their descendants built new community institutions in the decades after 1838.
 
-**Twentieth century and Independence.** Jamaica's independence on **6 August 1962** found St. Mary's a settled rural mission.
+**Twentieth century and Independence.** Jamaica became independent on **6 August 1962**.
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to St. Andrew.
 
 ## Architecture
-St. Mary's is a modest rural church typical of Anglican mission buildings erected in Jamaica's interior during the late 19th and early 20th centuries — a simple rectangular nave, pitched roof, louvred windows for ventilation, and plain timber or masonry construction suited to local materials. Set in the Woodford hills, the church is surrounded by the agricultural landscape that has defined this part of St. Andrew for centuries.
+No documented account of St. Mary's present building has been found. Set in the Woodford hills, the church is surrounded by the agricultural landscape that has defined this part of St. Andrew for centuries.
 
 ## Clergy
-St. Mary's has been served by clergy of the Diocese of Jamaica, often shared across multiple rural mission stations in the St. Andrew hills. The ministry of **Reverend Canon Harpaul** in Woodford illustrates the pattern by which the Diocese sustained rural congregations through itinerant, multi-charge ministry.
+St. Mary's has been served by clergy shared across several hill churches: with The Grove in the 1890s, and today within the **Mavis Bank/Woodford Cure** alongside St. Michael's, Mavis Bank; St. Peter's, Clifton; St. Mark's, Craighton; and St. Stephen's, Maryland. The ministry of **Reverend Canon Harpaul** in Woodford illustrates the pattern by which the Diocese sustained rural congregations through itinerant, multi-charge ministry.
 
 ## Notable Facts
-**Woodford** is part of the rural interior of St. Andrew that produced **coffee**, provisions, and livestock — a very different world from the commercial suburbs closer to Kingston. The Anglican presence there is part of the Diocese's wider effort to reach Jamaica's hills through mission stations, many of which have endured for over a century. The dedication to **St. Mary the Virgin** is one of the most universal in the Anglican calendar.
+**Woodford** is part of the rural interior of St. Andrew that produced **coffee**, provisions, and livestock — a very different world from the commercial suburbs closer to Kingston. The Anglican presence there is part of the Diocese's wider effort to reach Jamaica's hills through mission stations, many of which have endured for over a century. The dedication to **St. Mary** is one of the most widespread in the Anglican Communion.
 
 ## References
 - National Library of Jamaica — The History of Kingston and St. Andrew: [nlj.gov.jm](https://nlj.gov.jm/)

@@ -1,7 +1,7 @@
 # St. John's, Windsor Forrest
 **Portland** · Church · active
 
-St. John's Anglican Church serves **Windsor Forest**, a small farming community in the hilly interior west of Port Antonio. The royal English name reflects the colonial estate-naming tradition of the parish.
+St. John's Anglican Church serves **Windsor Forest**, a small farming community in the hilly interior south-east of Port Antonio. The royal English name reflects the colonial estate-naming tradition of the parish.
 
 ## History
 **English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland hinterland remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729.
@@ -14,17 +14,17 @@ St. John's Anglican Church serves **Windsor Forest**, a small farming community 
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
-**Foundation of St. John's.** Windsor Forest developed as an interior agricultural community in Portland, its royal English name reflecting the colonial estate-naming tradition of the parish. The Anglican Diocese established St. John's as a mission chapel in this community, dedicated to the apostle and evangelist.
+**Foundation of St. John's.** Windsor Forest developed as an interior agricultural community in Portland, its royal English name reflecting the colonial estate-naming tradition of the parish. When St. John's was founded is not recorded in the sources reviewed.
 
-**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio; **Errol Flynn** owned Navy Island from the 1940s. Jamaica's independence on **6 August 1962** found St. John's a settled rural mission.
+**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio; **Errol Flynn** owned Navy Island from the 1940s. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought heavy rain and wind impacts to interior Portland; Windsor Forest was in the affected zone.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay well east of the storm's track across western and central Jamaica.
 
 ## Architecture
-St. John's is a small masonry chapel in the interior hills of Portland. The building is set in the Windsor Forest community, in a hilly landscape subject to the heavy rainfall that Portland's interior receives from the orographic effect of the Blue Mountains. Landslide and road-closure risk are recurring challenges during hurricane passages.
+St. John's stands in the Windsor Forest community in the interior hills of Portland; no published description of the building has been found. It is in a hilly landscape subject to the heavy rainfall that Portland's interior receives from the orographic effect of the Blue Mountains. Landslide and road-closure risk are recurring challenges during hurricane passages.
 
 ## Clergy
-Windsor Forest has been served within the **Portland deanery** under shared clergy arrangements. Lay leaders sustain the church's pastoral life between clerical visits.
+Windsor Forest is served within the **Portland deanery** under shared clergy arrangements.
 
 ## Notable Facts
 The name **Windsor Forest** links this community to one of England's most famous royal landscapes, though the Portland interior's dense tropical vegetation and steep topography could hardly be more different from the Windsor Great Park. This transplanting of English landscape names is a common feature of Jamaica's human geography.

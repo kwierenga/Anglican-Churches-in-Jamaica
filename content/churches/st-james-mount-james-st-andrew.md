@@ -1,7 +1,7 @@
 # St. James', Mount James
 **St. Andrew** · Church · active
 
-St. James' Anglican Church serves **Mount James**, a residential and agricultural district in the northern hills of St. Andrew approaching the Blue Mountains. The dedication to **St. James the Apostle** — patron of pilgrims and travellers (feast day **25 July**) — gives this hillside church a patron associated with the journey of faith through difficult terrain.
+St. James' Anglican Church serves **Mount James**, a residential and agricultural district in the hills of northern St. Andrew, north of Stony Hill. The dedication to **St. James the Apostle** — patron of pilgrims and travellers (feast day **25 July**) — gives this hillside church a patron associated with the journey of faith through difficult terrain.
 
 ## History
 **English conquest (1655) and St. Andrew parish (1664).** Penn and Venables's English expedition captured Jamaica from Spain in May **1655**. **St. Andrew parish was established in 1664**; its rectory later received a 600-acre glebe.
@@ -12,20 +12,20 @@ St. James' Anglican Church serves **Mount James**, a residential and agricultura
 
 **1872 capital, 1907 earthquake, 1923 KSAC.** The capital moved from Spanish Town to **Kingston in 1872**. The **14 January 1907 earthquake** destroyed much of Kingston; under Nuttall's reconstruction programme, ten churches were consecrated within a single month in **January 1911**. The **Kingston and St. Andrew Corporation (KSAC)** unified the two parishes for civic administration in **1923**.
 
-**Foundation of St. James'.** Mount James sits in the northern hills of St. Andrew, in the elevated terrain approaching the Blue Mountains. The Anglican Diocese established St. James' to serve this hill community. The name **Mount James** may reflect the church's dedication, with the community taking its name from the church rather than the reverse.
+**Foundation of St. James'.** Mount James sits in the hills of northern St. Andrew, north of Stony Hill. The district takes its name from **Mount James**, a St. Andrew property recorded in the slave-compensation era, rather than from the church. The Anglican congregation there is long-established: the **1891 Handbook of Jamaica** lists Mount James with 223 registered members, served by J. Campbell and F. K. Perkins, and in 1900 J. N. Swaby served Mount James together with Brandon Hill.
 
-**Twentieth century and Independence.** Jamaica's independence on **6 August 1962** found St. James' a settled hill mission.
+**Twentieth century and Independence.** Jamaica became independent on **6 August 1962**.
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to St. Andrew.
 
 ## Architecture
-St. James' is a modest masonry chapel of the kind erected by the Anglican Diocese across rural St. Andrew in the late 19th and early 20th centuries. The elevated terrain channels wind during storm passages and makes good drainage essential to the building's longevity.
+No documented account of St. James' present building has been found. The elevated terrain channels wind during storm passages and makes good drainage essential to the building's longevity.
 
 ## Clergy
-Mount James has been served within the **northern St. Andrew deanery circuit** under shared clergy arrangements with the Stony Hill cluster.
+St. James' belongs to the **St. Jude's (Stony Hill) Cure** in the St. Andrew Deanery, sharing clergy with St. Jude's, Stony Hill; St. Philip's, Brandon Hill; St. Christopher's, Cavaliers; and St. Bartholomew's, Tom's River.
 
 ## Notable Facts
-The name **Mount James** — potentially derived from the church's patron — exemplifies a common Jamaican naming pattern in which communities take their identity from the local church, particularly in hill country where the church was often the first substantial institution in a newly settled area. **St. James' Day (25 July)** is one of the major feasts in the Anglican calendar.
+The name **Mount James** belonged to a St. Andrew property before emancipation, so the dedication to St. James may echo the place name rather than the other way round. **St. James' Day (25 July)** is one of the major feasts in the Anglican calendar.
 
 ## References
 - National Library of Jamaica — The History of Kingston and St. Andrew: [nlj.gov.jm](https://nlj.gov.jm/)

@@ -1,7 +1,7 @@
 # St. Michael's, Mavis Bank
 **St. Andrew** · Church · active
 
-St. Michael's Anglican Church serves the **Mavis Bank** community in the upper Rio Cobre valley on the approach to the Blue Mountains in eastern St. Andrew. **Mavis Bank** is most famous for the **JABLUM coffee factory**, which processes Jamaica Blue Mountain coffee from the surrounding highland farms.
+St. Michael's Anglican Church serves the **Mavis Bank** community in the Yallahs River valley on the approach to the Blue Mountains in eastern St. Andrew. **Mavis Bank** is best known for the **Mavis Bank Coffee Factory**, maker of the JABLUM brand, which has processed Jamaica Blue Mountain coffee from the surrounding highland farms since 1923.
 
 ## History
 **English conquest (1655) and St. Andrew parish (1664).** Penn and Venables's English expedition captured Jamaica from Spain in May **1655**. **St. Andrew parish was established in 1664**; its rectory later received a 600-acre glebe.
@@ -12,20 +12,20 @@ St. Michael's Anglican Church serves the **Mavis Bank** community in the upper R
 
 **1872 capital, 1907 earthquake, 1923 KSAC.** The capital moved from Spanish Town to **Kingston in 1872**. The **14 January 1907 earthquake** destroyed much of Kingston; under Nuttall's reconstruction programme, ten churches were consecrated within a single month in **January 1911**. The **Kingston and St. Andrew Corporation (KSAC)** unified the two parishes for civic administration in **1923**.
 
-**Foundation of St. Michael's.** Mavis Bank is a community in the upper reaches of the St. Andrew interior, in the river valley that leads up into the Blue Mountains. The area's economy revolves around **Jamaica Blue Mountain coffee**, processed at the JABLUM factory. The Anglican presence in Mavis Bank serves a community that has maintained its agricultural character despite its proximity to the city. Note that **St. Michael's Mission** is also recorded at Mavis Bank, suggesting both an upper and lower congregation in the extended valley community.
+**Foundation of St. Michael's.** Mavis Bank is a community in the upper reaches of the St. Andrew interior, in the river valley that leads up into the Blue Mountains. The area's economy revolves around **Jamaica Blue Mountain coffee**, processed at the Mavis Bank Coffee Factory. The Anglican presence in Mavis Bank is long-standing: the **1891 Handbook of Jamaica** lists a Mavis Bank congregation of 342 registered members, then served by a catechist, and by 1900 Mavis Bank shared a priest with Clifton.
 
-**Twentieth century and Independence.** Jamaica's independence on **6 August 1962** found St. Michael's a settled coffee-country mission.
+**Twentieth century and Independence.** Jamaica became independent on **6 August 1962**.
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to the Blue Mountain approaches.
 
 ## Architecture
-St. Michael's is a modest masonry chapel of the kind erected by the Anglican Diocese across rural St. Andrew in the late 19th and early 20th centuries. The Blue Mountain valley setting brings cool temperatures and significant orographic rainfall.
+No documented account of St. Michael's present building has been found. The Blue Mountain valley setting brings cool temperatures and significant orographic rainfall.
 
 ## Clergy
-The upper Mavis Bank area has been served within the **eastern St. Andrew deanery circuit**, shared with the mission church below.
+St. Michael's belongs to the **Mavis Bank/Woodford Cure** in the St. Andrew Deanery, together with St. Peter's, Clifton; St. Mark's, Craighton; St. Mary's, Woodford; and St. Stephen's, Maryland.
 
 ## Notable Facts
-The **Mavis Bank** valley community is known for its connection to **Jamaica Blue Mountain coffee**, produced on the surrounding mountainsides. The **JABLUM factory** at Mavis Bank has been processing and exporting Blue Mountain coffee for decades. The dedication to **St. Michael the Archangel** (feast day **29 September — Michaelmas**) is a common Anglican choice for elevated sites.
+The **Mavis Bank** valley community is known for its connection to **Jamaica Blue Mountain coffee**, produced on the surrounding mountainsides. The **Mavis Bank Coffee Factory** has been processing Blue Mountain coffee since 1923. The dedication to **St. Michael the Archangel** (feast day **29 September — Michaelmas**) is a traditional choice for hilltop churches.
 
 ## References
 - National Library of Jamaica — The History of Kingston and St. Andrew: [nlj.gov.jm](https://nlj.gov.jm/)

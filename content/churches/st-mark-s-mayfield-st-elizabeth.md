@@ -26,7 +26,7 @@ St. Mark's is a small rural masonry chapel of the kind erected by the Diocese fo
 - **1900** — Rev. **C. T. Rickard** (rector of "Plains, Mayfield & 8 Mission Stations").
 
 ## Notable Facts
-**The dedication.** **Mark the Evangelist** — author of the second Gospel, traditionally associated with Alexandria, with a feast day on **25 April** — is shared with several other Jamaican Anglican churches, including the Manchester Parish Church (St. Mark's Mandeville, consecrated 1820) and St. Mark's Siloah (St. Elizabeth). The Diocese of Jamaica records a "St Mark Anglican, St Elizabeth" entry in the Jamaican Ancestral Records cemetery index.
+**The dedication.** **Mark the Evangelist** — author of the second Gospel, traditionally associated with Alexandria, with a feast day on **25 April** — is shared with several other Jamaican Anglican churches, including the Manchester Parish Church (St. Mark's Mandeville, completed 1820) and St. Mark's Siloah (St. Elizabeth). The Diocese of Jamaica records a "St Mark Anglican, St Elizabeth" entry in the Jamaican Ancestral Records cemetery index.
 
 ## References
 - Diocese of Jamaica & The Cayman Islands — Montego Bay Region directory: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)

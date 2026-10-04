@@ -14,17 +14,17 @@ St. Christopher's Anglican Church at **Cavaliers** serves a residential communit
 
 **1872 capital, 1907 earthquake, 1923 KSAC.** The capital moved from Spanish Town to **Kingston in 1872**. The **14 January 1907 earthquake** destroyed much of Kingston; under Nuttall's reconstruction programme, ten churches were consecrated within a single month in **January 1911**. The **Kingston and St. Andrew Corporation (KSAC)** unified the two parishes for civic administration in **1923**.
 
-**Foundation of St. Christopher's.** Cavaliers developed as a residential community in the northern hills of St. Andrew, part of the suburban expansion into the cooler hill country above Kingston. The Anglican Diocese established St. Christopher's to serve this hillside community. The name **Cavaliers** may derive from a historical estate name or reflect a colonial naming tradition.
+**Foundation of St. Christopher's.** Cavaliers is a small community in the hills of north-western St. Andrew. A congregation of St. Christopher's, served together with Stony Hill, already appears in the 1891 *Handbook of Jamaica*, and the 1900 Handbook again pairs St. Christopher's with Stony Hill. The name **Cavaliers** may derive from a historical estate name or reflect a colonial naming tradition.
 
-**Twentieth century and Independence.** Jamaica's independence on **6 August 1962** found St. Christopher's a settled hillside mission.
+**Twentieth century and Independence.** Jamaica became independent on **6 August 1962**.
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to St. Andrew.
 
 ## Architecture
-St. Christopher's is a modest masonry chapel of the kind erected by the Anglican Diocese across rural St. Andrew in the late 19th and early 20th centuries. The interior position offers some shelter from coastal surge while remaining exposed to wind and heavy rainfall during major storm events.
+St. Christopher's is a small hill-country church; no description of its building has been found in the sources reviewed. The inland position offers some shelter from coastal surge while remaining exposed to wind and heavy rainfall during major storm events.
 
 ## Clergy
-Cavaliers has been served within the **northern St. Andrew deanery circuit** under shared clergy arrangements with the Stony Hill circuit.
+Cavaliers is served within the **Kingston Region's St. Andrew Deanery**; since at least 1891 it has shared its clergy with Stony Hill.
 
 ## Notable Facts
 The dedication to **St. Christopher** — whose name means "Christ-bearer" (feast day **25 July** in the Western tradition) — connects the church to the tradition of the patron saint who carries others safely across difficult terrain, resonant for a hillside community.

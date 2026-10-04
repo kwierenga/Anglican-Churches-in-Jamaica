@@ -1,5 +1,5 @@
 # St. Jude's, Slipe
-**St. Elizabeth** · Mission · active
+**St. Elizabeth** · Church · active
 
 St. Jude's Anglican Mission serves Slipe, a small farming settlement in western St. Elizabeth situated between the historic towns of Lacovia and Black River, near the ecologically significant Lower Black River Morass. The mission operates under the pastoral oversight of St. Thomas' Anglican Church in Lacovia as part of the St. Thomas' Cure -- one of the oldest Anglican charges in this part of Jamaica, documented since at least 1723. Its status as a "Mission" was formally recorded during the 2015 Diocesan Synod. The dedication to St. Jude -- patron saint of lost causes and desperate situations -- carries a particular resonance for a small rural community that has persevered through centuries of hardship, from slavery and emancipation to hurricanes and economic change.
 

@@ -14,17 +14,17 @@ St. Jude's Anglican Church serves **Bourbon**, a small farming district in the h
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
-**Foundation of St. Jude's.** Bourbon sits in the hills south of Maidstone, about 3 km west-north-west of Cooper's Hill and 6 km west of Fellowship. The Anglican Diocese established St. Jude's as a mission chapel to serve this area, as part of its comprehensive mission network across Portland's interior.
+**Foundation of St. Jude's.** Bourbon sits in the hills south of Maidstone, about 3 km west-north-west of Cooper's Hill and 5 km west-north-west of Fellowship. In 1853 Bourbon was one of four Portland properties licensed to the Rio Grande Copper Mine Company. St. Jude's is a chapel-of-ease serving this area; no record of its foundation date has been found.
 
-**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio. Jamaica's independence on **6 August 1962** found St. Jude's a settled rural mission.
+**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought heavy rain and wind to Portland's interior; the Bourbon community and congregation were in the affected zone.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay far to the east of the landfall, but the storm's rains brought flooding and landslides to the parish.
 
 ## Architecture
-St. Jude's is a small masonry chapel in the interior hills of Portland. The building sits in the hilly terrain of the Bourbon district, exposed to Portland's extraordinary annual rainfall and the landslide risk associated with steep terrain during major storm events.
+No detailed description of the building has been found. The chapel sits in the hilly terrain of the Bourbon district, exposed to Portland's extraordinary annual rainfall and the landslide risk associated with steep terrain during major storm events.
 
 ## Clergy
-Bourbon has been served within the **Portland deanery** under shared clergy arrangements; the diocesan directory lists "St. Jude's – Bourbon C/E" in the Fellowship cure, with St. Paul's Moore Town, St. Luke's Comfort Castle, St. John's Cooper's Hill and St. Michael's John's Hall. As a small interior chapel, it depends on lay leaders for its regular pastoral life.
+Bourbon is in the **Portland deanery** of the Diocese's **Kingston Region**; the diocesan directory lists "St. Jude's – Bourbon C/E" in the Fellowship cure, with St. Paul's Moore Town, St. Luke's Comfort Castle, St. John's Cooper's Hill and St. Michael's John's Hall.
 
 ## Notable Facts
 **St. Jude** is invoked in Catholic and Anglican tradition as the **patron of difficult and desperate causes** (feast day **28 October**) — a dimension of the saint's intercessory role that resonates across Jamaica's rural communities who have faced repeated hurricane devastation across the centuries. The community name **Bourbon** is drawn from the French royal house, suggesting a French-Caribbean estate-naming connection — Bourbon was also the colonial name of Réunion in the Indian Ocean — and may reflect the influence of French settlers or estate proprietors on Jamaica's eastern parishes.

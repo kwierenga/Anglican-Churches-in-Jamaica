@@ -1,7 +1,7 @@
 # St. Christopher's, Sherwood Forest
 **Portland** · Church · active
 
-St. Christopher's Anglican Church serves **Sherwood Forest**, a community in the interior hill country of Portland parish in the hilly terrain east of Port Antonio. The dedication to **St. Christopher**, the patron saint of travellers (feast day **25 July** in the West, also commemorated 9 May), is fitting for a church in the hills where road access was difficult and congregation members travelled on foot or by mule to worship.
+St. Christopher's Anglican Church serves **Sherwood Forest**, a community in the interior hill country of Portland parish in the hilly terrain east of Port Antonio. The dedication to **St. Christopher**, the patron saint of travellers (feast day **25 July** in the West, also commemorated 9 May), is a fitting one for a hill church.
 
 ## History
 **English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland hinterland remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729.
@@ -12,19 +12,19 @@ St. Christopher's Anglican Church serves **Sherwood Forest**, a community in the
 
 **Sam Sharpe (1831), Emancipation (1838).** In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, planters and Anglican clergy formed the **Colonial Church Union** to silence Nonconformist missionaries and destroy their chapels; **Sam Sharpe** was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica. Emancipation came in 1834, with full freedom on **1 August 1838**. **Christ Church Port Antonio** was completed around **1840** under Bishop **Christopher Lipscomb**.
 
-**Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; the first shipment reached Jersey City in 1871. Baker's Boston Fruit Company became **United Fruit Company in 1899**.
+**Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; the cargo of 160 bunches reached Jersey City later that year. Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
-**Foundation of St. Christopher's.** Sherwood Forest developed as an interior community of Portland in the hilly country east of Port Antonio, part of the post-Emancipation agricultural landscape of the parish interior. The Anglican Diocese established St. Christopher's as a mission chapel to serve the local farming community. The evocative English name **Sherwood Forest** — echoing the legendary home of Robin Hood — is one of many Jamaican place names that transplant English landscape names into the tropical interior.
+**Foundation of St. Christopher's.** Sherwood Forest developed as an interior community of Portland in the hilly country east of Port Antonio, part of the post-Emancipation agricultural landscape of the parish interior. When St. Christopher's was founded is not recorded in the sources reviewed. The evocative English name **Sherwood Forest** — echoing the legendary home of Robin Hood — is one of many Jamaican place names that transplant English landscape names into the tropical interior.
 
-**Twentieth century and Independence.** Tourism grew at Port Antonio; **Errol Flynn** owned Navy Island from the 1940s. The **1903 hurricane** had earlier damaged Christ Church and the banana industry. Jamaica's independence on **6 August 1962** found St. Christopher's a settled rural mission.
+**Twentieth century and Independence.** Tourism grew at Port Antonio; **Errol Flynn** owned Navy Island from the 1940s. The **1903 hurricane** had earlier damaged Christ Church and the banana industry. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought heavy rain and wind to the interior hills of Portland; the Sherwood Forest community and congregation were in the affected zone.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay well east of the storm's track across western and central Jamaica.
 
 ## Architecture
-St. Christopher's is a small masonry chapel in the interior hill country of Portland. The building is set in the hilly terrain of Sherwood Forest, in a landscape subject to the heavy rainfall of Portland's interior — some of the highest annual totals in Jamaica. The church's elevated position creates wind exposure and landslide risk during major storm events.
+St. Christopher's stands in the hilly terrain of Sherwood Forest; no published description of the building has been found. It is in a landscape subject to the heavy rainfall of Portland's interior — some of the highest annual totals in Jamaica. The hill setting brings wind exposure and landslide risk during major storm events.
 
 ## Clergy
-Sherwood Forest has been served within the **Portland deanery** under shared clergy arrangements. Lay leaders sustain the church's regular pastoral life between clerical visits.
+Sherwood Forest is served within the **Portland deanery** under shared clergy arrangements.
 
 ## Notable Facts
 **Sherwood Forest's** English name — echoing the legendary home of Robin Hood — is one of many Jamaican place names that transplant English landscape names into the tropical interior. The Portland interior is dense with such names, reflecting the estate-naming conventions of the plantation era.

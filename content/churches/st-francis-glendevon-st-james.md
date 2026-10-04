@@ -1,5 +1,5 @@
 # St. Francis', Glendevon
-**St. James** · Mission · active
+**St. James** · Church · active
 
 St. Francis Mission is the Anglican church in **Glendevon**, a densely populated and often-challenged inner-city community above Montego Bay. Founded as an outreach mission of St. James Parish Church, it provides a critical anchor of stability, offering not only worship but also vital youth programmes, a basic school, and community support. The mission holds international renown as the spiritual home of **The Rt. Rev. Rose Hudson-Wilkin**, who grew up there before becoming a Chaplain to Queen Elizabeth II and later **Bishop of Dover** in the Church of England.
 

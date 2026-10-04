@@ -1,7 +1,7 @@
 # Church of the Resurrection, Duhaney Park
 **St. Andrew** · Church · active
 
-The Church of the Resurrection serves **Duhaney Park**, a large residential community in southern St. Andrew that developed as one of Kingston's major housing schemes in the mid-20th century. The Easter dedication reflects the central Christian proclamation of Christ's rising from the dead.
+The Church of the Resurrection serves **Duhaney Park**, a large residential community in south-western St. Andrew that developed as one of Kingston's major housing schemes in the mid-20th century. The Easter dedication reflects the central Christian proclamation of Christ's rising from the dead.
 
 ## History
 **English conquest (1655) and St. Andrew parish (1664).** Penn and Venables's English expedition captured Jamaica from Spain in May **1655**. **St. Andrew parish was established in 1664** — one of Jamaica's original parishes — with the first rector Rev. James Zellers; in **1667** Charles II granted **600 acres of glebe land** to St. Andrew Parish Church at Half-Way-Tree, embedding the church within the colonial plantation system.
@@ -14,20 +14,20 @@ The Church of the Resurrection serves **Duhaney Park**, a large residential comm
 
 **1872 capital, 1907 earthquake, 1923 KSAC.** The capital moved from Spanish Town to **Kingston in 1872**. The **14 January 1907 earthquake** destroyed much of Kingston; under Nuttall's reconstruction programme, ten churches were consecrated within a single month in **January 1911**. The **Kingston and St. Andrew Corporation (KSAC)** unified the two parishes for civic administration in **1923**.
 
-**Foundation of the Church of the Resurrection.** **Duhaney Park** was developed as a government housing scheme in the post-independence era, providing planned residential accommodation for Kingston's growing population. As new communities developed in the housing schemes of southern St. Andrew, the Anglican Diocese established churches to serve them. The Church of the Resurrection was planted in Duhaney Park as part of this urban expansion of the Diocese's ministry.
+**Foundation of the Church of the Resurrection.** **Duhaney Park** was built from about 1963–64 by the Matalon family — one of the earliest of the large 1960s housing schemes, financed under the Government's Mortgage Insurance Scheme — providing planned residential accommodation for Kingston's growing population. The Church of the Resurrection was planted to serve the new community; its founding date has not been found, but it was an established congregation with its own assistant priest by 1978.
 
-**Twentieth century and Independence.** Bishop **Percival Gibson** (1956–1967) was the first black Jamaican Bishop of Jamaica. Jamaica's independence on **6 August 1962** found the post-war housing schemes filling out southern St. Andrew.
+**Twentieth century and Independence.** Bishop **Percival Gibson** (1956–1967) was the first black Jamaican Bishop of Jamaica. Jamaica's independence on **6 August 1962** came as the new housing schemes of south-western St. Andrew were being planned and built.
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to Kingston.
 
 ## Architecture
-The Church of the Resurrection is a modest masonry chapel of the kind erected by the Anglican Diocese for new urban communities in mid- to late-twentieth-century St. Andrew. The structure is functional rather than ornate — a simple rectangular nave, a modest entrance, and a small churchyard — suited to a planned-community congregation.
+The Church of the Resurrection is a twentieth-century church built for a planned-community congregation; no description of its design has been found in the sources reviewed.
 
 ## Clergy
-Duhaney Park has been served within the **southern St. Andrew deanery circuit**, connected to the urban ministry network of the Kingston metropolitan area.
+Duhaney Park is served within the **Kingston Region's St. Andrew Deanery**; in 2015 the cure also included St. Paul's, Tower Hill.
 
 ## Notable Facts
-**Duhaney Park** is one of several large residential communities in southern St. Andrew developed from the 1950s onward as the Kingston metropolitan area expanded to accommodate population growth. The **Resurrection** dedication — the central proclamation of Easter — is one of the more theologically deliberate Anglican dedications in Jamaica, naming a doctrine rather than a saint.
+**Duhaney Park** is one of several large residential communities in south-western St. Andrew developed from the 1950s onward as the Kingston metropolitan area expanded to accommodate population growth. The **Resurrection** dedication — the central proclamation of Easter — is one of the more theologically deliberate Anglican dedications in Jamaica, naming a doctrine rather than a saint.
 
 ## References
 - National Library of Jamaica — The History of Kingston and St. Andrew (Liguanea origin, 1664 parish founding, 1923 KSAC amalgamation, Half Way Tree Parish Church): [nlj.gov.jm](https://nlj.gov.jm/)

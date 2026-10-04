@@ -1,12 +1,12 @@
 # St. Luke's, Comfort Castle
 **Portland** · Church · active
 
-St. Luke's Anglican Church serves **Comfort Castle**, a community in the **Rio Grande Valley** of Portland near Moore Town. The Comfort Castle area lies in one of Jamaica's most dramatic river valleys, in a landscape of extraordinary natural beauty and extraordinary rainfall. A reviewer notes the church is "nestled within the lush landscapes of the Rio Grande Valley."
+St. Luke's Anglican Church serves **Comfort Castle**, a community in the upper **Rio Grande Valley** of Portland, a few kilometres upriver from Moore Town. The Comfort Castle area lies in one of Jamaica's most dramatic river valleys, in a landscape of extraordinary natural beauty and extraordinary rainfall.
 
 ## History
 **English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland hinterland remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729.
 
-**The First Maroon War (1728–1739) and Nanny — and the Rio Grande valley.** The **Windward Maroons** under **Quao** and **Nanny** controlled the Blue Mountains and John Crow Mountains, with the **Rio Grande valley** as the heartland of their territory. A 1740 land patent granted Nanny 500 acres, land that forms the present site of **Moore Town**, just up the Rio Grande from Comfort Castle. **Nanny of the Maroons** was declared Jamaica's only female National Hero in 1975.
+**The First Maroon War (1728–1739) and Nanny — and the Rio Grande valley.** The **Windward Maroons** under **Quao** and **Nanny** controlled the Blue Mountains and John Crow Mountains, with the **Rio Grande valley** as the heartland of their territory. A 1740 land patent granted Nanny 500 acres, land that forms the present site of **Moore Town**, a few kilometres down the Rio Grande from Comfort Castle. **Nanny of the Maroons** was declared Jamaica's only female National Hero in 1975.
 
 **Slavery and the planter church.** Sugar estates occupied the fertile coastal lowlands; coffee thrived in the hills. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
 
@@ -14,20 +14,20 @@ St. Luke's Anglican Church serves **Comfort Castle**, a community in the **Rio G
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; Baker's Boston Fruit Company became **United Fruit Company in 1899**, and the Rio Grande valley became a major banana-producing zone.
 
-**Foundation of St. Luke's.** The Anglican Diocese established St. Luke's to serve the Comfort Castle community, dedicated to the physician apostle and evangelist. The church has served successive generations of the valley community through the challenges of life in one of Jamaica's most remote inhabited landscapes.
+**Foundation of St. Luke's.** St. Luke's, dedicated to the physician and evangelist, serves the Comfort Castle community; no record of its foundation date has been found, but an Anglican elementary school was recorded at Comfort Castle in 1889, and by 1890 St. Luke's is recorded among Portland's Anglican chapels. The church has served successive generations of the valley community through the challenges of life in one of Jamaica's most remote inhabited landscapes.
 
-**Twentieth century, Errol Flynn, and Independence.** The Rio Grande Valley is one of Jamaica's premier nature tourism destinations, with **bamboo rafting** on the Rio Grande offered as a visitor experience from Port Antonio since the 1940s — a tradition associated with **Errol Flynn**, who popularised the river rafting trip from Navy Island. The **1903 hurricane** had earlier damaged Christ Church Port Antonio and devastated the banana industry. Jamaica's independence on **6 August 1962** found St. Luke's a settled valley mission.
+**Twentieth century, Errol Flynn, and Independence.** The Rio Grande Valley is one of Jamaica's premier nature tourism destinations, with **bamboo rafting** on the lower Rio Grande — once a way of carrying bananas downriver — offered to visitors since the mid-twentieth century and popularised by **Errol Flynn**, who owned Navy Island off Port Antonio. The **1903 hurricane** had earlier damaged Christ Church Port Antonio and devastated the banana industry. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought extraordinary rainfall to the Rio Grande Valley; Comfort Castle was in the severely affected zone, with flooding and landslide risk across the valley.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay far to the east of the landfall, but the storm's rains brought flooding and landslides to the parish.
 
 ## Architecture
-St. Luke's is confirmed by Google Places. A reviewer describes the church as situated within the lush landscapes of the Rio Grande Valley, speaking to both the extraordinary natural setting and the isolation of the congregation. The valley position creates compound flood risk — the **Rio Grande** is subject to flash flooding during the extraordinary rainfall events that Portland's interior receives — and the surrounding mountain slopes create landslide risk.
+No detailed description of the building has been found. The church stands amid the lush landscapes of the upper Rio Grande Valley, an extraordinary natural setting that also isolates the congregation. The valley position creates compound flood risk — the **Rio Grande** is subject to flash flooding during the extraordinary rainfall events that Portland's interior receives — and the surrounding mountain slopes create landslide risk.
 
 ## Clergy
-Comfort Castle has been served within the **Portland deanery**. The remote valley location means the church depends significantly on lay leaders for its regular pastoral life, with the difficult road access making regular clerical visits challenging.
+St. Luke's is in the **Portland deanery** of the Diocese's **Kingston Region**, one of the churches in the cure of **All Saints', Fellowship**, with Moore Town, Cooper's Hill, John's Hall and Bourbon. The remote valley location likely means the church depends significantly on lay leaders for its regular pastoral life, with the difficult road access making regular clerical visits challenging.
 
 ## Notable Facts
-The dedication to **St. Luke** — physician and evangelist, whose feast day is **18 October** — falls late in the Atlantic hurricane season and is a common Anglican choice for communities that have endured storm damage. Comfort Castle and the Rio Grande valley communities live alongside **Errol Flynn's bamboo-rafting** tourism economy while maintaining their own deep-rooted agricultural and Maroon-adjacent community traditions.
+The dedication to **St. Luke** — physician and evangelist, whose feast day is **18 October** — is a widespread Anglican dedication. Comfort Castle lies upriver of the **bamboo-rafting** tourism that Errol Flynn popularised on the Rio Grande, its communities maintaining their own deep-rooted agricultural and Maroon-adjacent community traditions.
 
 ## References
 - National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)

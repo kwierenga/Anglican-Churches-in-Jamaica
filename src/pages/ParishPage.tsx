@@ -5,7 +5,7 @@ import { responsiveSrc } from '../lib/cloudinary'
 import { getCatalog, loadSearchIndex } from '../lib/search'
 import { PARISH_BY_SLUG, parishColor, type ParishInfo } from '../lib/parishes'
 import Button from '../components/Button'
-import Badge from '../components/Badge'
+import Badge, { CONDITION_LABEL } from '../components/Badge'
 import type { ChurchRow } from '../lib/schemas'
 
 const CLOUDINARY_BASE = 'https://res.cloudinary.com/kwierenga/image/upload'
@@ -15,7 +15,6 @@ const CLASSIFICATION_LABEL: Record<ChurchRow['classification'], string> = {
   parish_church: 'Parish Church',
   church: 'Church',
   chapel: 'Chapel',
-  mission: 'Mission',
   ruin: 'Ruin',
 }
 
@@ -24,8 +23,7 @@ const CLASSIFICATION_ORDER: Record<ChurchRow['classification'], number> = {
   parish_church: 1,
   church: 2,
   chapel: 3,
-  mission: 4,
-  ruin: 5,
+  ruin: 4,
 }
 
 export default function ParishPage() {
@@ -170,6 +168,9 @@ function ChurchGroup({ title, churches, accent }: { title: string; churches: Chu
               <Badge>{CLASSIFICATION_LABEL[c.classification]}</Badge>
             </div>
             {c.town && <p className="text-sm text-gray-500 mt-1 font-body">{c.town}</p>}
+            {c.building_condition && (
+              <Badge tone={c.building_condition} className="mt-2">{CONDITION_LABEL[c.building_condition]}</Badge>
+            )}
           </a>
         ))}
       </div>

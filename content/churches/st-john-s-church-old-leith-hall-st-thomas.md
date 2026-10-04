@@ -4,7 +4,7 @@
 The Old St. John's Church at **Leith Hall** is recorded on this site as a ruined Anglican church at Leith Hall, a coastal community just south of Port Morant in eastern St. Thomas; no published description or history of the building has been found. It is distinct from the active St. Barnabas' Anglican Church in nearby Port Morant.
 
 ## History
-**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with the first rector appointed in **1666**.
+**English rule (1655) and the founding parish.** Under English rule from **1655**, St. Thomas was one of Jamaica's original parishes — originally **"St. Thomas-in-the-East"** with its first minister, a Mr. Nicholas, assigned by the Council in **1664** (he settled at Port Morant and had died by that October).
 
 **Sugar economy and slavery.** Leith Hall was itself an estate in St. Thomas-in-the-East, recorded in the Legacies of British Slavery database. North-east of Port Morant lay the **Plantain Garden River valley**, whose fertile plain carried several of the parish's most successful sugar estates from the late seventeenth century, among them **Golden Grove, Holland and Amity Hall**; Stokes Hall, the first sugar estate in the area, stood in the hills between the valley and the sea. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
 

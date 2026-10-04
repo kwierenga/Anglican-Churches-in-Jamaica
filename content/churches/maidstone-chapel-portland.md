@@ -1,7 +1,7 @@
 # Maidstone Chapel
 **Portland** · Chapel · active
 
-Maidstone Chapel is recorded in our inventory as an Anglican chapel in the **Maidstone** district of Portland, in the parish's eastern interior. (Note: a separate Maidstone heritage site is in **Manchester** — a Moravian-founded free village dating from 1840 — and is sometimes confused with this Portland entry. The two are distinct communities in different parishes.)
+Maidstone Chapel is recorded in our inventory as an Anglican chapel in the **Maidstone** district of Portland, in the parish's interior hills west of Port Antonio. (Note: a separate Maidstone heritage site is in **Manchester** — a Moravian-founded free village dating from 1840 — and is sometimes confused with this Portland entry. The two are distinct communities in different parishes.)
 
 ## History
 **English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland hinterland remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729. The original Spanish-era settlement of the area was minimal; English development followed the 1723 parish foundation.
@@ -14,23 +14,23 @@ Maidstone Chapel is recorded in our inventory as an Anglican chapel in the **Mai
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. After Emancipation, Portland's economy shifted dramatically when, in **1870**, the American **Captain Lorenzo Dow Baker** shipped a first cargo of **160 bunches** of bananas from Jamaica to Jersey City — a moment that displaced sugar and made Portland the centre of Jamaica's banana economy for the late 19th and early 20th centuries. Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
-**Foundation of the Maidstone Chapel.** The Anglican Diocese established a network of mission chapels across Portland's interior to serve the small farming and banana-labouring communities of the parish. Maidstone Chapel — like the small chapels at Comfort Castle, Birnamwood, Sherwood Forest, and others scattered across the Portland interior — represents that wider mission presence. No substantive foundational date or detailed building history for the Portland Maidstone Chapel has been identified in the public heritage sources reviewed.
+**Foundation of the Maidstone Chapel.** Small Anglican chapels serve farming communities across Portland's interior. Maidstone Chapel — like the small chapels at Comfort Castle, Birnamwood, Sherwood Forest, and others scattered across the Portland interior — represents that wider mission presence. No substantive foundational date or detailed building history for the Portland Maidstone Chapel has been identified in the public heritage sources reviewed.
 
-**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Jamaica's independence on **6 August 1962** found Maidstone Chapel a settled rural worship point.
+**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought heavy rain to Portland's interior; the Maidstone area was in the affected zone.
+**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay well east of the storm's track across western and central Jamaica.
 
 ## Architecture
-Maidstone Chapel is a small rural building of the kind erected by the Diocese for chapel use across rural Portland. The hill-country position of the Portland interior creates exposure to the heavy rainfall typical of the parish — Portland is one of the wettest parishes in Jamaica.
+No published description of the chapel building has been found. The hill-country position of the Portland interior creates exposure to the heavy rainfall typical of the parish — Portland is one of the wettest parishes in Jamaica.
 
 ## Clergy
-The chapel has been served within the **Eastern Jamaica Region** of the Diocese, grouped with the cure churches and missions of the Portland Anglican network.
+The chapel (listed by the diocese as 'Maidstone C/E') is served within the **Portland deanery** of the diocese's **Kingston Region**, grouped with the cure churches and missions of the Portland Anglican network.
 
 ## Notable Facts
-Many of Portland's chapels were established during the post-1870 Nuttall expansion to serve dispersed banana-economy communities. The **Maidstone** in Manchester (1840) — sometimes confused with this Portland Maidstone — was a Moravian-led free village rather than an Anglican settlement, illustrating the variety of denominational foundations in post-Emancipation Jamaica.
+Many of Portland's small chapels are thought to date from the post-1870 Nuttall expansion to serve dispersed banana-economy communities. The **Maidstone** in Manchester (1840) — sometimes confused with this Portland Maidstone — was a Moravian-led free village rather than an Anglican settlement, illustrating the variety of denominational foundations in post-Emancipation Jamaica.
 
 ## References
-- Diocese of Jamaica & The Cayman Islands — Eastern Jamaica Region directory: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=632)
+- Diocese of Jamaica & The Cayman Islands — Kingston Region directory: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=632)
 - Jamaica National Heritage Trust — Portland Parish heritage sites: [jnht.com](http://www.jnht.com/portland.php)
 - Parish Histories of Jamaica Project — *The History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/wp-content/uploads/2019/08/The-History-of-Portland.pdf)
 - Jamaica Information Service — Portland heritage sites: [jis.gov.jm](https://jis.gov.jm/information/jamaica-heritage-sites/portland-heritage-sites/)

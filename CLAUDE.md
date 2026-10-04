@@ -27,7 +27,7 @@ Because the URLs are real, `scripts/prerender.ts` must emit a matching `dist/<ro
 ### Data Pipeline
 
 CSV files in `data/` are the source of truth:
-- `data/churches.csv` — 299 churches with id, name, parish, classification, status, coordinates
+- `data/churches.csv` — 299 churches with id, name, parish, classification, status, coordinates, town, dates, building condition
 - `data/media.csv` — image/video links (Cloudinary URLs) keyed by church_id
 
 `scripts/build-data.ts` validates CSVs with Zod schemas (`src/lib/schemas.ts`) and outputs to `data/build/`:
@@ -37,6 +37,13 @@ CSV files in `data/` are the source of truth:
 - `architecture-index.json` / `clergy-index.json` — derived from the narratives
 
 Church history content lives as markdown files in `content/churches/` — one per church, all 299 present.
+
+Column meanings (decided Sept 2026 — keep them separate):
+- `classification` is what the building is: cathedral / parish_church / church / chapel / ruin. "Mission" is not a class — almost every rector-less congregation is a mission of some cure, so the narrative states the cure instead.
+- `status` is the congregation (active / inactive / ruin); `building_condition` (damaged / destroyed, usually empty) is the building. A congregation worshipping in a school after Hurricane Melissa is `active` + `destroyed`, not `ruin`.
+- `parish` is the civil parish the building stands in, even when its cure or deanery is in another (Clifton Lodge: St. Ann, St. Mary deanery).
+- `founded` (congregation), `built` (present building), `consecrated` (present building) are different facts; fill one only with a source, cited in `dates_source`.
+- `town` is a place name only — no parentheticals or "District"; it feeds `displayName`. Kingston churches use their street (known that way).
 
 Ids are URLs, so they are kept when a church's town or parish is corrected; an id's parish suffix is not a reliable guide to its parish — read the `parish` column.
 

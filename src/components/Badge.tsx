@@ -12,6 +12,8 @@ import type { ReactNode } from 'react'
 export type BadgeTone =
   // church state
   | 'active' | 'inactive' | 'ruin' | 'classification'
+  // building state, independent of the congregation's status
+  | 'damaged' | 'destroyed'
   // any state, on a crimson or navy band
   | 'onDark'
   // feed state + categories
@@ -25,6 +27,9 @@ const TONES: Record<BadgeTone, string> = {
   inactive:       'bg-navy/10 text-navy/70 border border-navy/20',
   ruin:           'bg-crimson/10 text-crimson border border-crimson/30',
   classification: 'bg-crimson/10 text-crimson',
+  // Dashed, so a lost building never reads as a lost congregation (ruin).
+  damaged:        'bg-white text-gray-700 border border-dashed border-gray-400',
+  destroyed:      'bg-white text-crimson border border-dashed border-crimson/50',
   // The light tones above wash out on a coloured header; this one doesn't.
   onDark:         'bg-white/15 text-white border border-white/30',
 
@@ -49,6 +54,11 @@ export function statusTone(status: string): BadgeTone {
   if (status === 'ruin') return 'ruin'
   return 'inactive'
 }
+
+export const CONDITION_LABEL = {
+  damaged: 'Building damaged',
+  destroyed: 'Building destroyed',
+} as const
 
 /** Map a feed item's category string to its badge tone. */
 export function categoryTone(category: string): BadgeTone {
