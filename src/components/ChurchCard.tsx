@@ -4,20 +4,10 @@ import { useQueryState } from '../lib/state'
 import { buildSrcSet, responsiveSrc } from '../lib/cloudinary'
 import { contributeMailto } from '../lib/site'
 import { isMarkdown } from '../lib/content'
+import { loadChurchData } from '../lib/churchData'
 import { to } from '../lib/router'
 import Button from './Button'
 import type { MediaRow } from '../lib/schemas'
-
-type MediaIndex = Record<string, MediaRow[]>
-let _mediaIndex: MediaIndex | null = null
-async function getMediaIndex(): Promise<MediaIndex> {
-  if(_mediaIndex) return _mediaIndex
-  const res = await fetch(`${import.meta.env.BASE_URL}data/build/media-index.json`)
-  // Cache only a successful load, so one failed fetch isn't "no photos" all session.
-  if (!res.ok) return {}
-  _mediaIndex = await res.json()
-  return _mediaIndex!
-}
 
 interface Preview {
   name: string
@@ -28,10 +18,14 @@ interface Preview {
 // Pull a lightweight preview out of the full markdown: the title, the
 // parish · classification · status line, and the first real paragraph.
 // The full narrative is rendered only on the canonical church page.
+// Title and meta line are read line by line: they sit on consecutive lines
+// with no blank between, so splitting on blank lines alone put both into the
+// heading, asterisks and all.
 function previewFromMarkdown(md: string): Preview {
+  const lines = md.split('\n')
+  const name = (lines.find(l => l.startsWith('# ')) ?? '').replace(/^#\s+/, '').trim()
+  const meta = (lines.find(l => /^\*\*[^*]+\*\*\s*·/.test(l)) ?? '').replace(/\*\*/g, '').trim()
   const blocks = md.split(/\n\s*\n/).map(b => b.trim()).filter(Boolean)
-  const name = (blocks.find(b => b.startsWith('# ')) ?? '').replace(/^#\s+/, '')
-  const meta = (blocks.find(b => b.startsWith('**')) ?? '').replace(/\*\*/g, '')
   const lead = blocks.find(b => !b.startsWith('#') && !b.startsWith('**') && b.length > 40) ?? ''
   return { name, meta, lead }
 }
@@ -49,9 +43,9 @@ export default function ChurchCard(){
     setStatus('loading')
     Promise.all([
       fetch(`${import.meta.env.BASE_URL}content/churches/${id}.md`).then(r=> isMarkdown(r) ? r.text() : ''),
-      getMediaIndex()
-    ]).then(([md, idx])=>{
-      setMedia(idx[id]?.filter(m=>m.type==='image') ?? [])
+      loadChurchData(id),
+    ]).then(([md, data])=>{
+      setMedia((data?.media ?? []).filter(m=>m.type==='image'))
       if (md) { setPreview(previewFromMarkdown(md)); setStatus('ready') }
       else { setPreview(null); setStatus('missing') }
     }).catch(()=>{
@@ -84,18 +78,25 @@ export default function ChurchCard(){
         <div className="flex gap-3 overflow-x-auto pb-2 mb-4">
           {media.map((m, i) => (
             <figure key={i} className="shrink-0 m-0">
-              <img
-                src={responsiveSrc(m.url, 320, { height: 240, crop: 'fill' })}
-                srcSet={buildSrcSet(m.url, { widths: [320, 480, 640, 800], height: 240, crop: 'fill' })}
-                sizes="(max-width: 640px) 50vw, 320px"
-                alt={m.caption}
-                loading={i === 0 ? 'eager' : 'lazy'}
-                decoding="async"
-                width={320}
-                height={240}
-                className="h-40 w-auto rounded object-cover cursor-zoom-in"
+              {/* A button, so the lightbox opens from the keyboard too. */}
+              <button
+                type="button"
                 onClick={() => setLightbox(m)}
-              />
+                aria-label={`View larger: ${m.caption || preview?.name || 'photograph'}`}
+                className="block cursor-zoom-in rounded"
+              >
+                <img
+                  src={responsiveSrc(m.url, 320, { height: 240, crop: 'fill' })}
+                  srcSet={buildSrcSet(m.url, { widths: [320, 480, 640, 800], height: 240, crop: 'fill' })}
+                  sizes="(max-width: 640px) 50vw, 320px"
+                  alt={m.caption}
+                  loading={i === 0 ? 'eager' : 'lazy'}
+                  decoding="async"
+                  width={320}
+                  height={240}
+                  className="h-40 w-auto rounded object-cover"
+                />
+              </button>
               {/* Same rule as the church page: a missing credit is said, not hidden,
                   and a credit is shown even when there's no caption. */}
               <figcaption className="text-xs text-gray-500 mt-1 max-w-[12rem]">

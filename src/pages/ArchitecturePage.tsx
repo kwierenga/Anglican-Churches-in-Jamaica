@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { getCatalog, loadSearchIndex } from '../lib/search'
 import { to } from '../lib/router'
 import { responsiveSrc, buildSrcSet } from '../lib/cloudinary'
-import type { ChurchRow, MediaRow } from '../lib/schemas'
+import type { ChurchRow } from '../lib/schemas'
 
 type StyleKey = 'georgian' | 'gothic_revival' | 'vernacular' | 'estate_chapel' | 'modernist'
 type StyleIndex = Record<StyleKey, string[]>
@@ -61,7 +61,6 @@ const STYLES: StyleMeta[] = [
 export default function ArchitecturePage() {
   const [index, setIndex] = useState<StyleIndex | null>(null)
   const [catalog, setCatalog] = useState<ChurchRow[]>(getCatalog())
-  const [media, setMedia] = useState<Record<string, MediaRow[]>>({})
   // Read once on mount — the page mounts fresh when reached via a ?style= cross-link.
   const [focusStyle] = useState(() => new URLSearchParams(location.search).get('style') ?? '')
 
@@ -70,10 +69,6 @@ export default function ArchitecturePage() {
       .then(r => r.ok ? r.json() : null)
       .then(setIndex)
       .catch(() => setIndex(null))
-    fetch(`${import.meta.env.BASE_URL}data/build/media-index.json`)
-      .then(r => r.ok ? r.json() : {})
-      .then(setMedia)
-      .catch(() => setMedia({}))
     loadSearchIndex().then(() => setCatalog(getCatalog()))
   }, [])
 
@@ -89,19 +84,19 @@ export default function ArchitecturePage() {
   // Pick one photographed exemplar per style — the most-photographed church that
   // describes the style — preferring a distinct church for each so the page shows
   // variety. Falls back to the top match if all its churches are already shown.
+  // The catalogue carries each church's photo count and first photograph, so
+  // this needs no media index.
   const usedExemplarIds = new Set<string>()
-  const exemplarByStyle: Partial<Record<StyleKey, { church: ChurchRow; image: MediaRow }>> = {}
+  const exemplarByStyle: Partial<Record<StyleKey, { church: ChurchRow; image: string }>> = {}
   for (const style of STYLES) {
     const ranked = (index?.[style.key] ?? [])
       .map(id => byId.get(id))
-      .filter((c): c is ChurchRow => Boolean(c))
-      .map(c => ({ church: c, images: (media[c.id] ?? []).filter(m => m.type === 'image') }))
-      .filter(x => x.images.length > 0)
-      .sort((a, b) => b.images.length - a.images.length || a.church.name.localeCompare(b.church.name))
-    const pick = ranked.find(x => !usedExemplarIds.has(x.church.id)) ?? ranked[0]
+      .filter((c): c is ChurchRow & { thumb: string } => Boolean(c?.thumb) && (c?.photos ?? 0) > 0)
+      .sort((a, b) => (b.photos ?? 0) - (a.photos ?? 0) || a.name.localeCompare(b.name))
+    const pick = ranked.find(c => !usedExemplarIds.has(c.id)) ?? ranked[0]
     if (pick) {
-      exemplarByStyle[style.key] = { church: pick.church, image: pick.images[0] }
-      usedExemplarIds.add(pick.church.id)
+      exemplarByStyle[style.key] = { church: pick, image: pick.thumb }
+      usedExemplarIds.add(pick.id)
     }
   }
 
@@ -149,8 +144,8 @@ export default function ArchitecturePage() {
                     className="group block mb-6 overflow-hidden rounded-lg border border-gray-200 relative max-w-3xl"
                   >
                     <img
-                      src={responsiveSrc(exemplar.image.url, 1000, { height: 380, crop: 'fill' })}
-                      srcSet={buildSrcSet(exemplar.image.url, { widths: [600, 800, 1000, 1200], height: 380, crop: 'fill' })}
+                      src={responsiveSrc(exemplar.image, 1000, { height: 380, crop: 'fill' })}
+                      srcSet={buildSrcSet(exemplar.image, { widths: [600, 800, 1000, 1200], height: 380, crop: 'fill' })}
                       sizes="(max-width: 768px) 100vw, 768px"
                       alt={`${exemplar.church.displayName ?? exemplar.church.name} — a representative example of ${style.title} architecture`}
                       loading="lazy"

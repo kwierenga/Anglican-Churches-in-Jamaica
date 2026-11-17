@@ -4,7 +4,7 @@
 St. John's Anglican Church serves **Palmers Cross**, an inland community on the plain of Clarendon about 3.5 km east-south-east of May Pen, beside the site of Clarendon's original parish church at The Cross.
 
 ## History
-**Founding of the parish (1664).** Clarendon parish was created in **1664**, nine years after the English seizure of Jamaica from Spain (**1655**), and named for **Sir Edward Hyde, 1st Earl of Clarendon** (1609–1674), Lord High Chancellor of England under Charles II. The original parish church was the **Church of the White Cross** at "The Cross" — by tradition the third Anglican church founded in Jamaica. **St. Paul's Chapelton** was built as a chapel of ease, traditionally dated to **1666**, and later became the parish church after the Cross Church fell into ruin.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Clarendon parish page](../../parish/clarendon/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Vere parish and the southern plain (1673–1867).** **Vere** was carved out as a separate sugar-plain parish in **1673**, taking in the southern coastal plain. **St. Peter's Alley** (1671) was Vere's parish church, and Vere's economy rested on sugar estates worked by enslaved Africans. Palmers Cross itself lies beside The Cross, whose Cross Church was the parish church of Clarendon, not Vere, when the two parishes were divided. Vere was reabsorbed into Clarendon in **1867**, and **Law 20 of 1867** designated **May Pen** as chief town.
 

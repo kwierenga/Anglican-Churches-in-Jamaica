@@ -6,15 +6,9 @@ St. Andrew's Anglican Church in **Labyrinth**, western St. Mary, serves as a dau
 ## History
 **Pre-English era and the Battle of Rio Nuevo (1658).** **Christopher Columbus** sighted Jamaica in 1494 on his second voyage; the western St. Mary coast where Labyrinth sits lay on the path of his exploration. The **Battle of Rio Nuevo (June 1658)**, fought near the mouth of the Rio Nuevo on the St. Mary/St. Ann boundary just east of Labyrinth, saw English forces under **Colonel Edward D'Oyley** decisively defeat a Spanish expedition attempting to recapture Jamaica — the last Spanish attempt to retake the island, though guerrilla resistance lasted until 1660.
 
-**English rule (1655) and the planter church.** Under English rule from **1655**, St. Mary became a major sugar-producing parish. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
-
-**Tacky's Revolt (1760).** On Easter Monday, **7 April 1760**, **Tacky's Revolt** broke out on **Frontier and Trinity estates** near Port Maria. Tacky — a **Fante royal** from the Gold Coast of West Africa — led a rising of self-emancipated **Coromantee** people intended to overthrow British colonial rule. Over **500 Black men and women** were killed in battle, executed, or took their own lives — the most significant slave rebellion in the West Indies between the 1733 St. John insurrection and the 1791 Haitian Revolution.
-
-**Sam Sharpe (1831), Emancipation (1838).** In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, planters and Anglican clergy formed the **Colonial Church Union** to silence Nonconformist missionaries and destroy their chapels; **Sam Sharpe** was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica. Emancipation came in 1834, with full freedom on **1 August 1838**. Bishop **Christopher Lipscomb** (1824–1843) extended Anglican schools — 142 schools with 8,500 scholars by 1835.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [St. Mary parish page](../../parish/st-mary/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Foundation: Holy Trinity Retreat and its daughter chapels.** **Holy Trinity at Retreat** — built around **1835** on land donated in 1828 by the planter **Henry Rigg** (1791–1869) — is the oldest-standing Anglican church in St. Mary, and St. Andrew's Labyrinth was established as one of its **four daughter chapels** (with St. Matthew's Boscobel, St. John's Gayle, and St. Margaret's Mission at Clifton Lodge). St. Andrew's likely dates to the late 19th century, serving post-Emancipation communities in the **White River valley**.
-
-**Disestablishment (1870), Nuttall.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**.
 
 **Twentieth century and Independence.** The **banana trade** transformed the St. Mary economy in the late 19th and 20th centuries. Jamaica's independence on **6 August 1962** found St. Andrew's a settled daughter chapel of Holy Trinity Retreat.
 

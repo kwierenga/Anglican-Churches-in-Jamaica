@@ -4,9 +4,12 @@ import { PARISHES } from '../lib/parishes'
 import { loadSearchIndex, getCatalog } from '../lib/search'
 import { navigate, to } from '../lib/router'
 import { feedLink, formatFeedDate, todayInJamaica } from '../lib/feed'
+// Curated tiles live in lib/featured.ts, where build-data checks each one
+// resolves to its church, so no tile can be a dead end.
+import { FEATURED, GALLERY } from '../lib/featured'
 import Button from '../components/Button'
 import Badge, { categoryTone } from '../components/Badge'
-import type { FeedItem, MediaRow } from '../lib/schemas'
+import type { FeedItem } from '../lib/schemas'
 
 const CLOUDINARY_BASE = 'https://res.cloudinary.com/kwierenga/image/upload'
 
@@ -14,25 +17,6 @@ const CLOUDINARY_BASE = 'https://res.cloudinary.com/kwierenga/image/upload'
 const HERO_IMAGE = 'spanish-town-1_fdfjqi'
 
 const TICKER_TERMS = ['Sunday Worship', 'Church Directory', 'Heritage Sites', 'Parish Histories', 'Architecture', 'Community Life']
-
-/** Curated exemplars. The Cathedral is deliberately absent — it is the hero. */
-const FEATURED = [
-  { img: 'falmouth-1_f1ngmy', name: "St. Peter's Parish Church", loc: 'Falmouth, Trelawny', id: 'st-peter-s-parish-church-falmouth-trelawny' },
-  { img: 'black-river-1_mtzfuc', name: "St. John's Parish Church", loc: 'Black River, St. Elizabeth', id: 'st-john-s-parish-church-black-river-st-elizabeth' },
-  { img: 'lucea-1_ylkphu', name: 'Hanover Parish Church', loc: 'Lucea, Hanover', id: 'hanover-parish-church-lucea-hanover' },
-  { img: 'montego-bay-1_j6tuwf', name: 'St. James Parish Church', loc: 'Montego Bay, St. James', id: 'st-james-parish-church-sam-sharpe-square-st-james' },
-]
-
-/** Gallery strip. Each tile resolves to its church via the media index below;
- *  an image not present in data/media.csv is dropped rather than shown as a
- *  dead end. (Four earlier picks — mandeville-1, savannah-la-mar-1, georges-1,
- *  lucea-2 — were never in media.csv and so never rendered; add one there with
- *  its church and credit, then list it here.) */
-const GALLERY = [
-  'port-antonio-1_axr4uq', 'morant-bay-1_iipt39', 'st-andrew-1_souv07',
-  'port-maria-1_vbewjz', 'lacovia-1_h8jutk', 'may-pen-1_qnspzn',
-  'st-anns-bay-1_vflxsr', 'black-river-2_jjvifi',
-]
 
 const architectureCards = [
   { icon: '\u{1F3DB}', title: 'Georgian Colonial', period: '17th–18th Century', desc: 'Symmetrical stone structures with classical proportions, built by the colonial establishment as centres of civic and religious life.' },
@@ -50,16 +34,10 @@ const timelineEvents = [
   { year: '1962', title: 'Independence' },
 ]
 
-/** Cloudinary public id from a delivery URL: '.../upload/v123/foo.jpg' -> 'foo'. */
-function publicId(url: string): string {
-  return (url.split('/').pop() ?? '').replace(/\.[a-z0-9]+$/i, '')
-}
-
 export default function HomePage() {
   const [feed, setFeed] = useState<FeedItem[]>([])
   const [churchCount, setChurchCount] = useState(0)
   const [tickerPaused, setTickerPaused] = useState(false)
-  const [imageOwner, setImageOwner] = useState<Record<string, string>>({})
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data/feed.json`)
@@ -67,21 +45,6 @@ export default function HomePage() {
       .then(setFeed)
       .catch(() => setFeed([]))
     loadSearchIndex().then(() => setChurchCount(getCatalog().length))
-
-    // Reverse index: Cloudinary public id -> church id, so the gallery strip
-    // can link each photograph to the church it shows.
-    fetch(`${import.meta.env.BASE_URL}data/build/media-index.json`)
-      .then(r => r.ok ? r.json() : {})
-      .then((idx: Record<string, MediaRow[]>) => {
-        const owner: Record<string, string> = {}
-        for (const churchId of Object.keys(idx)) {
-          for (const m of idx[churchId]) {
-            if (m.type === 'image') owner[publicId(m.url)] = churchId
-          }
-        }
-        setImageOwner(owner)
-      })
-      .catch(() => setImageOwner({}))
   }, [])
 
   const surpriseMe = () => {
@@ -100,9 +63,6 @@ export default function HomePage() {
   const news = feed.filter(i => i.date <= today).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3)
 
   const byId = new Map(getCatalog().map(c => [c.id, c]))
-  const gallery = GALLERY
-    .map(img => ({ img, churchId: imageOwner[img] }))
-    .filter((g): g is { img: string; churchId: string } => Boolean(g.churchId))
 
   // Driven off the catalogue rather than hardcoded — the strip used to claim
   // "350+" directly above a hero that said "all 305".
@@ -312,18 +272,18 @@ export default function HomePage() {
       </section>
 
       {/* ── Gallery strip — every tile leads to its church ────────── */}
-      {gallery.length > 0 && (
+      {GALLERY.length > 0 && (
         <section className="py-8 bg-navy overflow-hidden">
           <p className="text-center text-gold-bright font-heading text-xs tracking-[0.15em] uppercase mb-4">Across the Island</p>
           <div className="flex gap-3 overflow-x-auto px-6 pb-3 snap-x snap-mandatory
                           [&::-webkit-scrollbar]:h-1 [&::-webkit-scrollbar-thumb]:bg-gold [&::-webkit-scrollbar-thumb]:rounded">
-            {gallery.map(({ img, churchId }) => {
-              const church = byId.get(churchId)
+            {GALLERY.map(({ img, id }) => {
+              const church = byId.get(id)
               const label = church?.displayName ?? church?.name ?? 'Anglican church in Jamaica'
               return (
                 <a
                   key={img}
-                  href={to(`/church/${churchId}`)}
+                  href={to(`/church/${id}`)}
                   title={label}
                   className="group relative shrink-0 snap-start rounded-md overflow-hidden"
                 >

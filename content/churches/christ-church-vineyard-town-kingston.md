@@ -18,7 +18,7 @@ Christ Church, Vineyard Town is one of the Anglican churches of Kingston, servin
 
 **Twentieth century and Independence.** Jamaica became independent on **6 August 1962**, during the episcopate of Bishop Percival Gibson — the first black Jamaican Bishop of Jamaica.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to Kingston.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Kingston parish page](../../parish/kingston/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 ## Architecture
 Christ Church stands in the urban landscape of eastern Kingston, serving the Vineyard Town community at 6 Antrim Road, Kingston 3.

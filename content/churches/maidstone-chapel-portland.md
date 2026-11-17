@@ -6,19 +6,15 @@ Maidstone Chapel is recorded in our inventory as an Anglican chapel in the **Mai
 ## History
 **English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland hinterland remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729. The original Spanish-era settlement of the area was minimal; English development followed the 1723 parish foundation.
 
-**The First Maroon War (1728–1739) and Nanny.** The **Windward Maroons** under **Quao** and **Nanny** controlled the Blue Mountains and John Crow Mountains. A 1740 land patent granted Nanny 500 acres, land that forms the present site of **Moore Town**. **Nanny of the Maroons** was declared Jamaica's only female National Hero in 1975.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Portland parish page](../../parish/portland/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Slavery and the planter church.** The parish became a sugar-producing zone manned by African enslaved labour. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
-
-**Sam Sharpe (1831), Emancipation (1838).** In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, planters and Anglican clergy formed the **Colonial Church Union** to silence Nonconformist missionaries and destroy their chapels; **Sam Sharpe** was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica. Emancipation came in 1834, with full freedom on **1 August 1838**. **Christ Church Port Antonio** was completed around **1840** under Bishop **Christopher Lipscomb**.
 
 **Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. After Emancipation, Portland's economy shifted dramatically when, in **1870**, the American **Captain Lorenzo Dow Baker** shipped a first cargo of **160 bunches** of bananas from Jamaica to Jersey City — a moment that displaced sugar and made Portland the centre of Jamaica's banana economy for the late 19th and early 20th centuries. Baker's Boston Fruit Company became **United Fruit Company in 1899**.
 
 **Foundation of the Maidstone Chapel.** Small Anglican chapels serve farming communities across Portland's interior. Maidstone Chapel — like the small chapels at Comfort Castle, Birnamwood, Sherwood Forest, and others scattered across the Portland interior — represents that wider mission presence. No substantive foundational date or detailed building history for the Portland Maidstone Chapel has been identified in the public heritage sources reviewed.
 
 **Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Jamaica became independent on **6 August 1962**.
-
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay well east of the storm's track across western and central Jamaica.
 
 ## Architecture
 No published description of the chapel building has been found. The hill-country position of the Portland interior creates exposure to the heavy rainfall typical of the parish — Portland is one of the wettest parishes in Jamaica.

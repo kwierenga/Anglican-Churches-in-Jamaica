@@ -4,11 +4,9 @@
 St. Matthew's Anglican Church serves the hillside town of **Claremont** in St. Ann. It was established in the 19th century to serve the communities formed by freed families after Emancipation in 1838. Today, St. Matthew's continues to be a cornerstone for worship and community life in Claremont and the surrounding districts.
 
 ## History
-**Pre-English settlement: Sevilla la Nueva (1509–1534).** St. Ann has a deeper colonial past than almost any other Jamaican parish. **Sevilla la Nueva**, the first permanent European settlement in Jamaica and the colony's first Spanish capital, was founded in **1509** by Juan de Esquivel near present St. Ann's Bay and served as Spanish capital until **1534**. **Christopher Columbus** had been marooned at St. Ann's Bay for over a year (1503–1504).
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [St. Ann parish page](../../parish/st-ann/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **English rule (1655) and the planter church.** Under English rule from **1655**, St. Ann became a major **sugar and livestock** region. The Claremont area was previously dominated by plantations where the population was enslaved. Until **1870**, the Church of England was the established state church, supported by colonial government funds.
-
-**Sam Sharpe Rebellion and the Colonial Church Union (1831–32).** In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, **Hamilton Brown** of Brown's Town led a Colonial Church Union mob that destroyed the Brown's Town Baptist chapel in 1832 — the **Colonial Church Union** sought to silence the Nonconformist missionaries and destroy their chapels. **Sam Sharpe** was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica.
 
 **Emancipation (1838) and free villages.** Emancipation came in 1834, with full freedom on **1 August 1838**. After 1838, freed people moved into the cooler hills to establish independent farms and villages. **Sturge Town** (1839, named for the English Quaker abolitionist **Joseph Sturge**) and **Clarksonville** (1835, founded by Baptist missionary Rev. **John Clark**, named for the abolitionist **Thomas Clarkson**) were among Jamaica's earliest free villages — both in St. Ann (NLJ, *History of St. Ann*) — Clarksonville lying just to the south of Brown's Town. Bishop **Christopher Lipscomb** (1824–1843) had begun extending Anglican schools — 142 schools with 8,500 scholars by 1835.
 

@@ -87,7 +87,10 @@ export default class LeafletAdapter implements MapAdapter {
 
   init(el: HTMLElement, opts?: { onSelectChurch?: (id: string)=>void }) {
     this.onSelect = opts?.onSelectChurch
-    this.map = L.map(el, { attributionControl: true }).setView([18.1,-77.3], 8)
+    this.map = L.map(el, { attributionControl: true, zoomControl: false }).setView([18.1,-77.3], 8)
+    // Zoom buttons bottom-right, above the attribution: the top-left corner is
+    // where the parish chips float on wide screens.
+    L.control.zoom({ position: 'bottomright' }).addTo(this.map)
 
     // Keep Leaflet in sync if the container resizes (e.g. ChurchCard appearing)
     this.resizeObserver = new ResizeObserver(() => this.map.invalidateSize())
@@ -109,11 +112,13 @@ export default class LeafletAdapter implements MapAdapter {
 
     this.topo.addTo(this.map)
 
-    // Layer toggle control
+    // Layer toggle control. Open on wide screens; on a phone the open list
+    // covered a quarter of the map, so there it collapses to an icon.
+    const small = typeof window !== 'undefined' && window.matchMedia?.('(max-width: 1023px)').matches
     L.control.layers(
       { 'Terrain': this.topo, 'Satellite': this.satellite },
       { 'Labels': satLabels },
-      { position: 'topright', collapsed: false }
+      { position: 'topright', collapsed: small }
     ).addTo(this.map)
   }
 

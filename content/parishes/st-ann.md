@@ -1,0 +1,21 @@
+<!-- Assembled by scripts/move-boilerplate.ts from passages the parish's church narratives shared word for word. Edit freely: the script never overwrites an existing file. -->
+
+**Pre-English settlement: Sevilla la Nueva (1509–1534).** St. Ann has a deeper colonial past than almost any other Jamaican parish. **Sevilla la Nueva**, the first permanent European settlement in Jamaica and the colony's first Spanish capital, was founded in **1509** by Juan de Esquivel near present St. Ann's Bay and served as Spanish capital until **1534**. **Christopher Columbus** had been marooned at St. Ann's Bay for over a year (1503–1504).
+
+**Spanish Villa de la Vega (1534) and English conquest (1655).** The Spanish founded **Villa de la Vega** in 1534 — Jamaica's capital until **1872**. Penn and Venables's English expedition captured Jamaica in May **1655**.
+
+**Pre-English era and the Battle of Rio Nuevo (1658).** **Christopher Columbus** sighted Jamaica in 1494 on his second voyage. The **Battle of Rio Nuevo (June 1658)** saw English forces under **Colonel Edward D'Oyley** decisively defeat a Spanish expedition attempting to recapture Jamaica — the last Spanish attempt to retake the island, though guerrilla resistance lasted until 1660.
+
+**Slavery and the planter church.** Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds. **The Diocese of Jamaica** was established by Letters Patent on **24 July 1824**; **Christopher Lipscomb** was consecrated first Bishop in 1824.
+
+**Sam Sharpe Rebellion and the Colonial Church Union (1831–32).** In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, **Hamilton Brown** of Brown's Town led a Colonial Church Union mob that destroyed the Brown's Town Baptist chapel in 1832 — the **Colonial Church Union** sought to silence the Nonconformist missionaries and destroy their chapels. **Sam Sharpe** was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica.
+
+**Tacky's Revolt (1760).** On Easter Monday, **7 April 1760**, **Tacky's Revolt** broke out on **Frontier and Trinity estates** near Port Maria. Tacky — a **Fante royal** from the Gold Coast of West Africa — led a rising of self-emancipated **Coromantee** people intended to overthrow British colonial rule. Over **500 Black men and women** were killed in battle, executed, or took their own lives — the most significant slave rebellion in the West Indies between the 1733 St. John insurrection and the 1791 Haitian Revolution.
+
+**Sam Sharpe (1831), Emancipation (1838).** In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, planters and Anglican clergy formed the **Colonial Church Union** to silence Nonconformist missionaries and destroy their chapels; **Sam Sharpe** was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica. Emancipation came in 1834, with full freedom on **1 August 1838**. Bishop **Christopher Lipscomb** (1824–1843) extended Anglican schools — 142 schools with 8,500 scholars by 1835.
+
+**Sam Sharpe (1831), Emancipation (1838), Sligoville.** In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, planters and Anglican clergy formed the **Colonial Church Union**; **Sam Sharpe** was hanged on **23 May 1832** and is today a National Hero of Jamaica. Emancipation came in 1834, with full freedom on **1 August 1838**. **Sligoville** in St. Catherine became Jamaica's **first free village**, founded on land bought in 1835 by the Baptist missionary James Phillippo and named after **Howe Peter Browne, 2nd Marquess of Sligo**, then Governor of Jamaica. Bishop Lipscomb (1824–1843) extended Anglican schools — 142 schools with 8,500 scholars by 1835.
+
+**Disestablishment (1870), Nuttall.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. Capital moved from Spanish Town to **Kingston in 1872**.
+
+*The island-wide history of the Church in Jamaica — slavery, Emancipation, disestablishment and after — is told in full in [the history](../../history/).*

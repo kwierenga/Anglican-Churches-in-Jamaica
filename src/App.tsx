@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useLayoutEffect, type ReactElement } from 'react'
+import { lazy, Suspense, useEffect, useLayoutEffect, type ComponentType, type ReactElement } from 'react'
 import { useRoute, navigate } from './lib/router'
 
 // Disable browser scroll-restoration globally; App scrolls every new route to
@@ -7,6 +7,7 @@ if (typeof history !== 'undefined' && 'scrollRestoration' in history) {
   history.scrollRestoration = 'manual'
 }
 import { setSeo } from './lib/seo'
+import Layout from './components/Layout'
 import Header from './components/Header'
 import Footer from './components/Footer'
 
@@ -26,7 +27,18 @@ const History = lazy(() => import('./pages/History'))
 const DataPage = lazy(() => import('./pages/DataPage'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 
-// Keep in step with STATIC in scripts/prerender.ts, which writes the same
+/**
+ * Page modules main.tsx loaded before mounting. A prerendered church or parish
+ * page already shows its content, and rendering it through `lazy` would put
+ * the Suspense fallback over that content for a frame; the eager module avoids
+ * the boundary ever suspending.
+ */
+export interface EagerPages {
+  church?: ComponentType
+  parish?: ComponentType
+}
+
+// Keep in step with STATIC in scripts/prerender.tsx, which writes the same
 // titles and descriptions into each page's HTML.
 const DIRECTORY_META = { title: 'Church Directory', description: 'Browse, search and filter all Anglican churches in Jamaica on an interactive map.' }
 const ABOUT_META = { title: 'About & Sources', description: 'About this project, and the principal UK and Jamaican sources drawn on in the church narratives.' }
@@ -46,8 +58,10 @@ const STATIC_META: Record<string, { title?: string; description?: string }> = {
   '/clergy': { title: 'Clergy Index', description: 'Index of clergy — bishops, archbishops, rectors, and priests — named in the church narratives.' },
 }
 
-export default function App() {
+export default function App({ eager = {} }: { eager?: EagerPages }) {
   const route = useRoute()
+  const Church = eager.church ?? ChurchDetailPage
+  const Parish = eager.parish ?? ParishPage
 
   // /sources was a thin duplicate of the bibliography now on /about. The URL
   // stays alive for old links and prerendered crawlers, but redirects.
@@ -76,11 +90,11 @@ export default function App() {
   } else if (route.startsWith('/church/')) {
     // key={route} forces a fresh mount on every church change -- guarantees
     // a new component instance, fresh state and refs, and scroll at top.
-    page = <ChurchDetailPage key={route} />
+    page = <Church key={route} />
   } else if (route === '/parishes') {
     page = <ParishesIndex />
   } else if (route.startsWith('/parish/')) {
-    page = <ParishPage />
+    page = <Parish />
   } else if (route === '/architecture') {
     page = <ArchitecturePage />
   } else if (route === '/clergy') {
@@ -105,21 +119,10 @@ export default function App() {
   const isDirectory = route === '/churches' || route === '/map'
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <a
-        href="#main"
-        className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-[100]
-                   focus:bg-white focus:text-crimson focus:font-semibold focus:px-4 focus:py-2 focus:rounded focus:shadow"
-      >
-        Skip to content
-      </a>
-      <Header />
-      <div id="main" tabIndex={-1} className="flex-1 outline-none">
-        <Suspense fallback={<div className="grid place-items-center py-24 text-gray-500 font-body">Loading…</div>}>
-          {page}
-        </Suspense>
-      </div>
-      {!isDirectory && <Footer />}
-    </div>
+    <Layout header={<Header />} footer={isDirectory ? null : <Footer />}>
+      <Suspense fallback={<div className="grid place-items-center py-24 text-gray-500 font-body">Loading…</div>}>
+        {page}
+      </Suspense>
+    </Layout>
   )
 }

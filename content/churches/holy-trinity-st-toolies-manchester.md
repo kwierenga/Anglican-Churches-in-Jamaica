@@ -4,7 +4,7 @@
 Holy Trinity Anglican Church serves St. Toolies, a rural community in eastern Manchester about 6 km south of Porus. The church is administered as a mission of the **St. Augustine's, Porus cure** (listed jointly with St. Stephen's Chantilly and St. James' Toll Gate), alongside St. Andrew's Harmons. The cure rectory is at Porus P.O., Manchester.
 
 ## History
-**Founding of the parish (1814).** Manchester was created by **Act 55 George III. c. 23** of **1814** in response to a petition of 29 November 1814 by residents of Mile Gully, May Day, and Carpenter's Mountain. The parish came into being on **13 December 1814**, taking the "hill country" of eastern St. Elizabeth and the western portions of Vere and Clarendon. The new parish was named after **William Montagu, 5th Duke of Manchester** (Governor 1808–1827); **Mandeville**, the capital, was named after his son, **Viscount Mandeville**.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Manchester parish page](../../parish/manchester/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Slavery, the parish church, and the Sam Sharpe Rebellion (1831).** Manchester's hill-country economy was built on coffee, supplemented by sugar in lower zones; both depended on enslaved African labour. **St. Mark's Anglican Church, Mandeville** — the parish church — was completed and opened in **1820**, and its organ loft was used as a jail during the **1831 Sam Sharpe (Christmas) Rebellion**. Sharpe was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica.
 

@@ -4,15 +4,9 @@
 St. George's Anglican Church serves **Blackstonedge** in St. Ann, with missions at **St. Paul's Clapham** and **All Saints' Guy's Hill**. Blackstonedge is a community in the hills of St. Ann east of Moneague, near the parish's boundaries with St. Catherine and St. Mary.
 
 ## History
-**Spanish Villa de la Vega (1534) and English conquest (1655).** The Spanish founded **Villa de la Vega** in 1534 — Jamaica's capital until **1872**. Penn and Venables's English expedition captured Jamaica in May **1655**.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [St. Ann parish page](../../parish/st-ann/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Parish and cure.** Blackstonedge lies in St. Ann, but its cure — St. George's with the missions at Clapham (also in St. Ann) and Guy's Hill (in St. Catherine) — is grouped by the Diocese with the St. Catherine Deanery.
-
-**Slavery and the planter church.** Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds. **The Diocese of Jamaica** was established by Letters Patent on **24 July 1824**; **Christopher Lipscomb** was consecrated first Bishop in 1824.
-
-**Sam Sharpe (1831), Emancipation (1838), Sligoville.** In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, planters and Anglican clergy formed the **Colonial Church Union**; **Sam Sharpe** was hanged on **23 May 1832** and is today a National Hero of Jamaica. Emancipation came in 1834, with full freedom on **1 August 1838**. **Sligoville** in St. Catherine became Jamaica's **first free village**, founded on land bought in 1835 by the Baptist missionary James Phillippo and named after **Howe Peter Browne, 2nd Marquess of Sligo**, then Governor of Jamaica. Bishop Lipscomb (1824–1843) extended Anglican schools — 142 schools with 8,500 scholars by 1835.
-
-**Disestablishment (1870), Nuttall.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. Capital moved from Spanish Town to **Kingston in 1872**.
 
 **Foundation of St. George's Blackstonedge.** Blackstonedge sits in the interior hills of St. Ann, beside its primary school. The church serves the Blackstonedge community alongside missions in Clapham and Guy's Hill, providing Anglican coverage for this stretch of upland country where St. Ann, St. Catherine and St. Mary meet.
 

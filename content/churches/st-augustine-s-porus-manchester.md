@@ -4,7 +4,7 @@
 St. Augustine's Anglican Church serves Porus, the market town at the junction of the main road from May Pen to Mandeville. Porus (also written historically as "Porous") is a significant commercial centre on the A2 in eastern Manchester near the Clarendon border, and the church has served this gateway community for several generations. The Diocese of Jamaica assigns Porus to the Manchester Deanery; the preferred spelling of the town in the diocesan directory is **Porus**.
 
 ## History
-**Founding of the parish (1814).** Manchester was created by **Act 55 George III. c. 23** of **1814** in response to a petition of 29 November 1814 by residents of Mile Gully, May Day, and Carpenter's Mountain. The parish came into being on **13 December 1814**, taking the "hill country" of eastern St. Elizabeth and the western portions of Vere and Clarendon. The new parish was named after **William Montagu, 5th Duke of Manchester** (Governor 1808–1827); **Mandeville**, the capital, was named after his son, **Viscount Mandeville**.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Manchester parish page](../../parish/manchester/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 Porus sits at the junction of Manchester and Clarendon, on the main road between May Pen and Mandeville. This makes it a commercial crossroads serving travellers and the surrounding farming communities. When St. Augustine's was founded is not recorded in the sources reviewed, but the church's presence at this road junction has given it a wider community reach than a purely rural interior church.
 

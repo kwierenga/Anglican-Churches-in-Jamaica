@@ -14,7 +14,7 @@ St. Margaret's Anglican Church stands on Old Hope Road in Liguanea, Kingston 6, 
 
 **Independence and contemporary life.** Jamaica's independence on **6 August 1962** accelerated the transformation of the Liguanea area. Today it is home to **Vale Royal** (the Prime Minister's residence), **Jamaica House** (the PM's office), and **King's House** (the Governor-General's residence). St. Margaret's has reflected this changing profile while maintaining a strong parish identity, and it celebrated its **85th anniversary in 2023**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to St. Andrew.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [St. Andrew parish page](../../parish/st-andrew/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 ## Architecture
 St. Margaret's is a substantial, buff-coloured church with a red-roofed nave, a gabled west end, and pointed-arch lancet windows — blending traditional Gothic Revival elements with mid-twentieth-century materials and proportions. Set back from Old Hope Road behind a parking forecourt and palm trees, it has a solid but welcoming presence. Parish halls and ancillary rooms extend from the main worship space, hosting youth groups and diocesan conferences. A columbarium and landscaped memorial areas provide permanent resting places for ashes.

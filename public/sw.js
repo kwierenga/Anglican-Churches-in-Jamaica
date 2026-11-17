@@ -5,10 +5,11 @@
  * - HTML navigations: network-first (so new deploys win), cache fallback.
  * - Hashed build assets + cross-origin images/tiles: cache-first (immutable).
  * - Same-origin data/content JSON + markdown: stale-while-revalidate.
- * Core indices are precached on install so the directory map works offline
- * right after the first visit.
+ * The catalogue is precached on install so the directory map works offline
+ * right after the first visit; each church's own data file is cached as it is
+ * visited.
  */
-const VERSION = 'acj-v1'
+const VERSION = 'acj-v2'
 const CACHE = VERSION
 
 self.addEventListener('install', (event) => {
@@ -18,8 +19,6 @@ self.addEventListener('install', (event) => {
     const core = [
       scope,
       scope + 'data/build/search-index.json',
-      scope + 'data/build/churches.geo.json',
-      scope + 'data/build/media-index.json',
       scope + 'manifest.webmanifest',
     ]
     await Promise.allSettled(core.map(u => cache.add(u)))

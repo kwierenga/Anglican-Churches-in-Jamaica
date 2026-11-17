@@ -20,6 +20,12 @@ h1, h2, h3, h4, h5, h6 {
   font-family: 'EB Garamond', Georgia, serif;
 }
 
+/* Leaflet stacks its panes and controls at z-index 400–1000. Contain that
+   inside the map, or a map scrolling under the sticky header paints over it,
+   and overlays such as the directory's mobile detail sheet sit beneath the
+   zoom buttons. */
+.leaflet-container { isolation: isolate; }
+
 /* Map marker cluster icons — crimson/gold themed */
 .acj-cluster-wrap { background: transparent; border: none; }
 .acj-cluster {

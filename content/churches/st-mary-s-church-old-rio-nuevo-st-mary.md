@@ -8,11 +8,7 @@ St. Mary's Anglican Church at **Rio Nuevo** occupies a site of deep historical s
 
 **English rule (1655) and the planter church.** Under English rule from **1655**, St. Mary became a major sugar-producing parish. The Anglican church established at Rio Nuevo came later, as part of the Diocese's mission network along the north coast. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
 
-**Tacky's Revolt (1760).** On Easter Monday, **7 April 1760**, **Tacky's Revolt** broke out on **Frontier and Trinity estates** near Port Maria. Tacky — a **Fante royal** from the Gold Coast of West Africa — led a rising of self-emancipated **Coromantee** people intended to overthrow British colonial rule. Over **500 Black men and women** were killed in battle, executed, or took their own lives — the most significant slave rebellion in the West Indies between the 1733 St. John insurrection and the 1791 Haitian Revolution.
-
-**Sam Sharpe (1831), Emancipation (1838).** In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, planters and Anglican clergy formed the **Colonial Church Union** to silence Nonconformist missionaries and destroy their chapels; **Sam Sharpe** was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica. Emancipation came in 1834, with full freedom on **1 August 1838**. Bishop **Christopher Lipscomb** (1824–1843) extended Anglican schools — 142 schools with 8,500 scholars by 1835.
-
-**Metcalfe parish (1841–1867) and disestablishment (1870).** A separate parish of **Metcalfe** was created in **1841**, named for **Sir Charles Metcalfe**, then Governor of Jamaica; **Annotto Bay** is said to have been its capital. **Law 20 of 1867** reduced parishes from 22 to 14, reuniting Metcalfe with St. Mary. After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [St. Mary parish page](../../parish/st-mary/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Twentieth century and Independence.** The **banana trade** transformed the St. Mary economy in the late 19th and 20th centuries. Jamaica's independence on **6 August 1962** found this old north-coast church already largely a heritage site.
 

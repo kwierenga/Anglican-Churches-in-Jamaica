@@ -10,11 +10,9 @@ St. John's Anglican Church at Sligoville holds a particular historical significa
 
 **Foundation of Sligoville (1835) — Jamaica's first free village.** Emancipation came in 1834, with full freedom on **1 August 1838**. **Sligoville was the first free village in Jamaica**: in 1835 the Baptist missionary **James Phillippo** bought land in the hills of St. Catherine, with the backing of **Howe Peter Browne, 2nd Marquess of Sligo and Governor of Jamaica**, so that freed people could settle on their own terms. The village became a symbol of post-Emancipation aspiration — a demonstration that freed Jamaicans could organise a settled, self-supporting community outside the plantation system. The Anglican church at Sligoville served this pioneering free community, which was also home to Baptist and other nonconformist congregations. The name Sligoville commemorates the Marquess, who backed the settlement. Bishop Lipscomb (1824–1843) extended Anglican schools — 142 schools with 8,500 scholars by 1835.
 
-**Disestablishment (1870), Nuttall.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. Capital moved from Spanish Town to **Kingston in 1872**.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [St. Catherine parish page](../../parish/st-catherine/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Twentieth century and Independence.** Jamaica's independence on **6 August 1962** found St. John's an active free-village parish.
-
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Hurricane Melissa brought wind and rain to interior St. Catherine.
 
 ## Architecture
 St. John's sits in the hill country of St. Catherine, at elevation above the coastal plain. The reviewer's note about wasps in the eaves and bell tower, and around the tombstones, paints a picture of a historic building with an old churchyard in a quiet hill setting. No building date has been found.

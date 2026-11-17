@@ -18,7 +18,7 @@ All Saints' Anglican Church serves the community of **Fellowship** in Portland p
 
 **Twentieth century and Independence.** The **1903 hurricane** devastated Portland's banana industry and damaged Christ Church. Tourism developed at Port Antonio from the late 19th century, with **Errol Flynn** owning an estate at Navy Island from the 1940s. Jamaica became independent on **6 August 1962**.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay far to the east of the landfall, but the storm's rains brought flooding and landslides to the parish.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Portland parish page](../../parish/portland/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 ## Architecture
 No detailed description of the building has been found. The church sits in a landscape of extraordinary rainfall and steep terrain, with the associated landslide and flooding risk that characterises Portland's interior valleys.

@@ -4,21 +4,9 @@
 St. Paul's Anglican Church serves the **Nonsuch** area of Portland, a community in the limestone karst hill country east of Port Antonio. The church is distinct from the ruined **St. Peter's Chapel** also recorded at Nonsuch, suggesting the community has had more than one Anglican worship point across its history.
 
 ## History
-**English rule (1655) and the founding of Portland (1723).** Under English rule from **1655**, the future Portland hinterland remained largely Maroon territory. **Portland parish was created in 1723** by order of the then Governor, **Henry Bentinck, 1st Duke of Portland** (Governor 1722–1726), and named in his honour. The British built **Fort George** at Port Antonio in 1729.
-
-**The First Maroon War (1728–1739) and Nanny.** The **Windward Maroons** under **Quao** and **Nanny** controlled the Blue Mountains and John Crow Mountains. A 1740 land patent granted Nanny 500 acres, land that forms the present site of **Moore Town**. **Nanny of the Maroons** was declared Jamaica's only female National Hero in 1975.
-
-**Slavery and the planter church.** Sugar estates occupied the fertile coastal lowlands and river valleys; coffee thrived in the hills. Until **1870**, the Church of England in Jamaica was the established state church, supported by colonial government funds.
-
-**Sam Sharpe (1831), Emancipation (1838).** In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, planters and Anglican clergy formed the **Colonial Church Union** to silence Nonconformist missionaries and destroy their chapels; **Sam Sharpe** was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica. Emancipation came in 1834, with full freedom on **1 August 1838**. **Christ Church Port Antonio** was completed around **1840** under Bishop **Christopher Lipscomb**.
-
-**Disestablishment (1870), Nuttall, and the banana revolution.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**. In **1870**, **Captain Lorenzo Dow Baker** purchased bananas in Jamaica; Baker's Boston Fruit Company became **United Fruit Company in 1899**.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Portland parish page](../../parish/portland/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Foundation of St. Paul's Nonsuch.** The Nonsuch district of Portland lies in the interior hill country inland from the east Portland coast, in a landscape of karst limestone, small farms, and limited road access. St. Paul's serves the Nonsuch community as a mission church; its founding date is not recorded in the sources reviewed. The presence of both a ruined chapel (St. Peter's) and an active church (St. Paul's) at Nonsuch suggests the community sustained Anglican worship across multiple sites and periods.
-
-**Twentieth century and Independence.** The **1903 hurricane** damaged Christ Church Port Antonio and devastated the banana industry. Tourism grew at Port Antonio. Jamaica became independent on **6 August 1962**.
-
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay well east of the storm's track across western and central Jamaica.
 
 ## Architecture
 St. Paul's stands in the limestone karst landscape of interior eastern Portland, in hill country away from the main coastal road. No published description of the building has been found. The karst landscape creates distinctive local conditions, including sink holes and cave systems, that shape the physical environment of the church.

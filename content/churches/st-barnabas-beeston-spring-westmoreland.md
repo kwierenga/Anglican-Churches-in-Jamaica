@@ -4,7 +4,7 @@
 St. Barnabas' Anglican Church serves Beeston Spring, a community in the hills of southern Westmoreland, some 6 km inland (east-south-east) of Bluefields. The settlement presumably takes its name from a spring in the district. St. Barnabas' is a mission of the Darliston, New Roads and Petersfield cure under Canon Hartley Perrin.
 
 ## History
-**Founding of the parish (1703).** Westmoreland was officially formed in **1703** from the western portion of the older parish of St. Elizabeth, probably named for its position at the western part of the island. The parish capital, **Savanna-la-Mar**, was founded around 1730. In 1723 the new parish of Hanover was carved out of Westmoreland's northern section.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Westmoreland parish page](../../parish/westmoreland/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Slavery and the sugar economy.** Under English rule, sugar and slavery accelerated in Westmoreland: an inventory in **1722** numbered the estates at **73**, making the parish one of Jamaica's chief sugar-producing parishes. The Beckford family — Richard, Peter, and William — were among the most prominent planters; modern Petersfield is named for Peter Beckford. Until 1870 the Church of England in Jamaica was the established state church, supported by colonial government funds.
 
@@ -13,8 +13,6 @@ St. Barnabas' Anglican Church serves Beeston Spring, a community in the hills of
 **Emancipation and post-1838 settlement.** The British Parliament passed the Slavery Abolition Act in 1833; Emancipation came in 1834, and full freedom followed on **1 August 1838**. By 1854 the number of active sugar estates in Westmoreland had collapsed to 34, less than half the 1722 figure. Beeston Spring probably grew in this post-Emancipation landscape, as freed people settled away from the estates and established small-scale farming communities in the hills. Germans were settled at Seaford Town in **1835**; East Indian indentured labourers arrived from the 1840s onward.
 
 **1865 to 1900: Nuttall's rural expansion.** After the Morant Bay Rebellion of 1865, Crown Colony rule replaced the planter Assembly (1866); the Anglican Church was disestablished in **1870** and reorganised on the voluntary principle under its own Synod. Bishop Enos Nuttall's tenure (1880–1916) saw the Diocese grow from 26 rural mission stations in 1880 to **122 by 1913**. Beeston Spring does not appear in the 1891 Handbook of Jamaica's Anglican returns, so St. Barnabas' was probably founded later, perhaps in that wave of late-nineteenth and early-twentieth-century mission planting; its founding date is not recorded in the sources reviewed.
-
-**1912 hurricane, 1938 Frome riots.** A November **1912** hurricane brought a tidal wave that nearly destroyed Savanna-la-Mar. The **1938 Frome labour riots** at the Frome sugar factory contributed directly to the formation of Jamaica's Trade Union Movement and the rise of Sir Alexander Bustamante.
 
 ## Architecture
 No architectural description of St. Barnabas' has been found in public sources.

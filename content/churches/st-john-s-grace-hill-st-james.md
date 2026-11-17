@@ -4,7 +4,7 @@
 St. John's Anglican Church is a country church at Grace Hill in rural St. James, generally placed in the interior near Montpelier. Grace Hill was already an Anglican mission station in 1891, when the *Handbook of Jamaica* recorded 145 registered members there, and today St. John's heads its own cure in the St. James Deanery. It is said to have its own churchyard cemetery. A **March 1931 photograph** titled "Grace Hill" in the National Library of Jamaica's diocesan series shows the church of that name.
 
 ## History
-**Founding of the parish (1664).** St. James was one of the second batch of Jamaican parishes formed after the English conquest, established around **1664** by Sir Thomas Modyford and named after **James, Duke of York** (later King James II). At its formation it was much larger than today, including the territory of present-day Trelawny and, by some accounts, Hanover. For many years the north side of the island was sparsely settled: in **1673** only **146 persons** resided in the entire parish.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [St. James parish page](../../parish/st-james/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Eighteenth-century development.** Montego Bay was made a free port in **1738**; Charles Square was laid out in **1755**. Cudjoe, Maroon leader of western Jamaica, signed a peace treaty with the British in **1739**. The Second Maroon War of **1795–96** saw some 300 Maroons fight a much larger British force. By the 1780s Montego Bay was, next to Kingston, "the most flourishing town in the island" (NLJ).
 

@@ -12,7 +12,7 @@ All Saints' Anglican Church serves **Bellas Gate**, a rural community in the int
 
 **Sam Sharpe (1831), Emancipation (1838), Sligoville (1835).** In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, planters and Anglican clergy formed the **Colonial Church Union**; **Sam Sharpe** was hanged on **23 May 1832** and is today a National Hero of Jamaica. Emancipation came in 1834, with full freedom on **1 August 1838**. **Sligoville** in St. Catherine became Jamaica's **first free village**, founded on land bought in 1835 by the Baptist missionary James Phillippo and named after **Howe Peter Browne, 2nd Marquess of Sligo**, then Governor of Jamaica. Bishop Lipscomb (1824–1843) extended Anglican schools — 142 schools with 8,500 scholars by 1835.
 
-**Disestablishment (1870), Nuttall.** After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870**. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [St. Catherine parish page](../../parish/st-catherine/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Foundation of All Saints' Bellas Gate.** Bellas Gate is one of the interior settlements that developed as cultivation moved inland from St. Catherine's coastal plain. The Anglican Diocese established All Saints' as a mission church to serve this farming community within the broader Linstead deanery, following the pattern of Nuttall's late-nineteenth-century rural church-planting.
 

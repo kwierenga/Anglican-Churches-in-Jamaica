@@ -4,7 +4,7 @@
 St. Mark's Anglican Church serves Hopewell, a community in the hills of north-eastern Westmoreland near Seaford Town, in the Bridgewater and St. Leonards district close to the St. James border — not to be confused with the coastal Hopewell in Hanover. The church belongs to the St. Michael's, Kew Park cure in the Diocese of Jamaica and the Cayman Islands' Westmoreland Deanery.
 
 ## History
-**Founding of the parish (1703).** Westmoreland was officially formed in **1703** from the western portion of the older parish of St. Elizabeth, probably named for its position at the western part of the island. The parish capital, **Savanna-la-Mar**, was founded around 1730. In 1723 the new parish of Hanover was carved out of Westmoreland's northern section.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Westmoreland parish page](../../parish/westmoreland/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Slavery and the sugar economy.** Under English rule, sugar and slavery accelerated in Westmoreland: an inventory in **1722** numbered the estates at **73**. The Beckford family — Richard, Peter, and William — were among the most prominent planters; modern Petersfield is named for Peter Beckford. Until 1870 the Church of England in Jamaica was the established state church, supported by colonial government funds.
 
@@ -13,8 +13,6 @@ St. Mark's Anglican Church serves Hopewell, a community in the hills of north-ea
 **Emancipation and post-1838 Westmoreland.** The British Parliament passed the Slavery Abolition Act in 1833; Emancipation came in 1834, and full freedom followed on **1 August 1838**. By 1854 the number of active sugar estates in Westmoreland had collapsed to 34, less than half the 1722 figure. Freed people settled the upland districts as small farmers, and interior communities like Hopewell probably grew largely in that wave of post-Emancipation settlement.
 
 **Foundation of St. Mark's.** The 1891 Handbook of Jamaica lists Kew Park, Seaford Town and Kentucky as Westmoreland mission stations but no Hopewell, which suggests a later foundation, possibly during Bishop Enos Nuttall's rural mission expansion (the Diocese grew from 26 rural stations in 1880 to **122 by 1913**). The same Handbook lists a "Hopewell" among the Hanover mission stations, which is presumably the Hanover Hopewell. The oldest of the some fifty gravestones indexed in St. Mark's churchyard by the Jamaican Ancestral Records project date from the 1930s. After the Morant Bay Rebellion of 1865 and the resulting Crown Colony rule (1866), the Anglican Church was disestablished in **1870** and reorganised on the voluntary principle under its own Synod.
-
-**1912 hurricane, 1938 Frome riots.** A November **1912** hurricane brought a tidal wave that nearly destroyed Savanna-la-Mar. The **1938 Frome labour riots** at the Frome sugar factory contributed directly to the formation of Jamaica's Trade Union Movement and the rise of Sir Alexander Bustamante.
 
 ## Architecture
 No architectural description of St. Mark's has been found in public sources.

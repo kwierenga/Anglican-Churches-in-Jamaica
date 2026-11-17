@@ -59,6 +59,10 @@ export const ChurchRowSchema = z.object({
   words: z.coerce.number().int().nonnegative().optional(),
   refs: z.coerce.number().int().nonnegative().optional(),
   sections: z.coerce.number().int().nonnegative().optional(),
+  /** Percent of narrative words in paragraphs repeated word for word across 5+ churches. */
+  shared: z.coerce.number().int().nonnegative().optional(),
+  /** URL of the first photograph, for lists that show one. */
+  thumb: z.string().optional(),
   styles: z.array(z.string()).optional(),
 })
 export type ChurchRow = z.infer<typeof ChurchRowSchema>

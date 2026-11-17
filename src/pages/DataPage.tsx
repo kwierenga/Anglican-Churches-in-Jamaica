@@ -4,7 +4,10 @@ import { to } from '../lib/router'
 import Badge from '../components/Badge'
 import type { ChurchRow } from '../lib/schemas'
 
-type Filter = 'all' | 'photo' | 'credit' | 'style' | 'facts' | 'complete'
+type Filter = 'all' | 'photo' | 'credit' | 'style' | 'facts' | 'shared' | 'complete'
+
+/** Above this share of words in paragraphs repeated across 5+ churches, a narrative is flagged. */
+const SHARED_FLAG = 30
 
 // Narratives are uniformly thorough (every entry has 4+ references and 477+
 // words), so the genuine gaps are photographs and optional structured facts —
@@ -22,6 +25,9 @@ function gaps(c: ChurchRow) {
     // Provenance, tracked separately from coverage: an uncredited image is a
     // licensing risk, not a missing photo.
     credit: (c.uncredited ?? 0) > 0,
+    // Repeated text: paragraphs this narrative shares word for word with 5+
+    // others say nothing about this church (scripts/boilerplate-report.ts).
+    shared: (c.shared ?? 0) >= SHARED_FLAG,
   }
 }
 
@@ -36,12 +42,15 @@ export default function DataPage() {
       founding: 0, patron: 0, heritage: 0,
       creditChurches: 0, uncreditedImages: 0, totalImages: 0,
       minRefs: Infinity, minWords: Infinity,
+      sharedChurches: 0, sharedSum: 0,
     }
     for (const c of catalog) {
       const g = gaps(c)
       if (g.photo) s.photo++
       if (g.style) s.style++
       if (g.facts) s.facts++
+      if (g.shared) s.sharedChurches++
+      s.sharedSum += c.shared ?? 0
       if (!g.photo && !g.style && !g.facts && !g.credit) s.complete++
       if (c.founded || c.built || c.consecrated) s.founding++
       if (c.patron_saint) s.patron++
@@ -63,12 +72,16 @@ export default function DataPage() {
       if (filter === 'style') return g.style
       if (filter === 'facts') return g.facts
       if (filter === 'credit') return g.credit
+      if (filter === 'shared') return g.shared
       if (filter === 'complete') return !g.photo && !g.style && !g.facts && !g.credit
       return true
     })
     // The credit list is a provenance worklist — biggest offenders first.
     if (filter === 'credit') {
       return list.sort((a, b) => (b.uncredited ?? 0) - (a.uncredited ?? 0) || a.parish.localeCompare(b.parish))
+    }
+    if (filter === 'shared') {
+      return list.sort((a, b) => (b.shared ?? 0) - (a.shared ?? 0) || a.parish.localeCompare(b.parish))
     }
     return list.sort((a, b) => (a.photos ?? 0) - (b.photos ?? 0) || a.parish.localeCompare(b.parish) || a.name.localeCompare(b.name))
   }, [catalog, filter])
@@ -81,6 +94,7 @@ export default function DataPage() {
     { key: 'credit', label: `Has uncredited images (${stats.creditChurches})` },
     { key: 'style', label: `No style (${stats.style})` },
     { key: 'facts', label: `No structured facts (${stats.facts})` },
+    { key: 'shared', label: `Mostly repeated text (${stats.sharedChurches})` },
     { key: 'complete', label: `Fully documented (${stats.complete})` },
     { key: 'all', label: `All (${catalog.length})` },
   ]
@@ -99,7 +113,7 @@ export default function DataPage() {
       <section className="py-10">
         <div className="max-w-site mx-auto px-4">
           {/* Summary */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3 mb-4">
+          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 mb-4">
             <Stat label="Churches" value={stats.total} />
             <Stat label="Have a photo" value={`${pct(stats.total - stats.photo)}%`} sub={`${stats.photo} missing`} />
             <Stat
@@ -111,6 +125,11 @@ export default function DataPage() {
             <Stat label="Dates" value={`${pct(stats.founding)}%`} sub={`${stats.founding} filled`} />
             <Stat label="Patron saint" value={`${pct(stats.patron)}%`} sub={`${stats.patron} filled`} />
             <Stat label="Heritage note" value={`${pct(stats.heritage)}%`} sub={`${stats.heritage} filled`} />
+            <Stat
+              label="Repeated text"
+              value={stats.total ? `${Math.round(stats.sharedSum / stats.total)}%` : '—'}
+              sub={`${stats.sharedChurches} over ${SHARED_FLAG}%`}
+            />
           </div>
 
           <p className="text-xs text-gray-500 font-body mb-8">
@@ -157,6 +176,7 @@ export default function DataPage() {
                     g.credit && `${c.uncredited} uncredited`,
                     g.style && 'style',
                     g.facts && 'no facts',
+                    g.shared && `${c.shared}% repeated`,
                   ].filter(Boolean) as string[]
                   return (
                     <tr key={c.id} className="border-t border-gray-100 hover:bg-ivory/60">

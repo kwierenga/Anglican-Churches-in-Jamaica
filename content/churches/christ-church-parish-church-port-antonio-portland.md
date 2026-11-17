@@ -16,7 +16,7 @@ Christ Church is the Anglican parish church of Portland, standing on elevated gr
 
 **1903 hurricane and Independence.** The **hurricane of 1903** severely damaged the building; it was restored around **1911**. Tourism developed at Port Antonio from the late 19th century, with **Errol Flynn** owning Navy Island from the 1940s. Jamaica's independence on **6 August 1962** found Christ Church at the centre of a parish whose identity was shaped by the banana trade, the Maroon heritage, and the north-coast beauty.
 
-**Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. Portland lay well east of the storm's track across western and central Jamaica.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Portland parish page](../../parish/portland/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 ## Architecture
 Christ Church is predominantly a **brick** structure, with stone and masonry used for decorative purposes — the **neo-Romanesque** style designed by **Annesley Voysey** in 1837–39. The building is rectangular in plan with a tower of four storeys housing the belfry and clock. Voysey's memorial and the **Baker lectern** are among the noted interior features; memorial tablets span from the 1790s through the 1960s and include Major William Henry Plant and the architect himself. The restoration around **1911**, after the 1903 hurricane, stabilised the fabric that survives today.

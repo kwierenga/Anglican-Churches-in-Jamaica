@@ -4,7 +4,7 @@
 St. Leonard's Anglican Church is a small country church in the rural district of Blue Hole, St. James, about 4 km south-east of Coral Gardens and 8.5 km east of Montego Bay. The district takes its name from the historic **Blue Hole Estate**, a slavery-era sugar property caught up in the 1831–32 Sam Sharpe Rebellion. (It is not the other Blue Hole in St. James, near Montpelier.)
 
 ## History
-**Founding of the parish (1664).** St. James was one of the second batch of Jamaican parishes formed after the English conquest, established around **1664** by Sir Thomas Modyford and named after **James, Duke of York** (later King James II). At its formation it was much larger than today, including the territory of present-day Trelawny and, by some accounts, Hanover. For many years the north side of the island was sparsely settled: in **1673** only **146 persons** resided in the entire parish.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [St. James parish page](../../parish/st-james/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Eighteenth-century development.** Montego Bay was made a free port in **1738**; Charles Square was laid out in **1755**. Cudjoe, Maroon leader of western Jamaica, signed a peace treaty with the British in **1739**. The Second Maroon War of **1795–96** saw some 300 Maroons fight a much larger British force. By the 1780s Montego Bay was, next to Kingston, "the most flourishing town in the island" (NLJ).
 

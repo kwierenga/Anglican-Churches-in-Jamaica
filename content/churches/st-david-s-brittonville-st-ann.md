@@ -4,11 +4,9 @@
 St. David's Anglican Church serves the small hillside community of **Brittonville** in St. Ann. It began in the late 1800s, when freed families were forming new villages after Emancipation in 1838. Today, St. David's continues to serve Brittonville as a place of faith and community gathering.
 
 ## History
-**Pre-English settlement: Sevilla la Nueva (1509–1534).** St. Ann has a deeper colonial past than almost any other Jamaican parish. **Sevilla la Nueva**, the first permanent European settlement in Jamaica and the colony's first Spanish capital, was founded in **1509** by Juan de Esquivel near present St. Ann's Bay and served as Spanish capital until **1534**. **Christopher Columbus** had been marooned at St. Ann's Bay for over a year (1503–1504).
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [St. Ann parish page](../../parish/st-ann/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **English rule (1655) and the planter church.** Under English rule from **1655**, St. Ann became a major **sugar and livestock** region. Before Emancipation, most people around Brittonville lived on estates where they worked under slavery. Until **1870**, the Church of England was the established state church, supported by colonial government funds.
-
-**Sam Sharpe Rebellion and the Colonial Church Union (1831–32).** In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, **Hamilton Brown** of Brown's Town led a Colonial Church Union mob that destroyed the Brown's Town Baptist chapel in 1832 — the **Colonial Church Union** sought to silence the Nonconformist missionaries and destroy their chapels. **Sam Sharpe** was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica.
 
 **Emancipation (1838) and free villages.** Emancipation came in 1834, with full freedom on **1 August 1838**. After 1838, many freed families moved into the hills and valleys of central St. Ann to build farms and create new settlements at Brittonville and other districts. **Sturge Town** (1839, named for the English Quaker abolitionist Joseph Sturge) and **Clarksonville** (1835, founded by Baptist missionary Rev. John Clark, named for the abolitionist Thomas Clarkson) were among Jamaica's earliest free villages — both in St. Ann (NLJ, *History of St. Ann*). Bishop **Christopher Lipscomb** (1824–1843) had begun extending Anglican schools — 142 schools with 8,500 scholars by 1835.
 

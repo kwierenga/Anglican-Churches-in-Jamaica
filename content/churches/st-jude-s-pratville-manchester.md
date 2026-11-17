@@ -8,7 +8,7 @@ St. Jude's Anglican Church serves Pratville, a community in southern Manchester.
 
 **Slavery, the parish church, and the Sam Sharpe Rebellion (1831).** Manchester's hill-country economy was built on coffee and sugar, worked by enslaved African labour. **St. Mark's Anglican Church, Mandeville** — the parish church — was completed and opened in **1820**, and its organ loft was used as a jail during the **1831 Sam Sharpe (Christmas) Rebellion**. Sharpe was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica.
 
-**Emancipation, 1865, disestablishment.** Emancipation came in 1834, with full freedom on **1 August 1838**. **Maidstone** in Manchester (1840) was among Jamaica's earliest Moravian-led free villages. After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870** and reorganised on the voluntary principle under its own Synod.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Manchester parish page](../../parish/manchester/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Foundation of St. Jude's and the 1900 Handbook record.** Bishop Enos Nuttall's tenure (1880–1916) saw the Diocese grow from 26 rural mission stations in 1880 to **122 by 1913**. The **1900 Handbook of Jamaica** records "Pratville" as a separate cure under **Rev. T. A. Fraser** — making Pratville a constituted cure in its own right, not merely a mission station. The churchyard's indexed tombstones begin in the **1840s** (Jamaican Ancestral Records), so the burial ground was in use half a century before the 1900 record.
 

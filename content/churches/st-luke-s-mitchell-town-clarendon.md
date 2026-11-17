@@ -12,7 +12,7 @@ St. Luke's Anglican Church serves **Mitchell Town**, a community in the southern
 
 **Foundation of St. Luke's Mitchell Town.** Mitchell Town lies in the southern lowlands of Clarendon, in the flat agricultural country that stretches from May Pen toward the Caribbean coast. Its founding date is not recorded in the sources reviewed (it is not named in the 1891 or 1900 Handbooks, which list the southern Clarendon cure with unnamed mission stations); its attachment to the Alley/Lionel Town cure makes it part of the diocesan effort to maintain Anglican ministry across the lowland sugar belt. Bishop **Enos Nuttall** (1880–1916) extended the rural mission network from 26 stations in 1880 to **122 by 1913**.
 
-**Twentieth century: bauxite, May Pen, Independence.** Chapelton lost its status as parish capital in **1938**, with administrative functions transferring to **May Pen**. **Alcoa** began bauxite operations in Clarendon in **1959**; the **Jamalco** alumina refinery at Halse Hall opened in **1972**. Jamaica became independent on **6 August 1962**.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Clarendon parish page](../../parish/clarendon/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. The specific status of St. Luke's Mitchell Town after Melissa has not been separately reported in public sources reviewed.
 

@@ -8,7 +8,7 @@ St. Stephen's Anglican Church serves Chantilly in Manchester, listed jointly wit
 
 **Slavery, the parish church, and the Sam Sharpe Rebellion (1831).** Manchester's economy was built on coffee and sugar, both worked by enslaved African labour. **St. Mark's Anglican Church, Mandeville** — the parish church of Manchester — was completed and opened in **1820**; its organ loft was used as a jail during the **1831 Sam Sharpe (Christmas) Rebellion**. Sharpe, the Baptist deacon who led the rebellion, was hanged in Montego Bay on **23 May 1832** and is today a National Hero of Jamaica. Until 1870 the Church of England in Jamaica was the established state church.
 
-**Emancipation, 1865, disestablishment.** Emancipation came in 1834, with full freedom on **1 August 1838**. **Maidstone** in Manchester (1840) was among Jamaica's earliest Moravian-led free villages. After the Morant Bay Rebellion of 1865 and Crown Colony rule (1866), the Anglican Church was disestablished in **1870** and reorganised on the voluntary principle under its own Synod.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Manchester parish page](../../parish/manchester/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Foundation of St. Stephen's: the 1900 Handbook record.** The **1900 Handbook of Jamaica** records the Porus cure under **Rev. W. Lund** as "Porus and Chantilly" — naming Chantilly alongside Porus in the cure's title. Tombstones indexed by the Jamaican Ancestral Records project in the St. Stephen's churchyard date from the 1890s onward. Bishop Enos Nuttall's tenure (1880–1916) saw the Diocese grow from 26 rural mission stations to **122 by 1913**.
 

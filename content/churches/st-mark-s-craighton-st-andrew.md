@@ -6,7 +6,7 @@ St. Mark's Anglican Chapel sits atop a hill in the Blue Mountain foothills near 
 ## History
 **English conquest (1655) and St. Andrew parish (1664).** Penn and Venables's English expedition captured Jamaica from Spain in May **1655**. **St. Andrew parish was established in 1664**; its rectory later received a 600-acre glebe. For more than a century and a half after 1664, the parish church at Half Way Tree was the only Anglican church in the parish.
 
-**Port Royal, the 1692 earthquake, and the founding of Kingston (1692–93).** The **Great Earthquake of 7 June 1692** destroyed two-thirds of Port Royal; the new city of **Kingston** was formally established on **22 July 1692**, with the Assembly constituting Kingston as a parish in **1693**.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [St. Andrew parish page](../../parish/st-andrew/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Slavery, Diocese, Sam Sharpe, Emancipation.** Until **1870**, the Church of England in Jamaica was the established state church. The **Diocese of Jamaica** was established by Letters Patent on **24 July 1824**; **Christopher Lipscomb** was consecrated first Bishop in 1824. In the aftermath of the **1831 Sam Sharpe (Christmas) Rebellion**, planters and Anglican clergy formed the **Colonial Church Union**; **Sam Sharpe** was hanged on **23 May 1832** and is today a National Hero of Jamaica. Emancipation came in 1834, with full freedom on **1 August 1838**. Bishop Lipscomb (1824–1843) extended Anglican schools — 142 schools with 8,500 scholars by 1835.
 

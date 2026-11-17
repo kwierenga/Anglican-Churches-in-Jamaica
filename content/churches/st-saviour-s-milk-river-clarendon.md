@@ -4,7 +4,7 @@
 St. Saviour's Anglican Church serves the **Milk River** community of southern Clarendon. Milk River is famous for its **mineral spa**, and St. Saviour's serves the community around this unique natural feature. The church is administered within the **St. Peter's Alley / Lionel Town** cure.
 
 ## History
-**Founding of the parish (1664).** Clarendon parish was created in **1664**, nine years after the English seizure of Jamaica from Spain (**1655**), and named for **Sir Edward Hyde, 1st Earl of Clarendon** (1609–1674), Lord High Chancellor of England under Charles II. The original parish church was the **Church of the White Cross** at "The Cross" — by tradition the third Anglican church founded in Jamaica. **St. Paul's Chapelton** was built as a chapel of ease, traditionally dated to **1666**, and later became the parish church after the Cross Church fell into ruin.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Clarendon parish page](../../parish/clarendon/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Vere parish and the southern plain (1673–1867).** **Vere** was carved out as a separate sugar-plain parish in **1673**, taking in the southern coastal plain — including the Milk River area on the southern coast of the merged parish. **St. Peter's Alley** (1671) was Vere's parish church and remains the third-oldest surviving Anglican church in Jamaica. Vere was reabsorbed into Clarendon in **1867**, and **Law 20 of 1867** designated **May Pen** as chief town.
 

@@ -4,7 +4,7 @@
 St. Alban's Anglican Church is a small country church in the rural district of **Ashton**, Westmoreland, south of Bethel Town and Kew Park; it is a mission of the St. Michael's, Kew Park cure. Once a vibrant centre of community life, the congregation by 2025 had dwindled to fewer than eight regular attendees — a decline documented in vivid detail by *Jamaica Gleaner* staff reporter Rochelle Clayton in her **17 February 2025** feature, *"Bell Tolls for Traditional Churches?"*
 
 ## History
-**Founding of the parish (1703).** Westmoreland was officially formed in **1703** from the western portion of the older parish of St. Elizabeth, probably named for its position at the western part of the island. The parish capital, **Savanna-la-Mar**, was founded around 1730. In 1723 the new parish of Hanover was carved out of Westmoreland's northern section.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Westmoreland parish page](../../parish/westmoreland/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Slavery and the sugar economy.** Under English rule, sugar and slavery accelerated in Westmoreland: an inventory in **1722** numbered the estates at **73**, making the parish one of Jamaica's chief sugar-producing parishes. The Beckford family — Richard, Peter, and William — were among the most prominent planters; modern Petersfield is named for Peter Beckford. Until 1870 the Church of England in Jamaica was the established state church, supported by colonial government funds; its parish vestry was composed of the planter class, and some of its rectors held glebe lands worked by enslaved people.
 

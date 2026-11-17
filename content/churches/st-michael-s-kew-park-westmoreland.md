@@ -4,7 +4,7 @@
 The Anglican Church of St. Michael and All Angels at Rat Trap (Kew Park) served the farming country of north-eastern Westmoreland, near Bethel Town and Lamb's River and close to the St. James border. It was effectively destroyed by Hurricane Melissa on **28 October 2025** — *"only a few stones remain,"* in the words of *Jamaica Gleaner* columnist Peter Espeut, who passed through the site in the storm's aftermath. The church was built in **1865** on the 939-acre Kew Park Estate at Bethel Town, a property continuously held by the Williams family since 1850.
 
 ## History
-**Founding of the parish (1703).** Westmoreland was officially formed in **1703** from the western portion of the older parish of St. Elizabeth, probably named for its position at the western part of the island. The parish capital, **Savanna-la-Mar**, was founded around 1730. In 1723 the new parish of Hanover was carved out of Westmoreland's northern section.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Westmoreland parish page](../../parish/westmoreland/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Slavery and the sugar economy.** Under English rule, sugar and slavery accelerated in Westmoreland: an inventory in **1722** numbered the estates at **73**, making the parish one of Jamaica's chief sugar-producing parishes. The Beckford family — Richard, Peter, and William — were among the most prominent planters; modern Petersfield is named for Peter Beckford. Until 1870 the Church of England in Jamaica was the established state church, supported by colonial government funds; its parish vestry was composed of the planter class.
 

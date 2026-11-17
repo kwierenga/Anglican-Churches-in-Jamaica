@@ -64,33 +64,51 @@ export default function DirectoryPage() {
     })
   }
 
+  // Three columns from lg (1024px). At md the middle column left the map a
+  // sliver 48px wide on a portrait tablet, so tablets now get the phone layout:
+  // map on top, filters below, the selected church in a sheet over the map.
   return (
     <div
-      className="flex flex-col md:grid md:h-[calc(100vh-62px)]"
+      className="flex flex-col lg:grid lg:h-[calc(100vh-62px)]"
       style={{ gridTemplateColumns: selected ? '320px minmax(0, 400px) 1fr' : '320px 1fr' }}
     >
       {/* Sidebar */}
-      <aside className="order-2 md:order-none md:h-full md:overflow-auto border-r border-gray-200 bg-white">
+      <aside className="order-2 lg:order-none lg:h-full lg:overflow-auto border-r border-gray-200 bg-white">
         <Sidebar />
       </aside>
 
-      {/* Detail panel — slides in when a church is selected */}
+      {/* Detail panel. From lg it is the middle column. Below that it is a
+          bottom sheet over the map: tapping a marker used to add this panel
+          below the whole filter list, a long scroll away, with nothing visible
+          changing but the marker. The sheet keeps the upper part of the map,
+          and the highlighted church, in view. */}
       {selected && (
-        <section ref={detailRef} className="order-3 md:order-none md:h-full md:overflow-auto border-r border-gray-200 bg-white">
+        <section
+          ref={detailRef}
+          aria-label="Selected church"
+          className="fixed inset-x-0 bottom-0 z-[60] max-h-[55vh] overflow-auto rounded-t-2xl bg-white
+                     shadow-[0_-8px_30px_rgba(0,0,0,0.3)]
+                     lg:static lg:order-none lg:z-auto lg:h-full lg:max-h-none lg:rounded-none lg:shadow-none
+                     lg:border-r lg:border-gray-200"
+        >
           {/* Header */}
-          <div className="sticky top-0 z-10 bg-gradient-to-r from-crimson to-crimson-mid text-white px-4 py-3 flex items-center gap-3 border-b-2 border-gold">
-            <div className="min-w-0">
-              <div className="font-heading font-semibold leading-tight truncate">{selected.name}</div>
-              <div className="text-xs text-white/80 truncate">{selected.town ? `${selected.town}, ` : ''}{selected.parish}</div>
+          <div className="sticky top-0 z-10 bg-gradient-to-r from-crimson to-crimson-mid text-white px-4 pt-2 pb-3 lg:py-3 border-b-2 border-gold">
+            {/* Sheet handle, a visual cue only; the × and the map close it. */}
+            <div className="lg:hidden mx-auto mb-2 h-1 w-10 rounded-full bg-white/40" aria-hidden="true" />
+            <div className="flex items-center gap-3">
+              <div className="min-w-0">
+                <div className="font-heading font-semibold leading-tight truncate">{selected.name}</div>
+                <div className="text-xs text-white/80 truncate">{selected.town ? `${selected.town}, ` : ''}{selected.parish}</div>
+              </div>
+              <Badge tone="onDark" className="ml-auto">{selected.status}</Badge>
+              <button
+                onClick={() => setId('')}
+                aria-label="Close church details"
+                className="text-white/80 hover:text-white text-2xl leading-none -mr-1"
+              >
+                &times;
+              </button>
             </div>
-            <Badge tone="onDark" className="ml-auto">{selected.status}</Badge>
-            <button
-              onClick={() => setId('')}
-              aria-label="Close church details"
-              className="text-white/80 hover:text-white text-2xl leading-none -mr-1"
-            >
-              &times;
-            </button>
           </div>
 
           {/* Fix Location bar (editorial) */}
@@ -126,8 +144,9 @@ export default function DirectoryPage() {
         </section>
       )}
 
-      {/* Map — always full height of the column */}
-      <div className="order-1 md:order-none relative h-[55vh] md:h-full border-b md:border-b-0 border-gray-200">
+      {/* Map — always full height of the column. `isolate` keeps Leaflet's own
+          z-indexes (up to 1000) inside the map, beneath the header and the sheet. */}
+      <div className="order-1 lg:order-none relative isolate h-[55vh] lg:h-full border-b lg:border-b-0 border-gray-200">
         <MapPanel editing={editing} onEditMove={(lat, lng) => { setNewCoords({ lat, lng }); setCopied(false) }} />
       </div>
     </div>

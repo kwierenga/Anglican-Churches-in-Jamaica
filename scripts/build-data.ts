@@ -2,6 +2,9 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { parse } from 'csv-parse/sync'
 import { ChurchRow, ChurchRowSchema, MediaRow, MediaRowSchema, validParishes } from '../src/lib/schemas.js'
+import { churchGeoFrom, type NearbyChurch } from '../src/lib/church.js'
+import { FEATURED, GALLERY } from '../src/lib/featured.js'
+import { isPointer } from './boilerplate-text.js'
 
 const SRC = path.resolve('data/churches.csv')
 const OUT = path.resolve('data/build')
@@ -116,7 +119,21 @@ if(fs.existsSync(MEDIA_SRC)){
     mediaIndex[id].sort((a,b)=>a.order - b.order)
 }
 
-fs.writeFileSync(path.join(OUT,'media-index.json'), JSON.stringify(mediaIndex, null, 2))
+fs.writeFileSync(path.join(OUT,'media-index.json'), JSON.stringify(mediaIndex))
+
+// The homepage's curated tiles (src/lib/featured.ts) link straight to their
+// churches, so they must resolve: every id to a church, and every gallery image
+// to a media row of that church.
+const publicId = (url: string) => (url.split('/').pop() ?? '').replace(/\.[a-z0-9]+$/i, '')
+let featuredErrors = 0
+for (const f of FEATURED) if (!seen.has(f.id)) { featuredErrors++; err(`Featured church "${f.id}" is not in churches.csv`) }
+for (const g of GALLERY) {
+  if (!seen.has(g.id)) { featuredErrors++; err(`Gallery church "${g.id}" is not in churches.csv`); continue }
+  if (!(mediaIndex[g.id] ?? []).some(m => publicId(m.url) === g.img)) {
+    featuredErrors++; err(`Gallery image "${g.img}" is not a media row of "${g.id}" — fix src/lib/featured.ts or data/media.csv`)
+  }
+}
+if (featuredErrors > 0) { err(`Aborting due to ${featuredErrors} homepage tile error(s).`); process.exit(1) }
 
 // --- Derived indices from narrative markdown ---------------------------------
 
@@ -132,6 +149,10 @@ const stylesById: Record<string, ArchStyle[]> = {}
 const wordsById: Record<string, number> = {}
 const refsById: Record<string, number> = {}
 const sectionsById: Record<string, number> = {}
+// Narrative text (without the References tail), for the shared-text measure below.
+const bodyById: Record<string, string> = {}
+// Clergy per church in the clergy index's order, for the per-church files.
+const clergyByChurch: Record<string, string[]> = {}
 
 interface NarrativeChurch {
   id: string
@@ -293,6 +314,7 @@ if (fs.existsSync(CONTENT_DIR)) {
     const filteredStyles = styles.filter(s => s !== 'estate_chapel' || v.classification === 'chapel' || v.classification === 'church')
     stylesById[v.id] = filteredStyles
     const body = text.split(/^##\s+References\b/mi)[0]
+    bodyById[v.id] = body
     wordsById[v.id] = body.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[#*_`>[\]]/g, ' ').split(/\s+/).filter(Boolean).length
     // References = list items in the References section; sections = content ## headings.
     const refsBlock = (text.split(/^##\s+References\b/mi)[1] ?? '').split(/^##\s+/m)[0]
@@ -308,7 +330,7 @@ if (fs.existsSync(CONTENT_DIR)) {
       status: v.status, town: v.town, styles: filteredStyles, clergy: extractClergy(text),
     })
   }
-  fs.writeFileSync(path.join(OUT, 'architecture-index.json'), JSON.stringify(styleIndex, null, 2))
+  fs.writeFileSync(path.join(OUT, 'architecture-index.json'), JSON.stringify(styleIndex))
 
   // Clergy index: clergy-name -> [{ church-id, church-name, parish }]
   const clergyIndex: Record<string, Array<{ id: string; name: string; parish: string }>> = {}
@@ -328,9 +350,62 @@ if (fs.existsSync(CONTENT_DIR)) {
       return la.localeCompare(lb)
     })
   )
-  fs.writeFileSync(path.join(OUT, 'clergy-index.json'), JSON.stringify(clergyIndexSorted, null, 2))
+  fs.writeFileSync(path.join(OUT, 'clergy-index.json'), JSON.stringify(clergyIndexSorted))
+  for (const [name, mentions] of Object.entries(clergyIndexSorted)) {
+    for (const m of mentions) (clergyByChurch[m.id] ??= []).push(name)
+  }
 
   console.log(`✅ Wrote architecture-index.json, clergy-index.json`)
+}
+
+// --- Shared text ---------------------------------------------------------------
+// Island- and parish-level history was templated into many narratives word for
+// word. The parish pages carry that story now (content/parishes); this measures
+// what each narrative still shares, so the /data page can list it, and objects
+// when a paragraph is repeated across many churches again.
+const SHARED_MIN = 5
+const normPara = (s: string) => s.replace(/\s+/g, ' ').trim()
+const paraFiles = new Map<string, Set<string>>()
+const parasById: Record<string, string[]> = {}
+for (const [id, body] of Object.entries(bodyById)) {
+  // Heading lines go first: a paragraph that follows "## History" with no blank
+  // line between would otherwise be lumped in with the heading and dropped.
+  // The pointer sentence to the parish page is shared on purpose and not counted.
+  const paras = body.replace(/^#.*$/gm, '').split(/\n\s*\n/).map(normPara)
+    .filter(p => p && p.split(' ').length >= 25 && !isPointer(p))
+  parasById[id] = paras
+  for (const p of paras) (paraFiles.get(p) ?? paraFiles.set(p, new Set()).get(p)!).add(id)
+}
+const sharedById: Record<string, number> = {}
+for (const [id, paras] of Object.entries(parasById)) {
+  const words = (p: string) => p.split(' ').length
+  const total = paras.reduce((n, p) => n + words(p), 0)
+  const shared = paras.filter(p => (paraFiles.get(p)?.size ?? 0) >= SHARED_MIN).reduce((n, p) => n + words(p), 0)
+  sharedById[id] = total ? Math.round((100 * shared) / total) : 0
+}
+const repeated = [...paraFiles.values()].filter(f => f.size >= SHARED_MIN)
+if (repeated.length) {
+  const widest = Math.max(...repeated.map(f => f.size))
+  warn(`${repeated.length} paragraph(s) appear word for word in ${SHARED_MIN}+ narratives (widest: ${widest}) — see npx tsx scripts/boilerplate-report.ts`)
+}
+
+// --- Nearby churches -----------------------------------------------------------
+// The five nearest by great-circle distance, for each church page's Connections.
+const toRad = (d: number) => (d * Math.PI) / 180
+function kmBetween(a: ChurchRow, b: ChurchRow): number {
+  const dLat = toRad(b.lat - a.lat)
+  const dLng = toRad(b.lng - a.lng)
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLng / 2) ** 2
+  return 2 * 6371 * Math.asin(Math.sqrt(h))
+}
+const nearbyById: Record<string, NearbyChurch[]> = {}
+for (const v of valid) {
+  nearbyById[v.id] = valid
+    .filter(o => o.id !== v.id)
+    .map(o => ({ o, d: kmBetween(v, o) }))
+    .sort((a, b) => a.d - b.d)
+    .slice(0, 5)
+    .map(({ o, d }) => ({ id: o.id, name: displayNameById[o.id] ?? o.name, town: o.town, parish: o.parish, km: Math.round(d * 10) / 10 }))
 }
 
 // Optional structured metadata (#3) — only emitted when present in the CSV.
@@ -345,6 +420,10 @@ function meta(v: ChurchRow) {
     words: wordsById[v.id] ?? 0,
     refs: refsById[v.id] ?? 0,
     sections: sectionsById[v.id] ?? 0,
+    // Share of the narrative's words in paragraphs repeated across 5+ churches.
+    shared: sharedById[v.id] ?? 0,
+    // First photograph, so lists can show one without the whole media index.
+    ...(images[0] ? { thumb: images[0].url } : {}),
     ...(v.founded != null ? { founded: v.founded } : {}),
     ...(v.built != null ? { built: v.built } : {}),
     ...(v.consecrated != null ? { consecrated: v.consecrated } : {}),
@@ -355,28 +434,41 @@ function meta(v: ChurchRow) {
   }
 }
 
-// Emit GeoJSON (after narrative processing so per-church styles are available)
+const propsOf = (v: ChurchRow) => ({
+  id: v.id, name: v.name, town: v.town,
+  parish: v.parish, classification: v.classification, status: v.status,
+  ...meta(v),
+})
+
+// Emit GeoJSON (after narrative processing so per-church styles are available).
+// The site itself draws the map from the search index; this is the open-data copy.
 const fc = {
   type: 'FeatureCollection',
   features: valid.map(v=>({
     type: 'Feature',
     geometry: { type: 'Point', coordinates: [v.lng, v.lat] },
-    properties: {
-      id: v.id, name: v.name, town: v.town,
-      parish: v.parish, classification: v.classification, status: v.status,
-      ...meta(v),
-    }
+    properties: propsOf(v),
   }))
 }
-fs.writeFileSync(path.join(OUT,'churches.geo.json'), JSON.stringify(fc, null, 2))
+fs.writeFileSync(path.join(OUT,'churches.geo.json'), JSON.stringify(fc))
 
-// Emit search index (compact)
-const searchIndex = valid.map(v=>({
-  id: v.id, name: v.name, town: v.town,
-  parish: v.parish, classification: v.classification, status: v.status,
-  lat: v.lat, lng: v.lng,
-  ...meta(v),
-}))
-fs.writeFileSync(path.join(OUT,'search-index.json'), JSON.stringify(searchIndex, null, 2))
+// Emit search index: the catalogue every list, the map and search run on.
+const searchIndex = valid.map(v=>({ ...propsOf(v), lat: v.lat, lng: v.lng }))
+fs.writeFileSync(path.join(OUT,'search-index.json'), JSON.stringify(searchIndex))
 
-console.log(`✅ Wrote ${valid.length} features → churches.geo.json, search-index.json, media-index.json`)
+// One file per church: everything its page needs beyond the narrative. A church
+// page used to fetch the whole geo, media and clergy indices to show one entry.
+const CHURCH_OUT = path.join(OUT, 'church')
+fs.rmSync(CHURCH_OUT, { recursive: true, force: true })
+fs.mkdirSync(CHURCH_OUT, { recursive: true })
+for (const v of valid) {
+  const data = {
+    geo: churchGeoFrom(propsOf(v), v.lng, v.lat),
+    media: mediaIndex[v.id] ?? [],
+    clergy: clergyByChurch[v.id] ?? [],
+    nearby: nearbyById[v.id] ?? [],
+  }
+  fs.writeFileSync(path.join(CHURCH_OUT, `${v.id}.json`), JSON.stringify(data))
+}
+
+console.log(`✅ Wrote ${valid.length} features → churches.geo.json, search-index.json, media-index.json, church/*.json`)

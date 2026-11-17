@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import { hrefFor } from './href'
 
 /**
  * History-based router (real URLs, crawlable + shareable).
@@ -15,8 +16,7 @@ const BASE_NOSLASH = BASE.replace(/\/$/, '')
 
 /** Build a real href from a logical path: to('/church/x') -> '<base>/church/x/'. */
 export function to(path: string): string {
-  const clean = path.replace(/^\/+/, '').replace(/\/+$/, '')
-  return clean ? `${BASE}${clean}/` : BASE
+  return hrefFor(BASE, path)
 }
 
 function currentRoute(): string {

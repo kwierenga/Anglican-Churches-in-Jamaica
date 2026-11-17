@@ -4,7 +4,7 @@
 The Church of the Transfiguration at Mount Grace serves a hill community in northern Westmoreland, a few miles east of Grange Hill and north of Frome. The dedication to the **Transfiguration** — the feast commemorating Christ's appearance in glory on the mountain (Matthew 17, Mark 9, Luke 9), kept as a festival of the Anglican calendar on 6 August — is fitting for a hill church. The diocesan directory lists Transfiguration with Holy Trinity, Grange Hill, as the two cure churches of the **Holy Trinity Cure (Grange Hill)**, whose missions are St. James', Grange, and St. Luke's, Cessnock, under Rev. Michael Solomon.
 
 ## History
-**Founding of the parish (1703).** Westmoreland was officially formed in **1703** from the western portion of the older parish of St. Elizabeth, probably named for its position at the western part of the island. The parish capital, **Savanna-la-Mar**, was founded around 1730. In 1723 the new parish of Hanover was carved out of Westmoreland's northern section.
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Westmoreland parish page](../../parish/westmoreland/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
 **Slavery and the sugar economy.** Under English rule, sugar and slavery accelerated in Westmoreland: an inventory in **1722** numbered the estates at **73**. The Beckford family — Richard, Peter, and William — were among the most prominent planters; modern Petersfield is named for Peter Beckford. Until 1870 the Church of England in Jamaica was the established state church, supported by colonial government funds.
 
