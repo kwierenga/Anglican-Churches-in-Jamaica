@@ -10,6 +10,7 @@ npm run build        # Production build: build data → vite build → copy asse
 npm run build:data   # Rebuild JSON indices from CSV sources only
 npm run fetch:news   # Scrape news/events from the Diocese and the Gleaner
 npm run add:media    # Manage church media attachments
+npm run sync:cures   # Refresh the cure column from the diocesan directory (dry run; --apply to write)
 ```
 
 ## Architecture
@@ -53,6 +54,7 @@ Column meanings (decided Sept 2026 — keep them separate):
 - `parish` is the civil parish the building stands in, even when its cure or deanery is in another (Clifton Lodge: St. Ann, St. Mary deanery).
 - `founded` (congregation), `built` (present building), `consecrated` (present building) are different facts; fill one only with a source, cited in `dates_source`.
 - `town` is a place name only — no parentheticals or "District"; it feeds `displayName`. Kingston churches use their street (known that way).
+- `cure` is the id of the cure's first-listed church, as the Diocese groups congregations under one rector (that church carries its own id); blank when the Diocese no longer lists the congregation. Don't edit it by hand: `scripts/sync-cures.ts` parses the three region directory pages, matches entries to ids (spelling differences live in its `ALIASES`), and reports unmatched entries and status disagreements instead of guessing. The build fails if a `cure` names a missing church or a head that doesn't point at itself, and writes each church's cure-mates into its `church/<id>.json`.
 
 Ids are URLs, so they are kept when a church's town or parish is corrected; an id's parish suffix is not a reliable guide to its parish — read the `parish` column.
 

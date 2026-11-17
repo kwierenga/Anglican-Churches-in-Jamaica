@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { parse } from 'csv-parse/sync'
 import { ChurchRow, ChurchRowSchema, MediaRow, MediaRowSchema, validParishes } from '../src/lib/schemas.js'
-import { churchGeoFrom, type NearbyChurch } from '../src/lib/church.js'
+import { churchGeoFrom, type CureChurch, type CureInfo, type NearbyChurch } from '../src/lib/church.js'
 import { FEATURED, GALLERY } from '../src/lib/featured.js'
 import { isPointer } from './boilerplate-text.js'
 
@@ -96,6 +96,31 @@ console.log(`ℹ️  ${disambiguated}/${valid.length} churches share a dedicatio
 const displayCount = new Map<string, number>()
 for (const v of valid) displayCount.set(displayNameById[v.id], (displayCount.get(displayNameById[v.id]) ?? 0) + 1)
 for (const [dn, n] of displayCount) if (n > 1) warn(`Display name "${dn}" is used by ${n} churches — add distinct towns in churches.csv`)
+
+// --- Cures -------------------------------------------------------------------
+// `cure` names the cure's first-listed church (scripts/sync-cures.ts). Every
+// member must point at a row that exists and that points at itself, so the
+// sister congregations are exactly the rows sharing the value.
+const rowById = new Map(valid.map(v => [v.id, v]))
+const cureMembers = new Map<string, ChurchRow[]>()
+for (const v of valid) if (v.cure) (cureMembers.get(v.cure) ?? cureMembers.set(v.cure, []).get(v.cure)!).push(v)
+let cureErrors = 0
+for (const [head, members] of cureMembers) {
+  const h = rowById.get(head)
+  if (!h) { cureErrors++; err(`cure "${head}" of ${members.map(m => m.id).join(', ')} is not a church id`); continue }
+  if (h.cure !== head) { cureErrors++; err(`cure head "${head}" must carry cure="${head}" (has "${h.cure ?? ''}")`) }
+}
+if (cureErrors > 0) { err(`Aborting due to ${cureErrors} cure error(s).`); process.exit(1) }
+
+const cureChurch = (v: ChurchRow): CureChurch => ({ id: v.id, name: displayNameById[v.id] ?? v.name, town: v.town, parish: v.parish })
+const cureById: Record<string, CureInfo> = {}
+for (const [head, members] of cureMembers) {
+  const h = rowById.get(head)!
+  const rest = members.filter(m => m.id !== head).map(cureChurch).sort((a, b) => a.name.localeCompare(b.name))
+  const info: CureInfo = { head: cureChurch(h), churches: [cureChurch(h), ...rest] }
+  for (const m of members) cureById[m.id] = info
+}
+console.log(`ℹ️  ${Object.keys(cureById).length}/${valid.length} churches are in ${cureMembers.size} cures`)
 
 // Emit media index
 const MEDIA_SRC = path.resolve('data/media.csv')
@@ -431,6 +456,7 @@ function meta(v: ChurchRow) {
     ...(v.building_condition ? { building_condition: v.building_condition } : {}),
     ...(v.patron_saint ? { patron_saint: v.patron_saint } : {}),
     ...(v.heritage ? { heritage: v.heritage } : {}),
+    ...(v.cure ? { cure: v.cure } : {}),
   }
 }
 
@@ -467,6 +493,7 @@ for (const v of valid) {
     media: mediaIndex[v.id] ?? [],
     clergy: clergyByChurch[v.id] ?? [],
     nearby: nearbyById[v.id] ?? [],
+    cure: cureById[v.id] ?? null,
   }
   fs.writeFileSync(path.join(CHURCH_OUT, `${v.id}.json`), JSON.stringify(data))
 }

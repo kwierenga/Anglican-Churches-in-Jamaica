@@ -7,7 +7,7 @@ import { buildSrcSet, responsiveSrc } from '../lib/cloudinary'
 import { PARISHES } from '../lib/parishes'
 import { linkifyArticle } from '../lib/linkify'
 import { isMarkdown } from '../lib/content'
-import { leadFromMarkdown, type ChurchGeo, type NearbyChurch } from '../lib/church'
+import { leadFromMarkdown, type ChurchGeo, type CureInfo, type NearbyChurch } from '../lib/church'
 import { loadChurchData } from '../lib/churchData'
 import { prerenderedData } from '../lib/prerendered'
 import ChurchArticle from '../components/ChurchArticle'
@@ -43,6 +43,7 @@ export default function ChurchDetailPage() {
   const [geo, setGeo] = useState<ChurchGeo | null>(embedded?.geo ?? null)
   const [clergy, setClergy] = useState<string[]>(embedded?.clergy ?? [])
   const [nearby, setNearby] = useState<NearbyChurch[]>(embedded?.nearby ?? [])
+  const [cure, setCure] = useState<CureInfo | null>(embedded?.cure ?? null)
   const [lightbox, setLightbox] = useState<MediaRow | null>(null)
   const mapInstanceRef = useRef<L.Map | null>(null)
   const mediaStripRef = useRef<HTMLDivElement | null>(null)
@@ -131,6 +132,7 @@ export default function ChurchDetailPage() {
         setGeo(churchGeo)
         setClergy(data?.clergy ?? [])
         setNearby(data?.nearby ?? [])
+        setCure(data?.cure ?? null)
         applySeo(md, churchGeo, images)
       }).catch(() => {
         if (!cancelled) setHtml('<p>Failed to load church details.</p>')
@@ -177,6 +179,7 @@ export default function ChurchDetailPage() {
         media={media}
         clergy={clergy}
         nearby={nearby}
+        cure={cure}
         href={to}
         loading={loading}
         onOpenImage={setLightbox}

@@ -11,6 +11,7 @@
     "preview": "vite preview",
     "build:data": "tsx scripts/build-data.ts",
     "add:media": "tsx scripts/add-media.ts",
+    "sync:cures": "tsx scripts/sync-cures.ts",
     "fetch:news": "tsx scripts/fetch-news.ts"
   },
   "dependencies": {

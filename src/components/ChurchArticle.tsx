@@ -4,10 +4,14 @@ import { slugifyParish } from '../lib/parishes'
 import { contributeMailto } from '../lib/site'
 import Button from './Button'
 import Badge, { CONDITION_LABEL } from './Badge'
-import type { ChurchGeo, NearbyChurch } from '../lib/church'
+import type { ChurchGeo, CureInfo, NearbyChurch } from '../lib/church'
 import type { MediaRow } from '../lib/schemas'
 
 const formatKm = (km: number) => (km < 1 ? `${Math.round(km * 1000)} m` : `${km.toFixed(1)} km`)
+/** A church's name with its town, for lists of other churches: the town always helps there, even where the dedication is unique. */
+const withTown = (name: string, town: string) => (town && !name.includes(town) ? `${name}, ${town}` : name)
+const CHIP = 'px-3 py-1 rounded-full border border-gray-200 text-gray-700 hover:border-crimson hover:text-crimson transition-colors'
+const CHIP_PRIMARY = 'px-3 py-1 rounded-full bg-crimson/10 text-crimson hover:bg-crimson hover:text-white transition-colors'
 
 const STYLE_META: Record<string, { title: string; icon: string }> = {
   georgian: { title: 'Georgian Colonial', icon: '\u{1F3DB}' },
@@ -29,6 +33,8 @@ export interface ChurchArticleProps {
   clergy: string[]
   /** The nearest churches, nearest first. */
   nearby: NearbyChurch[]
+  /** The cure this church belongs to, or null when the Diocese lists it in none. */
+  cure?: CureInfo | null
   href: (path: string) => string
   /** Shows the breadcrumb and a loading line in place of the body. */
   loading?: boolean
@@ -53,7 +59,7 @@ export interface ChurchArticleProps {
  * browser belongs in the page, passed in through props.
  */
 export default function ChurchArticle({
-  id, geo, html, media, clergy, nearby, href, loading = false, onOpenImage, articleRef, mediaStripRef, map,
+  id, geo, html, media, clergy, nearby, cure = null, href, loading = false, onOpenImage, articleRef, mediaStripRef, map,
 }: ChurchArticleProps) {
   // Stable across re-renders. React 19 compares this prop by object identity and
   // rewrites innerHTML whenever it changes — an inline {__html} on every render
@@ -240,17 +246,34 @@ export default function ChurchArticle({
               <div className="space-y-4 font-body text-sm">
                 <div className="flex flex-wrap items-baseline gap-2">
                   <span className="text-xs font-semibold uppercase tracking-wider text-gray-500 w-24 shrink-0">Parish</span>
-                  <a href={href(`/parish/${slugifyParish(geo.parish)}`)}
-                     className="px-3 py-1 rounded-full bg-crimson/10 text-crimson hover:bg-crimson hover:text-white transition-colors">
+                  <a href={href(`/parish/${slugifyParish(geo.parish)}`)} className={CHIP_PRIMARY}>
                     {geo.parish} &rarr;
                   </a>
                 </div>
+                {/* The cure: the congregations one rector serves, named for its
+                    first-listed church. A cure of one church has nothing to link. */}
+                {cure && cure.churches.length > 1 && (
+                  <div className="flex flex-wrap items-baseline gap-2">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-gray-500 w-24 shrink-0">Cure</span>
+                    {cure.head.id === id ? (
+                      <span className="px-3 py-1 rounded-full bg-crimson/10 text-crimson">Cure of {cure.head.name}</span>
+                    ) : (
+                      <a href={href(`/church/${cure.head.id}`)} className={CHIP_PRIMARY}>
+                        Cure of {cure.head.name} &rarr;
+                      </a>
+                    )}
+                    {cure.churches.filter(c => c.id !== id && c.id !== cure.head.id).map(c => (
+                      <a key={c.id} href={href(`/church/${c.id}`)} className={CHIP}>
+                        {withTown(c.name, c.town)}
+                      </a>
+                    ))}
+                  </div>
+                )}
                 {clergy.length > 0 && (
                   <div className="flex flex-wrap items-baseline gap-2">
                     <span className="text-xs font-semibold uppercase tracking-wider text-gray-500 w-24 shrink-0">Clergy</span>
                     {clergy.map(n => (
-                      <a key={n} href={`${href('/clergy')}?q=${encodeURIComponent(n)}`}
-                         className="px-3 py-1 rounded-full border border-gray-200 text-gray-700 hover:border-crimson hover:text-crimson transition-colors">
+                      <a key={n} href={`${href('/clergy')}?q=${encodeURIComponent(n)}`} className={CHIP}>
                         {n}
                       </a>
                     ))}
@@ -260,10 +283,8 @@ export default function ChurchArticle({
                   <div className="flex flex-wrap items-baseline gap-2">
                     <span className="text-xs font-semibold uppercase tracking-wider text-gray-500 w-24 shrink-0">Nearby</span>
                     {nearby.map(n => (
-                      <a key={n.id} href={href(`/church/${n.id}`)}
-                         className="px-3 py-1 rounded-full border border-gray-200 text-gray-700 hover:border-crimson hover:text-crimson transition-colors">
-                        {/* The town always helps here, even where the dedication is unique. */}
-                        {n.town && !n.name.includes(n.town) ? `${n.name}, ${n.town}` : n.name}
+                      <a key={n.id} href={href(`/church/${n.id}`)} className={CHIP}>
+                        {withTown(n.name, n.town)}
                         <span className="text-gray-500"> &middot; {formatKm(n.km)}</span>
                       </a>
                     ))}

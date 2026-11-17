@@ -47,6 +47,12 @@ export const ChurchRowSchema = z.object({
   dates_source: z.preprocess(emptyToUndef, z.string().optional()),
   /** Set only when the building is damaged or lost while the congregation carries on. */
   building_condition: z.preprocess(emptyToUndef, z.enum(['damaged','destroyed']).optional()),
+  /**
+   * Id of the cure's first-listed church, as the Diocese groups congregations
+   * under one rector; that church carries its own id. Empty when the Diocese no
+   * longer lists the congregation. Filled by scripts/sync-cures.ts.
+   */
+  cure: z.preprocess(emptyToUndef, z.string().optional()),
   patron_saint: z.preprocess(emptyToUndef, z.string().optional()),
   heritage: z.preprocess(emptyToUndef, z.string().optional()),
   // Derived in build-data (not CSV columns); present in search-index.json.

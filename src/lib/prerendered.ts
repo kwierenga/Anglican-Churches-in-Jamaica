@@ -1,4 +1,4 @@
-import type { ChurchGeo, NearbyChurch } from './church'
+import type { ChurchGeo, CureInfo, NearbyChurch } from './church'
 import type { ChurchRow, MediaRow } from './schemas'
 
 /**
@@ -18,6 +18,7 @@ export interface ChurchPayload {
   media: MediaRow[]
   clergy: string[]
   nearby: NearbyChurch[]
+  cure: CureInfo | null
   md: string
 }
 

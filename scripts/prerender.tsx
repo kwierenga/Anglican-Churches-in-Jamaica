@@ -303,6 +303,7 @@ for (const c of churches) {
   const images = (data?.media ?? []).filter(m => m.type === 'image')
   const clergy = data?.clergy ?? []
   const nearby = data?.nearby ?? []
+  const cure = data?.cure ?? null
   const html = md ? (marked.parse(md) as string) : '<p>Church not found.</p>'
   const isRuin = c.classification === 'ruin' || c.status === 'ruin'
 
@@ -333,8 +334,8 @@ for (const c of churches) {
     route, title: label, description, type: 'article',
     image: images[0] ? ogImage(images[0].url) : undefined,
     kind: 'church',
-    body: <ChurchArticle id={c.id} geo={geo} html={html} media={images} clergy={clergy} nearby={nearby} href={href} />,
-    payload: { kind: 'church', id: c.id, geo, media: data?.media ?? [], clergy, nearby, md },
+    body: <ChurchArticle id={c.id} geo={geo} html={html} media={images} clergy={clergy} nearby={nearby} cure={cure} href={href} />,
+    payload: { kind: 'church', id: c.id, geo, media: data?.media ?? [], clergy, nearby, cure, md },
     jsonLd: [...(place ? [place] : []), breadcrumbs(crumbs)],
     lastmod,
   }))

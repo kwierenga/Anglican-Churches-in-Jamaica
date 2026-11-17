@@ -10,12 +10,34 @@ export interface NearbyChurch {
   km: number
 }
 
+/** A church of the same cure, as build-data lists them. */
+export interface CureChurch {
+  id: string
+  /** displayName: the dedication, with the town where the dedication is shared. */
+  name: string
+  town: string
+  parish: string
+}
+
+/**
+ * The cure a church belongs to: the Diocese's grouping of congregations under
+ * one rector, named here for its first-listed church (the `cure` column).
+ */
+export interface CureInfo {
+  /** The cure's first-listed church, where the rectory is. */
+  head: CureChurch
+  /** Every church of the cure: the head first, then the rest by name. */
+  churches: CureChurch[]
+}
+
 /** data/build/church/<id>.json — what a church page needs beyond its narrative. */
 export interface ChurchData {
   geo: ChurchGeo
   media: MediaRow[]
   clergy: string[]
   nearby: NearbyChurch[]
+  /** Null when the Diocese no longer lists the congregation in any cure. */
+  cure: CureInfo | null
 }
 
 /**
