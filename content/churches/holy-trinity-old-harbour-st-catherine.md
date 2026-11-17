@@ -27,7 +27,7 @@ Holy Trinity stands in the centre of Old Harbour town, with the architectural fo
 Holy Trinity is grouped within the **Mandeville Region** of the Diocese, with the cure rectory at P.O. Box 370, Old Harbour P.O. (telephone 745-2464). Pastoral responsibility has historically been shared with **St. Dorothy's** for the wider Old Harbour Anglican community.
 
 ## Notable Facts
-The dedication to the **Holy Trinity** — Father, Son, and Holy Spirit, celebrated on Trinity Sunday — is shared with the diocese's cathedral on North Street, Kingston, and with Holy Trinity at Linstead and at Westgate, Montego Bay. **Old Harbour** was one of Jamaica's earliest English ports — a sheltered south-coast anchorage that pre-dated the rise of Port Royal and Kingston.
+The dedication to the **Holy Trinity** — Father, Son, and Holy Spirit, celebrated on Trinity Sunday — is shared with Holy Trinity at Linstead and at Westgate, Montego Bay. **Old Harbour** was one of Jamaica's earliest English ports — a sheltered south-coast anchorage that pre-dated the rise of Port Royal and Kingston.
 
 ## References
 - Diocese of Jamaica & The Cayman Islands — Mandeville Region directory: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=634)

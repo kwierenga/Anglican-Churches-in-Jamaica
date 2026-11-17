@@ -12,20 +12,18 @@ St. Agnes' at Grange is a mission church of the Hanover Deanery within the Monte
 
 **Emancipation, post-1838 economic shift.** Within two years of Sharpe's hanging the British Parliament passed the Slavery Abolition Act (1833); Emancipation came in 1834, and full freedom followed at the end of the apprenticeship period on **1 August 1838**. After 1838, freed people across Hanover settled the upland districts as small farmers; the **Lucea yam** became a key parish export to Cuban and Central American markets, partly compensating for the post-Emancipation decline of the great sugar estates. After the Morant Bay Rebellion of 1865, Crown Colony rule replaced the planter-dominated Assembly (1866); the Anglican Church was disestablished in 1870, reorganised on the voluntary principle under its own Synod.
 
-**Foundation of St. Agnes', Grange.** The 1865 and 1870 Almanacs and the 1891 Handbook of Jamaica do not record Grange among the Hanover Anglican stations. St. Agnes' was therefore established after 1891 — most likely during Bishop Enos Nuttall's expansion of mission stations across rural Jamaica (the Diocese grew from 26 rural stations in 1880 to **122 by 1913**). No founding date for the chapel has been verified.
-
-**Independence and the modern era.** Jamaica's independence on 6 August 1962 found St. Agnes' a settled rural mission within Hanover's Anglican network. The parish remained one of the smaller Jamaican parishes by population, and its Anglican structure had taken its modern form by the early twentieth century.
+**Foundation of St. Agnes', Grange.** The 1865 and 1870 Almanacs (which list clergy, not stations) place no clergyman at Grange, and the 1891 Handbook of Jamaica does not record Grange among the Hanover Anglican mission stations. St. Agnes' was therefore probably established after 1891 — perhaps during Bishop Enos Nuttall's expansion of mission stations across rural Jamaica (the Diocese grew from 26 rural stations in 1880 to **122 by 1913**). No founding date for the church has been verified. Grange lies in western Hanover, near Rock Spring and a few kilometres south-east of Green Island; it is not to be confused with the Grange in Westmoreland, whose St. James' church belongs to the Grange Hill cure.
 
 ## Architecture
-St. Agnes' is a modest rural parish church with an associated cemetery — the Find A Grave record documents burials on the property. No substantive architectural description is recorded in the public heritage sources reviewed.
+St. Agnes' has an associated cemetery, recorded on Find A Grave (one memorial listed). No architectural description of the church has been found in public sources.
 
 ## Clergy
-As a mission church of the Hanover Deanery, St. Agnes' is served under shared clergy arrangements with the principal churches of the cure.
+As a mission of the Hanover cure, St. Agnes' is served by the cure's clergy based at the Rectory in Lucea; the diocesan directory lists Nina-Rae Barrett as rector.
 
 ## Notable Facts
-**The dedication.** St. Agnes of Rome (c. 291 – c. 304) was a virgin-martyr of the early Church, executed under the Diocletian persecution at age twelve or thirteen. Her feast day is 21 January. The dedication is relatively uncommon among Jamaican Anglican foundations — a small mission station's choice of an early-Christian virgin-martyr as patron is theologically distinctive.
+**The dedication.** St. Agnes of Rome (c. 291 – c. 304) was a virgin-martyr of the early Church, executed under the Diocletian persecution at age twelve or thirteen. Her feast day is 21 January. The dedication is relatively uncommon among Jamaican Anglican churches — the others are in St. Ann, at Priory and Salisbury.
 
-**Hurricane Melissa (28 October 2025)** made Category 5 landfall near New Hope in Westmoreland — the strongest hurricane to strike Jamaica in recorded meteorological history — and caused severe damage across Hanover. Across the Diocese of Jamaica and the Cayman Islands, some 50 church buildings were destroyed or significantly damaged; the most prominent confirmed loss in Hanover was the 100-year-old Ramble Anglican Church, reported by the Jamaica Gleaner as badly damaged. The specific status of St. Agnes' after Melissa has not been separately reported in public sources reviewed. Hanover Parish Church Hall later served as the venue for the Government's "ROOFS" recovery cheque hand-over to Hanover households (Gleaner, 27 February 2026).
+**Hurricane Melissa (28 October 2025)** made Category 5 landfall near New Hope in Westmoreland — the strongest hurricane to strike Jamaica in recorded meteorological history — and caused severe damage across Hanover. Across the Diocese of Jamaica and the Cayman Islands, some 50 church buildings were destroyed or significantly damaged; the most prominent confirmed loss in Hanover was the 100-year-old "Ramble Anglican Church" (St. Saviour's, Chichester), which the Jamaica Gleaner counted among the "demolished churches". The specific status of St. Agnes' after Melissa has not been separately reported in public sources reviewed. Hanover Parish Church Hall later served as the venue for the Government's "ROOFS" recovery cheque hand-over to Hanover households (Gleaner, 27 February 2026).
 
 ## References
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
@@ -36,4 +34,5 @@ As a mission church of the Hanover Deanery, St. Agnes' is served under shared cl
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Gleaner — Historic landmarks out west among Melissa's many victims (7 Nov 2025): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/lead-stories/20251107/historic-landmarks-out-west-among-melissas-many-victims)
 - Jamaica Gleaner — "$334m being disbursed to Hanover households under ROOFS hurricane recovery" (27 Feb 2026): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/news/20260227/334m-being-disbursed-hanover-households-under-roofs-hurricane-recovery)
+- GeoNames — Grange, Hanover (id 3490275): [geonames.org](https://www.geonames.org/3490275)
 - Find A Grave — Saint Agnes' Anglican Church cemetery, Grange: [findagrave.com](https://www.findagrave.com/cemetery/2539011/saint-agnes'-anglican-church-grange)

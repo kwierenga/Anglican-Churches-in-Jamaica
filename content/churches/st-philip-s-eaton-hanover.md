@@ -1,7 +1,7 @@
 # St. Philip's, Eaton
 **Hanover** · Church · active
 
-St. Philip's at Eaton is a mission church of the Hanover Deanery within the Montego Bay Region of the Diocese of Jamaica and the Cayman Islands. Like St. Agnes' at Grange, it is attached to the principal churches of the deanery — St. Mary's, Lucea; Holy Trinity, Green Island; and St. Bartholomew's, Dalmally — and serves a small rural community in Hanover's interior. The chapel does not appear in any of the nineteenth-century returns reviewed, placing its foundation in the great rural mission expansion that Bishop Enos Nuttall (Bishop of Jamaica 1880–1916) directed across the Jamaican countryside.
+St. Philip's at Eaton is a mission church of the Hanover Deanery within the Montego Bay Region of the Diocese of Jamaica and the Cayman Islands. Like St. Agnes' at Grange, it is attached to the principal churches of the deanery — St. Mary's, Lucea; Holy Trinity, Green Island; and St. Bartholomew's, Dalmally — and serves a small rural community in Hanover's interior. The church does not appear by name in any of the nineteenth-century returns reviewed, which suggests — though does not prove — a foundation during the rural mission expansion under Bishop Enos Nuttall (Bishop of Jamaica 1880–1916).
 
 ## History
 **Founding of the parish (1723).** Hanover was established on 12 November 1723 from parts of Westmoreland and St. James, in response to a petition complaining of the expense and inconvenience — up to fifty miles of travel — endured by residents of the remote north-west. The new parish was named for the House of Hanover, then newly on the British throne under George I; a proposal to name it "St. Sophia" for George I's mother was overruled by the Assembly. The parish capital, Lucea, was established at the natural harbour on the north-west coast. The parish church (St. Mary's, Lucea) was built within two years; its first baptism is recorded in 1725.
@@ -12,20 +12,18 @@ St. Philip's at Eaton is a mission church of the Hanover Deanery within the Mont
 
 **Post-Emancipation Hanover.** After 1838, freed people across Hanover settled the upland districts as small farmers; the Lucea yam, grown on small holdings, became a key parish export to Cuban and Central American markets, partly compensating for the post-Emancipation decline of the great sugar estates. The 1865 Jamaica Almanac records the Hanover Anglican establishment as Lucea, Green Island, Newport (Island Curate), and Church Hill (missionary station). After the Morant Bay Rebellion of 1865, Crown Colony rule replaced the planter-dominated Assembly (1866); the Anglican Church was disestablished in 1870, reorganised on the voluntary principle under its own Synod. The 1891 Handbook of Jamaica lists the main Hanover churches as Lucea, Green Island, and St. Saviour's, with mission stations at Church Hill, Dalmally, Chester Castle, and Hopewell — Eaton is not recorded.
 
-**Foundation of St. Philip's, Eaton.** St. Philip's at Eaton was therefore established after 1891. Bishop Nuttall's tenure saw the Diocese grow from 26 rural mission stations in 1880 to 122 by 1913, and St. Philip's belongs to that wave of foundations. No precise founding date for the chapel has been verified in the public sources reviewed.
-
-**Independence and the modern era.** Jamaica's independence on 6 August 1962 found St. Philip's a long-established community church serving rural Hanover. The parish remained one of the smaller Jamaican parishes by population, but its Anglican network had taken its modern shape by the early twentieth century.
+**Foundation of St. Philip's, Eaton.** St. Philip's at Eaton was therefore probably established after 1891 — unless it began under another name (the 1900 Handbook credits J. Rigg with "St. Saviour's and 6 Mission Stations" in Hanover without naming them). Bishop Nuttall's tenure saw the Diocese grow from 26 rural mission stations in 1880 to 122 by 1913, and St. Philip's probably belongs to that wave of foundations. No founding date for the church has been verified in the public sources reviewed.
 
 ## Architecture
-St. Philip's is a modest rural parish church of the kind erected by the Diocese for mission stations across Hanover in the late nineteenth and early twentieth centuries. No substantive architectural description has been identified in the public heritage sources reviewed.
+No architectural description of St. Philip's has been found in public sources.
 
 ## Clergy
-As a mission church of the Hanover Deanery, St. Philip's is served under shared clergy arrangements with the principal churches of the cure.
+As a mission of the Hanover cure, St. Philip's is served by the cure's clergy based at the Rectory in Lucea; the diocesan directory lists Nina-Rae Barrett as rector.
 
 ## Notable Facts
 **The dedication.** Philip the Apostle, one of the twelve disciples, brought Nathanael to Christ (John 1:43–46) and asked Jesus to "show us the Father" (John 14:8). His feast day in the Anglican calendar falls on 1 May, shared with James the Less. The Philip of Acts — deacon, evangelist, and baptiser of the Ethiopian eunuch — is a separate figure (feast 11 October); the Eaton dedication is ordinarily understood to refer to the Apostle.
 
-**Hurricane Melissa (28 October 2025)** made Category 5 landfall near New Hope in Westmoreland — the strongest hurricane to strike Jamaica in recorded meteorological history — and caused severe damage across Hanover. Across the Diocese of Jamaica and the Cayman Islands, some 50 church buildings were destroyed or significantly damaged; the most prominent confirmed loss in Hanover was the 100-year-old Ramble Anglican Church, reported by the Jamaica Gleaner as badly damaged. The specific status of St. Philip's after Melissa has not been separately reported in public sources reviewed.
+**Hurricane Melissa (28 October 2025)** made Category 5 landfall near New Hope in Westmoreland — the strongest hurricane to strike Jamaica in recorded meteorological history — and caused severe damage across Hanover. Across the Diocese of Jamaica and the Cayman Islands, some 50 church buildings were destroyed or significantly damaged; the most prominent confirmed loss in Hanover was the 100-year-old "Ramble Anglican Church" (St. Saviour's, Chichester), which the Jamaica Gleaner counted among the "demolished churches". The specific status of St. Philip's after Melissa has not been separately reported in public sources reviewed.
 
 ## References
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)

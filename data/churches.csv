@@ -30,7 +30,7 @@ st-philip-s-eaton-hanover,St. Philip's,Hanover,church,active,18.38532,-78.14625,
 st-agnes-grange-hanover,St. Agnes',Hanover,church,active,18.36315,-78.23617,Grange,,,,,
 church-of-the-holy-trinity-green-island-hanover,Church of the Holy Trinity,Hanover,church,active,18.38903,-78.27311,Green Island,,,,,
 st-mark-s-hopewell-westmoreland,St. Mark's,Westmoreland,church,active,18.25533,-77.88988,Hopewell,,,,,
-hanover-parish-church-lucea-hanover,Hanover Parish Church,Hanover,parish_church,active,18.450899450707208,-78.16853112266195,Lucea,,,,,
+hanover-parish-church-lucea-hanover,Hanover Parish Church,Hanover,parish_church,active,18.450899450707208,-78.16853112266195,Lucea,,1725,,"JNHT, Hanover Parish Church (built c. 1725; first baptism 1725); 290th anniversary 2015",
 st-george-s-church-83-east-street-kingston,St. George's Church,Kingston,church,active,17.973,-76.7897,83 East Street,1830,1911,1911,"Parish Histories of Jamaica, A History of Kingston (cornerstone 1824, consecrated 1830); Ellis 1913, p. 216 (reconsecrated 18 Jan 1911); Gleaner 8 Sep 2019",
 st-matthew-s-allman-town-kingston,St. Matthew's,Kingston,church,active,17.98301,-76.78585,Allman Town,,1896,1911,"Gleaner 10 Aug 2026 (M. E. Thomas, 'Allman Town: the first post-emancipation suburb': mission chapel & school 1882/3, cornerstone June 1895, completed 1896); Ellis 1913 p.216 (consecrated 18 Jan 1911); 1891 Handbook",
 st-michael-s-church-hannah-town-kingston,St. Michael & All Angels,Kingston,church,active,17.97090,-76.78032,Victoria Avenue,,,1911,"Ellis 1913 p.216 (St. Michael's, Kingston consecrated 19 Jan 1911); 1891 Handbook; Jamaican Historical Society letter, Gleaner 7 Jul 2022",
@@ -186,13 +186,13 @@ st-luke-s-balaclava-st-elizabeth,St. Luke's,St. Elizabeth,church,active,18.17287
 st-paul-s-barbary-hall-st-elizabeth,St. Paul's,St. Elizabeth,church,active,17.957349,-77.768317,Barbary Hall,,,,,
 st-aidan-s-bull-savannah-st-elizabeth,St. Aidan's,St. Elizabeth,church,active,17.8868,-77.5902,Bull Savannah,,,,,
 epiphany-bigwoods-district-st-elizabeth,Epiphany,St. Elizabeth,church,active,17.931401,-77.713117,Bigwoods,,,,,
-st-john-s-parish-church-black-river-st-elizabeth,St. John's (Parish Church),St. Elizabeth,parish_church,active,18.02395,-77.84934,Black River,,,,,destroyed
+st-john-s-parish-church-black-river-st-elizabeth,St. John's (Parish Church),St. Elizabeth,parish_church,active,18.02395,-77.84934,Black River,,1838,1843,"Jamaica Gleaner (7 Dec 2025): rebuilt 1838, consecrated 1843 by Bishop Lipscomb (quoting Morris); foundation stone 18 July 1837 (tower inscription, Jamaican Ancestral Records)",destroyed
 all-souls-brompton-st-elizabeth,All Souls',St. Elizabeth,church,active,18.066262,-77.877521,Brompton,,,,,
 st-barnabas-s-crawford-st-elizabeth,St. Barnabas',St. Elizabeth,church,active,18.044753,-77.910477,Crawford,,,,,
 st-andrew-s-gilnock-st-elizabeth,St. Andrew's,St. Elizabeth,church,active,18.050418,-77.664382,Gilnock,,1830,,Datestone over west door (per narrative); Find a Grave (built 1830); Jamaican Ancestral Records ('FOUNDED 1830'); NLJ Digital Collection item 3258 ('built in the 1830s by Duncan Robertson'),
 st-paul-s-keynsham-st-elizabeth,St. Paul's,Manchester,church,active,18.1523,-77.62314,Keynsham,,,,,
 st-thomas-kings-westmoreland,St. Thomas',Westmoreland,church,active,18.08371,-77.95403,Kings,,,,,
-st-thomas-lacovia-st-elizabeth,St. Thomas',St. Elizabeth,church,active,18.09196,-77.76808,Lacovia,,,,,damaged
+st-thomas-lacovia-st-elizabeth,St. Thomas',St. Elizabeth,church,active,18.09196,-77.76808,Lacovia,,,,,destroyed
 the-transfiguration-leeds-st-elizabeth,The Transfiguration,St. Elizabeth,church,inactive,18.018359,-77.690206,Leeds,,,,,
 st-mary-s-malvern-st-elizabeth,St. Mary's,St. Elizabeth,church,active,17.928553,-77.664099,Malvern,,,,,
 st-margaret-s-middle-quarters-st-elizabeth,St. Margaret's,St. Elizabeth,church,active,18.123305,-77.805583,Middlesex,,,,,
@@ -212,9 +212,9 @@ st-mark-s-mayfield-st-elizabeth,St. Mark's,St. Elizabeth,church,active,17.881703
 st-mary-s-southfield-st-elizabeth,St. Mary's,St. Elizabeth,church,active,17.887778,-77.666944,Southfield,,,,,
 st-alban-s-stanmore-hill-st-elizabeth,St. Alban's,St. Elizabeth,church,active,18.000694,-77.722518,Stanmore Hill,,,,,
 st-paul-s-tryall-st-elizabeth,St. Paul's,St. Elizabeth,church,active,17.887298,-77.630392,Tryall,,,,,
-holy-trinity-whitehall-st-elizabeth,Holy Trinity,St. Elizabeth,church,active,18.118408,-77.854383,Whitehall,,,,,
+holy-trinity-whitehall-st-elizabeth,Holy Trinity,St. Elizabeth,church,active,18.118408,-77.854383,Whitehall,,,,,damaged
 st-leonard-s-blue-hole-st-james,St. Leonard's,St. James,church,active,18.48738,-77.84048,Blue Hole,,,,,
-st-stephen-s-cambridge-st-james,St. Stephen's,St. James,church,active,18.3143,-77.9018,Cambridge,,,,,
+st-stephen-s-cambridge-st-james,St. Stephen's,St. James,church,active,18.3143,-77.9018,Cambridge,,,,,damaged
 st-matthew-s-catadupa-st-james,St. Matthew's,St. James,church,active,18.280689,-77.874493,Catadupa,,,,,
 all-saints-chester-castle-hanover,All Saints',Hanover,church,active,18.325724,-77.949521,Chester Castle,,,,,
 st-saviour-s-chichester-st-james,St. Saviour's,Hanover,church,active,18.325390,-78.009098,Chichester,,,,,destroyed
@@ -277,10 +277,10 @@ st-barnabas-warsop-trelawny,St. Barnabas',Trelawny,church,active,18.264458,-77.5
 st-alban-s-ashton-westmoreland,St. Alban's,Westmoreland,church,active,18.22483179191853,-77.938897710337,Ashton,,,,,
 st-barnabas-beeston-spring-westmoreland,St. Barnabas',Westmoreland,church,active,18.1479,-77.97476,Beeston Spring,,,,,
 st-bartholomew-s-berkshire-westmoreland,St. Bartholomew's,Westmoreland,church,active,18.20285,-77.90101,Berkshire,,,,,
-st-thomas-bluefields-westmoreland,St. Thomas',Westmoreland,church,active,18.16438,-78.02285,Bluefields,,,,,damaged
+st-thomas-bluefields-westmoreland,St. Thomas',Westmoreland,church,active,18.16438,-78.02285,Bluefields,,,,,destroyed
 st-luke-s-cessnock-westmoreland,St. Luke's,Westmoreland,church,active,18.3333,-78.2167,Cessnock,,,,,
 st-john-s-darliston-westmoreland,St. John's,Westmoreland,church,active,18.24144,-77.97985,Darliston,,,,,
-st-barnabas-george-s-plain-westmoreland,St. Barnabas',Westmoreland,church,active,18.278611,-78.142500,George's Plain,,,,,
+st-barnabas-george-s-plain-westmoreland,St. Barnabas',Westmoreland,church,active,18.278611,-78.142500,George's Plain,,,,,damaged
 st-james-grange-westmoreland,St. James',Westmoreland,church,active,18.335185,-78.072445,Grange,,,,,
 holy-trinity-grange-hill-westmoreland,Holy Trinity,Westmoreland,church,active,18.31069112632829,-78.18024306329345,Grange Hill,,,,,damaged
 st-matthias-kentucky-westmoreland,St. Matthias,Westmoreland,church,active,18.1993,-78.0177,Kentucky,,,,,
@@ -290,7 +290,7 @@ transfiguration-mount-grace-westmoreland,Transfiguration,Westmoreland,church,act
 st-mary-s-negril-westmoreland,St. Mary's,Westmoreland,church,active,18.27898,-78.35193,Negril,,,,,
 st-james-new-roads-westmoreland-westmoreland,St. James',Westmoreland,church,active,18.18932,-77.93605,New Roads,,,,,
 st-peter-s-petersfield-westmoreland,St. Peter's,Westmoreland,church,active,18.261828,-78.071568,Petersfield,,1843,,"Caribbean National Weekly, 'Westmoreland in ruins: Custos Rev. Hartley Perrin...' (2025); Find a Grave, Saint Peter's Anglican Church Petersfield",damaged
-st-george-s-savanna-la-mar-parish-church-westmoreland,St. George's,Westmoreland,parish_church,active,18.218105,-78.133991,Savanna-la-Mar,,,,,damaged
+st-george-s-savanna-la-mar-parish-church-westmoreland,St. George's,Westmoreland,parish_church,active,18.218105,-78.133991,Savanna-la-Mar,,,1904,"Cundall, Historic Jamaica (1915), pp. 346-348; Jamaican Ancestral Records (consecrated St George's Day 1904; building begun 1903)",damaged
 all-saints-meylersfield-westmoreland,All Saints',Westmoreland,church,active,18.255,-78.187,Meylersfield,,,,,
 st-stephen-s-cornwall-mountain-westmoreland,St. Stephen's,Westmoreland,church,active,18.286153,-77.986714,Cornwall Mountain,,,,,
 st-helena-s-sheffield-westmoreland,St. Helena's,Westmoreland,church,active,18.275868,-78.303710,Sheffield,,,,,
