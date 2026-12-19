@@ -7,13 +7,13 @@ import { buildSrcSet, responsiveSrc } from '../lib/cloudinary'
 import { PARISHES } from '../lib/parishes'
 import { linkifyArticle } from '../lib/linkify'
 import { isMarkdown } from '../lib/content'
-import { leadFromMarkdown, type ChurchGeo, type CureInfo, type NearbyChurch } from '../lib/church'
+import { leadFromMarkdown, markLead, type ChurchGeo, type CureInfo, type NearbyChurch } from '../lib/church'
 import { loadChurchData } from '../lib/churchData'
 import { prerenderedData } from '../lib/prerendered'
 import ChurchArticle from '../components/ChurchArticle'
 import type { MediaRow } from '../lib/schemas'
 
-const renderNarrative = (md: string) => marked.parse(md) as string
+const renderNarrative = (md: string) => markLead(marked.parse(md) as string)
 const imagesOf = (rows: MediaRow[]) => rows.filter(m => m.type === 'image')
 
 function applySeo(md: string, geo: ChurchGeo | null, images: MediaRow[]) {
@@ -144,8 +144,8 @@ export default function ChurchDetailPage() {
     return () => { cancelled = true; resetSeo() }
   }, [slug, embedded])
 
-  // Mark the intro/lead paragraph crimson, then auto-link parishes + clergy.
-  // This effect owns those DOM changes, so each run starts from the pristine
+  // Auto-link parishes + clergy. (The crimson lead is already in the HTML: see
+  // markLead.) This effect owns those DOM changes, so each run starts from the pristine
   // narrative: clergy names arrive after the first pass, and re-decorating an
   // already-linked article would link every term's second occurrence too.
   // `loading` is a dependency because the article only mounts once it's false.
@@ -153,15 +153,6 @@ export default function ChurchDetailPage() {
     const root = articleRef.current
     if (!root || !html) return
     root.innerHTML = html
-
-    // The first top-level paragraph that isn't the bold "Parish · Class · status"
-    // meta line is the church's introduction — render it as a crimson lead.
-    const lead = Array.from(root.children).find(
-      (el): el is HTMLElement =>
-        el.tagName === 'P' &&
-        !(el.firstElementChild?.tagName === 'STRONG' && (el.textContent ?? '').includes('·'))
-    )
-    lead?.classList.add('church-lead')
 
     const terms = [
       ...PARISHES.map(p => ({ text: p.name, href: to(`/parish/${p.slug}`) })),

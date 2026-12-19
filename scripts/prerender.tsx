@@ -24,7 +24,7 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import { marked } from 'marked'
 import { PARISHES } from '../src/lib/parishes'
 import { hrefFor } from '../src/lib/href'
-import { leadFromMarkdown, type ChurchData } from '../src/lib/church'
+import { leadFromMarkdown, markLead, type ChurchData } from '../src/lib/church'
 import { PAYLOAD_ID, type PagePayload } from '../src/lib/prerendered'
 import Layout from '../src/components/Layout'
 import HeaderView from '../src/components/HeaderView'
@@ -304,7 +304,7 @@ for (const c of churches) {
   const clergy = data?.clergy ?? []
   const nearby = data?.nearby ?? []
   const cure = data?.cure ?? null
-  const html = md ? (marked.parse(md) as string) : '<p>Church not found.</p>'
+  const html = md ? markLead(marked.parse(md) as string) : '<p>Church not found.</p>'
   const isRuin = c.classification === 'ruin' || c.status === 'ruin'
 
   const place = geo && {

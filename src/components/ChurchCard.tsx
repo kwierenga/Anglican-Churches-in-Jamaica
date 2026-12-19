@@ -126,7 +126,7 @@ export default function ChurchCard(){
       )}
       {preview?.lead && (
         <p
-          className="font-body text-gray-700 leading-relaxed"
+          className="church-lead font-body leading-relaxed"
           dangerouslySetInnerHTML={{ __html: marked.parseInline(preview.lead) as string }}
         />
       )}

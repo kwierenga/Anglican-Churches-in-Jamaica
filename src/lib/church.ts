@@ -106,6 +106,21 @@ export function churchGeoFrom(p: ChurchGeoProps, lng: number, lat: number): Chur
 }
 
 /**
+ * Marks a rendered narrative's introduction as the crimson lead (`church-lead`
+ * in theme.css): the first paragraph that isn't the bold
+ * "Parish · Class · status" line. Done on the HTML string, not the DOM, so the
+ * static page and the live one carry the same markup.
+ */
+export function markLead(html: string): string {
+  let done = false
+  return html.replace(/<p>([\s\S]*?)<\/p>/g, (whole, inner: string) => {
+    if (done || (inner.startsWith('<strong>') && inner.includes('·'))) return whole
+    done = true
+    return `<p class="church-lead">${inner}</p>`
+  })
+}
+
+/**
  * The first real paragraph of a narrative, as plain text, for meta descriptions.
  * Skips the title and the bold "Parish · Class · status" line.
  */

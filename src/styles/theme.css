@@ -43,9 +43,17 @@ h1, h2, h3, h4, h5, h6 {
 .acj-cluster-lg { width: 50px; height: 50px; font-size: 16px; background: var(--gold); border-color: var(--crimson); }
 .acj-cluster:hover { transform: scale(1.08); transition: transform 120ms ease-out; }
 
-/* Church detail: the intro/lead paragraph rendered as a crimson lead.
-   Higher specificity than Tailwind Typography's prose-p rule so it wins. */
-.prose p.church-lead {
+/* A church's introduction, rendered as a crimson lead wherever it appears: the
+   church page (markLead in lib/church.ts) and the directory's church card.
+   Higher specificity than Tailwind Typography's prose-p rule so it wins, and
+   bold phrases are named too — Typography would otherwise paint them near-black,
+   leaving a lead with bold in it half red and half black. */
+p.church-lead,
+.prose p.church-lead,
+.prose p.church-lead strong {
   color: var(--crimson);
+}
+p.church-lead,
+.prose p.church-lead {
   font-weight: 500;
 }
