@@ -32,7 +32,6 @@ The **All Saints'** dedication, observed on **1 November**, is one of the most u
 - JN Foundation / Jenny Jemmott — *Parish History of St. Thomas*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Information Service — Paul Bogle (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/paul-bogle/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - Diocese of Jamaica & The Cayman Islands — Kingston Region directory (St. Thomas Deanery cures): [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=633)

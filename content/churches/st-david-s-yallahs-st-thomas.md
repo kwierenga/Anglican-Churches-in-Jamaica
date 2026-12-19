@@ -32,7 +32,6 @@ The **Yallahs Ponds** are a distinctive natural feature of the Yallahs area — 
 - JN Foundation / Jenny Jemmott — *Parish History of St. Thomas*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Information Service — Paul Bogle (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/paul-bogle/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - Jenny Jemmott, *A History of St. Thomas* (JN Foundation Parish History Project) — St. David's as parish church of St. David, Yealoth, Albion, Yallahs Ponds salt: [PDF](https://www.parishhistoriesofjamaica.org/wp-content/uploads/2017/06/A-HISTORY-OF-ST.THOMAS-PARISH-HISTORYPROJECT-JN-FOUNDATION.pdf)

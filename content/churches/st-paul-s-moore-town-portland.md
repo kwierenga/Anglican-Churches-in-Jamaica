@@ -33,5 +33,4 @@ Moore Town is served within the **Portland deanery**. It was an Anglican mission
 - Wikipedia — Moore Town, Jamaica: [en.wikipedia.org/wiki/Moore_Town,_Jamaica](https://en.wikipedia.org/wiki/Moore_Town,_Jamaica)
 - Wikipedia — Lorenzo Dow Baker: [en.wikipedia.org/wiki/Lorenzo_Dow_Baker](https://en.wikipedia.org/wiki/Lorenzo_Dow_Baker)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).

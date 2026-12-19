@@ -33,4 +33,3 @@ The Santa Cruz cure covering Leeds is served by Hilda Vaughan from Main Street, 
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - Jamaican Ancestral Records — St. Elizabeth parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-elizabeth-2/)
 - National Library of Jamaica — *The History of St. Elizabeth*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

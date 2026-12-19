@@ -29,4 +29,3 @@ The dedication to **St. James the Greater** — apostle, brother of John the Eva
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

@@ -28,7 +28,6 @@ The dedication to **St. John** — either the Evangelist (feast 27 December) or 
 - JN Foundation / Jenny Jemmott — *Parish History of St. Thomas*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Information Service — Paul Bogle (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/paul-bogle/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - UCL Legacies of British Slavery — Leith Hall estate, St Thomas-in-the-East: [ucl.ac.uk](https://www.ucl.ac.uk/lbs/estate/view/2828)

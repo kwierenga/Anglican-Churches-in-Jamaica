@@ -34,4 +34,3 @@ No architectural description of St. Mark's has been found in public sources.
 - Jamaican Ancestral Records — St. Mark Anglican, St. Elizabeth (cemetery index): [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-elizabeth-2/st-mark-anglican/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - National Library of Jamaica — *The History of St. Elizabeth*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

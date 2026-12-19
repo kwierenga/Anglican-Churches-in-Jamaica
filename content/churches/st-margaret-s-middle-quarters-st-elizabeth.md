@@ -38,5 +38,4 @@ St. Margaret's operates within the well-established diocesan framework that link
 - Jamaica Information Service — Holland Bamboo Avenue heritage: [jis.gov.jm](https://jis.gov.jm/holland-bamboo-avenue-and-its-significance/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - National Library of Jamaica — *The History of St. Elizabeth*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Gleaner — Historic landmarks out west among Melissa's many victims (7 Nov 2025): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/lead-stories/20251107/historic-landmarks-out-west-among-melissas-many-victims)

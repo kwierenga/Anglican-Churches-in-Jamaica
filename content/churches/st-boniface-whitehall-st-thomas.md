@@ -28,7 +28,6 @@ The dedication to **St. Boniface** (feast day **5 June**) — born Wynfrith in s
 - National Library of Jamaica — *The History of St. Thomas*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of St. Thomas*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Information Service — Paul Bogle (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/paul-bogle/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - 1891 Handbook of Jamaica — Anglican clergy (St. Boniface mission station, Morant Bay): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)

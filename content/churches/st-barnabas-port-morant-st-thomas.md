@@ -28,7 +28,6 @@ Port Morant has been served within the **St. Thomas deanery**. As a coastal port
 - JN Foundation / Jenny Jemmott — *Parish History of St. Thomas*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Information Service — Paul Bogle (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/paul-bogle/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - Derek Bishton, "Bligh and the breadfruit: the role of botany in Empire" (Providence at Port Royal, then Port Morant; plants carried overland to the Bath garden): [derekbishton.com](https://derekbishton.com/bligh-and-the-breadfruit-the-role-of-botany-in-empire/)

@@ -28,5 +28,4 @@ The **St. Andrew Settlement** is one of the most established Anglican social-out
 - St. Andrew Parish Church — St. Andrew Settlement: [standrewparishchurch.com](https://standrewparishchurch.com/)
 - *Jamaica Gleaner* — St. Andrew Settlement "Man of the Year" Award (2005)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).

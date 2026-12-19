@@ -130,15 +130,14 @@ st-mary-s-church-woodford-st-andrew,St. Mary's Church,St. Andrew,church,active,1
 st-luke-s-aboukir-st-ann,St. Luke's,St. Ann,church,active,18.25378,-77.35917,Aboukir,,,,,,st-mark-s-church-brown-s-town-st-ann
 st-andrew-s-bamboo-st-ann,St. Andrew's,St. Ann,church,active,18.39216,-77.26429,Bamboo,,,,,,st-mark-s-church-brown-s-town-st-ann
 st-david-s-brittonville-st-ann,St. David's,St. Ann,church,active,18.36293,-77.209,Brittonville,,,,,,st-matthew-s-claremont-st-ann
-st-mark-s-church-brown-s-town-st-ann,St. Mark's Church,St. Ann,church,active,18.393015,-77.367893,Brown's Town,,,,,,st-mark-s-church-brown-s-town-st-ann
-st-john-s-mission-chalky-hill-st-ann,St. John's Mission,St. Ann,church,active,18.38395,-77.16290,Chalky Hill,,,,,,
+st-mark-s-church-brown-s-town-st-ann,St. Mark's Church,St. Ann,church,active,18.393015,-77.367893,Brown's Town,,1895,,"Jamaican Ancestral Records, St. Mark's Brown's Town (present church built 1894-95)",,st-mark-s-church-brown-s-town-st-ann
 st-mark-s-chester-st-ann,St. Mark's,St. Ann,church,active,18.43765,-77.25964,Chester,,,,,,st-ann-parish-church-st-ann-s-bay-st-ann
 st-matthew-s-claremont-st-ann,St. Matthew's,St. Ann,church,active,18.327030,-77.176691,Claremont,,,,,,st-matthew-s-claremont-st-ann
 st-james-gibraltar-st-ann,St. James',St. Ann,church,active,18.35419,-77.42823,Gibraltar,,,,,,st-mark-s-church-brown-s-town-st-ann
 st-francis-church-hiattsfield-st-ann,St. Francis Church,St. Ann,church,active,18.371088,-77.078656,Hiattsfield,,,,,,st-john-s-ocho-rios-st-ann
-st-saviour-s-lime-hall-st-ann,St. Saviour's,St. Ann,church,active,18.404765,-77.213616,Lime Hall,,,,,,st-ann-parish-church-st-ann-s-bay-st-ann
+st-saviour-s-lime-hall-st-ann,St. Saviour's,St. Ann,church,active,18.404765,-77.213616,Lime Hall,,1913,1913,"NLJ Digital item 10669 (Daily News, July 1974: begun Sept 1910, consecrated 9 May 1913)",,st-ann-parish-church-st-ann-s-bay-st-ann
 st-barnabas-madras-st-ann,St. Barnabas',St. Ann,church,active,18.30139,-77.44241,Madras,,,,,,st-mark-s-church-brown-s-town-st-ann
-christ-church-moneague-st-ann,Christ Church,St. Ann,church,active,18.271004,-77.115215,Moneague,,,,,,st-matthew-s-claremont-st-ann
+christ-church-moneague-st-ann,Christ Church,St. Ann,church,active,18.271004,-77.115215,Moneague,1896,,,Synod Journal 2017 (120th anniversary year began 20 Nov 2016),,st-matthew-s-claremont-st-ann
 st-john-s-ocho-rios-st-ann,St. John's,St. Ann,church,active,18.400392,-77.101566,Ocho Rios,,,,,,st-john-s-ocho-rios-st-ann
 st-andrew-s-prickly-pole-st-ann,St. Andrew's,St. Ann,church,active,18.285354,-77.259082,Prickly Pole,,,,,,st-matthew-s-claremont-st-ann
 st-agnes-church-priory-st-ann,St. Agnes',St. Ann,church,active,18.443866,-77.227730,Priory,,,,,,st-ann-parish-church-st-ann-s-bay-st-ann
@@ -154,23 +153,23 @@ st-faith-s-faith-s-st-catherine,St. Faith's,St. Catherine,church,active,18.12805
 st-paul-s-goba-st-catherine,St. Paul's,St. Catherine,church,inactive,18.18479,-76.92545,Goba,,,,,,
 st-john-s-opc-guanaboa-vale-st-catherine,St. John's OPC,St. Catherine,church,active,18.037168,-77.067998,Guanaboa Vale,,,,,,church-of-the-holy-trinity-linstead-st-catherine
 st-mark-s-ham-walk-st-catherine,St. Mark's,St. Catherine,church,active,18.219,-76.95775,Ham Walk,,,,,,st-saviour-s-harewood-st-catherine
-st-saviour-s-harewood-st-catherine,St. Saviour's,St. Catherine,church,active,18.18117,-76.94687,Harewood,,,,,,st-saviour-s-harewood-st-catherine
+st-saviour-s-harewood-st-catherine,St. Saviour's,St. Catherine,church,active,18.18117,-76.94687,Harewood,1826,,,"Ellis, The Diocese of Jamaica (1913) ch. 6 (Harewood Chapel consecrated 1826, the first new church after Bishop Lipscomb's arrival); whether the present building is that chapel is not established",,st-saviour-s-harewood-st-catherine
 st-joseph-s-innswood-mccook-s-pen-st-catherine,St. Joseph's,St. Catherine,church,active,17.9766,-77.0101,Innswood/McCook's Pen,,,,,,st-jago-de-la-vega-the-cathedral-spanish-town-st-catherine
-church-of-the-holy-trinity-linstead-st-catherine,Church of the Holy Trinity,St. Catherine,church,active,18.134581,-77.03261,Linstead,,,,,,church-of-the-holy-trinity-linstead-st-catherine
-st-peter-s-lluidas-vale-st-catherine,St. Peter's,St. Catherine,church,inactive,18.12934,-77.14472,Lluidas Vale,,,,,,st-peter-s-lluidas-vale-st-catherine
+church-of-the-holy-trinity-linstead-st-catherine,Church of the Holy Trinity,St. Catherine,church,active,18.134581,-77.03261,Linstead,,,1911,"Ellis, The Diocese of Jamaica (1913) ch. 17 (consecrated 27 Jan 1911)",,church-of-the-holy-trinity-linstead-st-catherine
+st-peter-s-lluidas-vale-st-catherine,St. Peter's,St. Catherine,church,active,18.12934,-77.14472,Lluidas Vale,,,,,,st-peter-s-lluidas-vale-st-catherine
 st-mark-s-macca-tree-st-catherine,St. Mark's,St. Catherine,church,active,18.04424,-77.10716,Macca Tree,,,,,,st-george-s-bartons-st-catherine
 st-phillip-s-morris-hall-st-catherine,St. Phillip's,St. Catherine,church,active,18.13244,-76.93835,Morris Hall,,,,,,st-saviour-s-harewood-st-catherine
 st-boniface-mount-industry-st-catherine,St. Boniface,St. Catherine,church,active,18.1448,-76.9151,Mount Industry,,,,,,st-saviour-s-harewood-st-catherine
 st-matthew-s-mt-moorland-st-catherine,St. Matthew's,St. Catherine,church,active,18.06152,-76.93045,Mount Moreland,,,,,,st-jago-de-la-vega-the-cathedral-spanish-town-st-catherine
 st-dorothy-s-church-old-harbour-st-catherine,St. Dorothy's Church,St. Catherine,church,active,17.942162,-77.089092,Old Harbour,,,,,,holy-trinity-old-harbour-st-catherine
-holy-trinity-old-harbour-st-catherine,Holy Trinity,St. Catherine,church,inactive,17.939424,-77.113108,Old Harbour,,,,,,holy-trinity-old-harbour-st-catherine
+holy-trinity-old-harbour-st-catherine,Holy Trinity,St. Catherine,church,active,17.939424,-77.113108,Old Harbour,,,,,,holy-trinity-old-harbour-st-catherine
 st-philip-s-old-harbour-bay-st-catherine,St. Philip's,St. Catherine,church,active,17.907396,-77.096637,Old Harbour Bay,,,,,,holy-trinity-old-harbour-st-catherine
 church-of-reconciliation-portmore-st-catherine,Church of Reconciliation,St. Catherine,church,active,17.95778652760367,-76.88129636231977,Portmore,,1977,,"Caribbean STAY, Church of Reconciliation (caribbeanstay.com/church-reconciliation-0)",,church-of-reconciliation-portmore-st-catherine
 st-peter-s-old-works-st-catherine,St. Peter's,St. Catherine,church,active,18.06729,-77.10911,Old Works,,,,,,st-george-s-bartons-st-catherine
 st-george-s-point-hill-st-catherine,St. George's,St. Catherine,church,active,18.08988,-77.10759,Point Hill,,,,,,st-peter-s-lluidas-vale-st-catherine
 st-john-s-sligoville-st-catherine,St. John's,St. Catherine,church,active,18.0876,-76.9419,Sligoville,,,,,,st-jago-de-la-vega-the-cathedral-spanish-town-st-catherine
 st-andrew-s-marley-hill-st-catherine,St. Andrew's,St. Catherine,church,active,18.06582,-77.13913,Marley Hill,,,,,,st-george-s-bartons-st-catherine
-st-jago-de-la-vega-the-cathedral-spanish-town-st-catherine,St. Jago de la Vega (The Cathedral),St. Catherine,cathedral,active,17.9944,-76.9521,Spanish Town,,,,,,st-jago-de-la-vega-the-cathedral-spanish-town-st-catherine
+st-jago-de-la-vega-the-cathedral-spanish-town-st-catherine,St. Jago de la Vega (The Cathedral),St. Catherine,cathedral,active,17.9944,-76.9521,Spanish Town,,1714,,"Cundall, Historic Jamaica (1915) pp. 89-93 (tablet: rebuilt 1714); JNHT",,st-jago-de-la-vega-the-cathedral-spanish-town-st-catherine
 holy-trinity-spanish-town-st-catherine,Holy Trinity,St. Catherine,church,active,17.9923,-76.9623,Spanish Town,,,,,,st-jago-de-la-vega-the-cathedral-spanish-town-st-catherine
 st-augustine-s-watermount-st-catherine,St. Augustine's,St. Catherine,church,active,18.06229,-77.10279,Watermount,,,,,,st-george-s-bartons-st-catherine
 st-lawrence-s-camperdown-st-catherine,St. Lawrence's,St. Catherine,church,active,18.22276,-77.1584,Camperdown,,,,,,
@@ -239,17 +238,16 @@ st-patrick-s-devon-pen-st-mary,St. Patrick's,St. Mary,church,active,18.21561,-76
 st-barnabas-enfield-st-mary,St. Barnabas',St. Mary,church,active,18.20638,-76.73025,Enfield,,,,,,st-james-annotto-bay-st-mary
 st-peter-s-galina-st-mary,St. Peter's,St. Mary,church,active,18.40265,-76.90041,Galina,,,,,,st-mary-parish-church-port-maria-st-mary
 st-john-s-gayle-st-mary,St. John's,St. Mary,church,active,18.327987,-77.007236,Gayle,,,,,,holy-trinity-retreat-st-mary
-st-cyprian-s-highgate-st-mary,St. Cyprian's,St. Mary,church,active,18.27722,-76.89556,Highgate,,,,,,st-cyprian-s-highgate-st-mary
+st-cyprian-s-highgate-st-mary,St. Cyprian's,St. Mary,church,active,18.27722,-76.89556,Highgate,,1906,1911,"Satchell, Parish History of St. Mary (foundation stone 1897, dedicated 1906); Ellis, The Diocese of Jamaica (1913) ch. 17 (consecrated 10 Jan 1911)",,st-cyprian-s-highgate-st-mary
 st-andrew-s-labyrinth-st-mary,St. Andrew's,St. Mary,church,active,18.33690,-77.02287,Labyrinth,,,,,,holy-trinity-retreat-st-mary
 st-margaret-s-long-road-st-mary,St. Margaret's,St. Mary,church,active,18.21431,-76.75118,Long Road,,,,,,st-james-annotto-bay-st-mary
 st-martin-s-martin-st-mary,St. Martin's,St. Mary,church,active,18.29056,-76.86616,Martin,,,,,,st-cyprian-s-highgate-st-mary
 st-elizabeth-s-mason-hall-st-mary,St. Elizabeth's,St. Mary,church,active,18.39590,-76.90906,Mason Hall,,,,,,st-mary-parish-church-port-maria-st-mary
-st-mary-parish-church-port-maria-st-mary,St. Mary (Parish Church),St. Mary,parish_church,active,18.37369,-76.89333,Port Maria,,,,,,st-mary-parish-church-port-maria-st-mary
+st-mary-parish-church-port-maria-st-mary,St. Mary (Parish Church),St. Mary,parish_church,active,18.37369,-76.89333,Port Maria,,1861,1891,"Satchell, Parish History of St. Mary (completed 5 June 1861 per plaque; enlarged church consecrated 31 May 1891)",,st-mary-parish-church-port-maria-st-mary
 holy-trinity-retreat-st-mary,Holy Trinity,St. Mary,church,active,18.38846,-77.02108,Retreat,,,,,,holy-trinity-retreat-st-mary
 church-of-the-epiphany-richmond-st-mary,Church of the Epiphany,St. Mary,church,active,18.25478,-76.88799,Richmond,,,,,,st-cyprian-s-highgate-st-mary
-st-mary-s-church-old-rio-nuevo-st-mary,St. Mary's Church (Old),St. Mary,church,ruin,18.40980,-76.89340,Rio Nuevo,,,,,,
 st-mark-s-scott-s-hall-st-mary,St. Mark's,St. Mary,church,active,18.19080,-76.83940,Scott's Hall,,,,,,st-james-annotto-bay-st-mary
-st-gabriel-s-woodside-st-mary,St. Gabriel's,St. Mary,church,active,18.25505,-76.93391,Woodside,,,,,,st-cyprian-s-highgate-st-mary
+st-gabriel-s-woodside-st-mary,St. Gabriel's,St. Mary,church,active,18.25505,-76.93391,Woodside,,1932,,"JNHT, Woodside (stone laid by Bishop de Carteret, dated 6 Aug 1932)",,st-cyprian-s-highgate-st-mary
 st-thomas-bath-st-thomas,St. Thomas',St. Thomas,church,active,17.94777,-76.34837,Bath,,,,,,st-andrew-s-golden-grove-st-thomas
 st-martin-s-mission-bull-bay-st-thomas,St. Martin's Mission,St. Thomas,church,active,17.94272,-76.65744,Bull Bay,,,,,,st-boniface-harbour-view-kingston
 st-paul-s-danvers-pen-st-thomas,St. Paul's,St. Thomas,church,active,17.93093,-76.47511,Danvers Pen,,,,,,holy-trinity-trinityville-st-thomas
@@ -267,7 +265,7 @@ st-matthew-s-wilmington-st-thomas,St. Matthew's,St. Thomas,church,active,17.9255
 st-boniface-whitehall-st-thomas,St. Boniface's,St. Thomas,church,active,17.95424,-76.44856,Whitehall,,,,,,christ-church-morant-bay-st-thomas
 st-david-s-yallahs-st-thomas,St. David's,St. Thomas,church,active,17.87727,-76.56833,Yallahs,,,,,,holy-trinity-trinityville-st-thomas
 st-andrew-s-albert-town-trelawny,St. Andrew's,Trelawny,church,active,18.292851,-77.541777,Albert Town,1864,1868,,"cockpitcountry.com/AlbertTown.html ('built in 1868'); D. L. Ogilvie, History of the Parish of Trelawny, pt 7 (from Vestry minutes, jamaicanfamilysearch.com/Samples/histre07.htm)",,st-andrew-s-albert-town-trelawny
-st-michael-s-clarks-town-trelawny,St. Michael's,Trelawny,church,active,18.419192,-77.543437,Clarks Town,,,,,damaged,st-michael-s-clarks-town-trelawny
+st-michael-s-clarks-town-trelawny,St. Michael's,Trelawny,church,active,18.419192,-77.543437,Clarks Town,1838,,,"D. L. Ogilvie, History of the Parish of Trelawny, pt 7 (Vestry petition 23 Apr 1838; grants Oct 1838)",damaged,st-michael-s-clarks-town-trelawny
 st-barnabas-duncan-trelawny,St. Barnabas',Trelawny,church,active,18.46636,-77.53723,Duncan,,,,,,st-michael-s-clarks-town-trelawny
 st-matthew-s-jackson-town-trelawny,St. Matthew's,Trelawny,church,active,18.414887,-77.487780,Jackson Town,,,,,,st-michael-s-clarks-town-trelawny
 st-peter-s-parish-church-falmouth-trelawny,St. Peter's (Parish Church),Trelawny,parish_church,active,18.492957,-77.657058,Falmouth,1770,1795,,"JNHT, Trelawny Parish Church ('Built in 1795'; 1842 extension); Ogilvie, History of the Parish of Trelawny pt 6 (Vestry records)",damaged,st-peter-s-parish-church-falmouth-trelawny

@@ -36,4 +36,3 @@ Mile Gully is defined in local memory by the ruined **St. George's Church** — 
 - National Library of Jamaica Digital Collection — "Mile Gully Station": [nljdigital.nlj.gov.jm](https://nljdigital.nlj.gov.jm/items/show/8647)
 - National Library of Jamaica — *The History of Manchester*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

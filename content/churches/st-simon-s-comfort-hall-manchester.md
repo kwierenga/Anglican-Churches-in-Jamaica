@@ -31,4 +31,3 @@ No architectural description of St. Simon's has been found in public sources bey
 - Jamaica Observer — "The story of Manchester Part 4: Mile Gully" (27 Jul 2014): [jamaicaobserver.com](https://www.jamaicaobserver.com/2014/07/27/the-story-of-manchester-part-4-mile-gully/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - National Library of Jamaica — *The History of Manchester*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

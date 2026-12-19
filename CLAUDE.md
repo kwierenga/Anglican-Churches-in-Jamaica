@@ -34,7 +34,7 @@ This relies on a split between views and pages. `Layout`, `HeaderView`, `FooterV
 ### Data Pipeline
 
 CSV files in `data/` are the source of truth:
-- `data/churches.csv` — 299 churches with id, name, parish, classification, status, coordinates, town, dates, building condition
+- `data/churches.csv` — 297 churches with id, name, parish, classification, status, coordinates, town, dates, building condition
 - `data/media.csv` — image/video links (Cloudinary URLs) keyed by church_id
 
 `scripts/build-data.ts` validates CSVs with Zod schemas (`src/lib/schemas.ts`) and outputs minified JSON to `data/build/`:
@@ -46,7 +46,7 @@ CSV files in `data/` are the source of truth:
 
 The homepage's featured and gallery tiles live in `src/lib/featured.ts`; the build fails if a tile does not resolve to a church and one of its media rows.
 
-Church history content lives as markdown files in `content/churches/` — one per church, all 299 present. Parish-level history (founding, slavery, Emancipation, disestablishment) lives once in `content/parishes/<slug>.md` and is shown on the parish page; a narrative that used to repeat it carries one italic pointer sentence (`POINTER_PREFIX` in `scripts/boilerplate-text.ts`) instead. `scripts/boilerplate-report.ts` writes `boilerplate-report.md`, listing text repeated word for word across 5+ narratives; `scripts/move-boilerplate.ts` moves shared History paragraphs to the parish pages and never overwrites an existing parish file. The build warns when a paragraph is shared by 5+ narratives again, and the `/data` page flags narratives whose text is mostly repeated.
+Church history content lives as markdown files in `content/churches/` — one per church, all 297 present. Parish-level history (founding, slavery, Emancipation, disestablishment) lives once in `content/parishes/<slug>.md` and is shown on the parish page; a narrative that used to repeat it carries one italic pointer sentence (`POINTER_PREFIX` in `scripts/boilerplate-text.ts`) instead. `scripts/boilerplate-report.ts` writes `boilerplate-report.md`, listing text repeated word for word across 5+ narratives; `scripts/move-boilerplate.ts` moves shared History paragraphs to the parish pages and never overwrites an existing parish file. The build warns when a paragraph is shared by 5+ narratives again, and the `/data` page flags narratives whose text is mostly repeated.
 
 Column meanings (decided Sept 2026 — keep them separate):
 - `classification` is what the building is: cathedral / parish_church / church / chapel / ruin. "Mission" is not a class — almost every rector-less congregation is a mission of some cure, so the narrative states the cure instead.
@@ -58,7 +58,7 @@ Column meanings (decided Sept 2026 — keep them separate):
 
 Ids are URLs, so they are kept when a church's town or parish is corrected; an id's parish suffix is not a reliable guide to its parish — read the `parish` column.
 
-**`displayName`:** the 299 churches share only ~118 distinct dedications ("St. Paul's" ×15), so `build-data.ts` derives a `displayName` that appends the town wherever a dedication is shared (names are compared with apostrophes normalised). Use it anywhere a church name stands alone (search results, `<title>`, map tooltips, share cards, clergy index); use plain `name` only where the town is already displayed in an adjacent column. The build warns if any `displayName` is still ambiguous.
+**`displayName`:** the 297 churches share only ~118 distinct dedications ("St. Paul's" ×15), so `build-data.ts` derives a `displayName` that appends the town wherever a dedication is shared (names are compared with apostrophes normalised). Use it anywhere a church name stands alone (search results, `<title>`, map tooltips, share cards, clergy index); use plain `name` only where the town is already displayed in an adjacent column. The build warns if any `displayName` is still ambiguous.
 
 ### News/Events Feed
 

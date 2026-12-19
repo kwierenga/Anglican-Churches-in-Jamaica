@@ -32,5 +32,4 @@ The dedication to **St. Luke** — physician and evangelist, whose feast day is 
 - Wikipedia — Lorenzo Dow Baker: [en.wikipedia.org/wiki/Lorenzo_Dow_Baker](https://en.wikipedia.org/wiki/Lorenzo_Dow_Baker)
 - Wikipedia — Nanny of the Maroons: [en.wikipedia.org/wiki/Nanny_of_the_Maroons](https://en.wikipedia.org/wiki/Nanny_of_the_Maroons)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).

@@ -1,20 +1,20 @@
 # St. Paul's, Kentish
 **St. Catherine** · Church · active
 
-St. Paul's Anglican Church serves **Kentish**, a small farming district in the rural interior of St. Catherine. The community's name preserves a colonial-era estate name drawn from the English county of Kent.
+St. Paul's Anglican Church serves **Kentish**, a small farming district in the hills of western St. Catherine, about 4 km south of Lluidas Vale. The community's name is thought to come from a colonial-era property named for the English county of Kent, though no record of its origin has been found.
 
 ## History
 *The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [St. Catherine parish page](../../parish/st-catherine/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
 
-**Foundation of St. Paul's.** The Anglican Diocese established St. Paul's as a small mission chapel to serve the Kentish community as part of the wider rural church-planting expansion that the diocese carried out from the late nineteenth century onward, after the disestablishment of the Anglican Church in 1870 freed the diocese to organise its mission network on its own canons and resources. No substantive foundational date or architectural history for St. Paul's Kentish has been identified in the public heritage sources reviewed; the church does not appear in the **1891 Handbook of Jamaica** clergy listings, which is consistent with a foundation date in the early twentieth century.
+**Foundation of St. Paul's.** St. Paul's was a mission of the **Lluidas Vale cure**. No founding date or building history for it has been found; the **1891 Handbook of Jamaica** names no Anglican mission station at Kentish, so the mission is probably of later date.
 
-**Twentieth century and Independence.** Jamaica's independence on **6 August 1962** found St. Paul's a settled rural mission.
+**Twentieth century and Independence.** Jamaica became independent on **6 August 1962**. The Synod Journals of 2015 and 2017 list St. Paul's, Kentish among the missions of the Lluidas Vale cure, with Camperdown, Juan-de-Bolas and Top Hill, and the 2015 Journal's deanery lists name a church worker attached to St. Paul's, Kentish. The district was by then losing people: the Anglican **Kentish Primary School** was among the schools closed by the Government in 2016 for low enrolment. The present diocesan directory no longer names Kentish, and whether services are still held there is not known.
 
 ## Architecture
-St. Paul's is a small rural masonry chapel of the kind erected by the Diocese for mission stations across the St. Catherine interior. The interior position offers some shelter from coastal storm surge while remaining exposed to wind and rainfall during major storm events.
+No description of the building has been found in the sources consulted; it is probably a small rural mission chapel. The interior position offers some shelter from coastal storm surge while remaining exposed to wind and rainfall during major storm events.
 
 ## Clergy
-St. Paul's Kentish has been served within the **Kingston Region's St. Catherine Deanery**.
+St. Paul's Kentish was listed in 2015 and 2017 as a mission of the **Lluidas Vale cure** (cure churches St. Peter's Lluidas Vale and St. George's Point Hill) in the **Kingston Region's St. Catherine Deanery**. The Diocese's current directory no longer lists it.
 
 ## Notable Facts
 The dedication to **St. Paul** the apostle (feast days **25 January** for the Conversion of Paul and **29 June** with St. Peter) — author of much of the New Testament — is one of the most common Anglican dedications.
@@ -24,6 +24,6 @@ The dedication to **St. Paul** the apostle (feast days **25 January** for the Co
 - Jamaican Ancestral Records — St. Catherine parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-catherine-2/)
 - 1891 Handbook of Jamaica — Anglican clergy listing: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
+- Diocese of Jamaica & The Cayman Islands — *Journal of Synod*, 2015 and 2017 (list of cures, St. Catherine deanery: missions of the Lluidas Vale cure; closure of Kentish Primary School).
 - National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).

@@ -37,4 +37,3 @@ No published description of the St. Paul's building has been found. Its inland p
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - National Library of Jamaica — *The History of Manchester*: [nlj.gov.jm](https://nlj.gov.jm/)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

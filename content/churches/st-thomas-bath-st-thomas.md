@@ -33,7 +33,6 @@ Bath has been served within the **St. Thomas deanery**. Its clergy in 1865 inclu
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
-- Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Information Service — Paul Bogle (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/paul-bogle/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. IX — the Rev. Victor Herschell, curate of Bath: [anglicanhistory.org](https://anglicanhistory.org/wi/jm/ellis1913/09.html)
 - National Library of Jamaica Digital Collection — "Anglican Churches behind the Botanical Gardens, Bath, St. Thomas" (photograph and caption, October 1965): [nljdigital.nlj.gov.jm](https://nljdigital.nlj.gov.jm/items/show/8297)
