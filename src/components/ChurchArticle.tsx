@@ -4,7 +4,7 @@ import { slugifyParish } from '../lib/parishes'
 import { contributeMailto } from '../lib/site'
 import Button from './Button'
 import Badge, { CONDITION_LABEL } from './Badge'
-import type { ChurchGeo, CureInfo, NearbyChurch } from '../lib/church'
+import { splitIntro, type ChurchGeo, type CureInfo, type NearbyChurch } from '../lib/church'
 import type { MediaRow } from '../lib/schemas'
 
 const formatKm = (km: number) => (km < 1 ? `${Math.round(km * 1000)} m` : `${km.toFixed(1)} km`)
@@ -43,7 +43,10 @@ export interface ChurchArticleProps {
    * each photograph links to its full-size image instead.
    */
   onOpenImage?: (m: MediaRow) => void
+  /** The narrative after its opening (title, meta line, lead). */
   articleRef?: Ref<HTMLElement>
+  /** The narrative's opening, shown above the photographs. */
+  introRef?: Ref<HTMLElement>
   mediaStripRef?: Ref<HTMLDivElement>
   /** The interactive map. The static render shows a link to the directory map instead. */
   map?: ReactNode
@@ -59,12 +62,19 @@ export interface ChurchArticleProps {
  * browser belongs in the page, passed in through props.
  */
 export default function ChurchArticle({
-  id, geo, html, media, clergy, nearby, cure = null, href, loading = false, onOpenImage, articleRef, mediaStripRef, map,
+  id, geo, html, media, clergy, nearby, cure = null, href, loading = false, onOpenImage, articleRef, introRef, mediaStripRef, map,
 }: ChurchArticleProps) {
   // Stable across re-renders. React 19 compares this prop by object identity and
   // rewrites innerHTML whenever it changes — an inline {__html} on every render
   // meant opening the photo lightbox wiped the linkified narrative.
-  const articleHtml = useMemo(() => ({ __html: html }), [html])
+  const { introHtml, articleHtml } = useMemo(() => {
+    const { intro, body } = splitIntro(html)
+    return { introHtml: { __html: intro }, articleHtml: { __html: body } }
+  }, [html])
+  const PROSE = `prose md:prose-lg max-w-none
+                       prose-headings:font-heading prose-headings:text-crimson
+                       prose-p:font-body prose-p:text-gray-700
+                       prose-a:text-crimson prose-a:underline prose-a:underline-offset-2`
 
   const styles = geo?.styles ?? []
   const name = geo?.displayName ?? 'this church'
@@ -98,6 +108,10 @@ export default function ChurchArticle({
         <p className="text-gray-500 font-body">Loading...</p>
       ) : (
         <>
+          {/* The church's name and lead come first: below a photo strip and the
+              Key Facts box, the page's title sat half a screen down. */}
+          <header ref={introRef} className={`${PROSE} mb-6`} dangerouslySetInnerHTML={introHtml} />
+
           {/* Photos — strip, or placeholder + contribute prompt */}
           {media.length > 0 ? (
             <div ref={mediaStripRef} className="flex gap-3 overflow-x-auto pb-3 mb-6">
@@ -215,10 +229,7 @@ export default function ChurchArticle({
 
           <article
             ref={articleRef}
-            className="prose md:prose-lg max-w-none
-                       prose-headings:font-heading prose-headings:text-crimson
-                       prose-p:font-body prose-p:text-gray-700
-                       prose-a:text-crimson prose-a:underline prose-a:underline-offset-2"
+            className={PROSE}
             dangerouslySetInnerHTML={articleHtml}
           />
 

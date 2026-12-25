@@ -40,7 +40,11 @@ export default function Sidebar() {
     if (status && c.status !== status) return false
     if (needsphoto && (c.photos ?? 0) > 0) return false
     return true
-  }), [catalog, parish, klass, status, needsphoto])
+  })
+    // By parish, then town: the catalogue is in CSV order, where churches whose
+    // parish was corrected later sit among another parish's.
+    .sort((a, b) => a.parish.localeCompare(b.parish) || (a.town ?? '').localeCompare(b.town ?? '') || a.name.localeCompare(b.name)),
+  [catalog, parish, klass, status, needsphoto])
 
   // The list used to hard-stop at 50 and tell the reader to "narrow down" — but
   // the default, unfiltered view is every church, so the cap bit hardest on

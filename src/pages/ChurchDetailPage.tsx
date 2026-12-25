@@ -7,7 +7,7 @@ import { buildSrcSet, responsiveSrc } from '../lib/cloudinary'
 import { PARISHES } from '../lib/parishes'
 import { linkifyArticle } from '../lib/linkify'
 import { isMarkdown } from '../lib/content'
-import { leadFromMarkdown, markLead, type ChurchGeo, type CureInfo, type NearbyChurch } from '../lib/church'
+import { leadFromMarkdown, markLead, splitIntro, type ChurchGeo, type CureInfo, type NearbyChurch } from '../lib/church'
 import { loadChurchData } from '../lib/churchData'
 import { prerenderedData } from '../lib/prerendered'
 import ChurchArticle from '../components/ChurchArticle'
@@ -49,6 +49,7 @@ export default function ChurchDetailPage() {
   const mediaStripRef = useRef<HTMLDivElement | null>(null)
   const lightboxCloseRef = useRef<HTMLButtonElement | null>(null)
   const articleRef = useRef<HTMLElement | null>(null)
+  const introRef = useRef<HTMLElement | null>(null)
 
   const satelliteMapRef = useCallback((el: HTMLDivElement | null) => {
     if (mapInstanceRef.current) {
@@ -151,14 +152,17 @@ export default function ChurchDetailPage() {
   // `loading` is a dependency because the article only mounts once it's false.
   useEffect(() => {
     const root = articleRef.current
-    if (!root || !html) return
-    root.innerHTML = html
+    const intro = introRef.current
+    if (!root || !intro || !html) return
+    const parts = splitIntro(html)
+    intro.innerHTML = parts.intro
+    root.innerHTML = parts.body
 
     const terms = [
       ...PARISHES.map(p => ({ text: p.name, href: to(`/parish/${p.slug}`) })),
       ...clergy.map(name => ({ text: name, href: `${to('/clergy')}?q=${encodeURIComponent(name)}` })),
     ].sort((a, b) => b.text.length - a.text.length)
-    linkifyArticle(root, terms)
+    linkifyArticle([intro, root], terms)
   }, [html, clergy, loading])
 
   return (
@@ -175,6 +179,7 @@ export default function ChurchDetailPage() {
         loading={loading}
         onOpenImage={setLightbox}
         articleRef={articleRef}
+        introRef={introRef}
         mediaStripRef={mediaStripRef}
         map={
           <div

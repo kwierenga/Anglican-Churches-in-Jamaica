@@ -30,7 +30,14 @@ function wordBoundedIndex(haystack: string, needle: string): number {
   }
 }
 
-export function linkifyArticle(root: HTMLElement, terms: LinkTerm[]) {
+/** Several roots are one narrative read in order: a term is linked once across all of them. */
+export function linkifyArticle(roots: HTMLElement | HTMLElement[], terms: LinkTerm[]) {
+  const textNodes: Text[] = []
+  for (const root of Array.isArray(roots) ? roots : [roots]) collectText(root, textNodes)
+  linkifyNodes(textNodes, terms)
+}
+
+function collectText(root: HTMLElement, textNodes: Text[]) {
   // Bound the region: stop at a References / Recent coverage heading.
   let stop: Element | null = null
   root.querySelectorAll('h2, h3').forEach(h => {
@@ -52,10 +59,11 @@ export function linkifyArticle(root: HTMLElement, terms: LinkTerm[]) {
     },
   })
 
-  const textNodes: Text[] = []
   let n: Node | null
   while ((n = walker.nextNode())) textNodes.push(n as Text)
+}
 
+function linkifyNodes(textNodes: Text[], terms: LinkTerm[]) {
   const linked = new Set<string>()
   for (const node of textNodes) {
     const text = node.nodeValue || ''

@@ -87,7 +87,9 @@ export default class LeafletAdapter implements MapAdapter {
 
   init(el: HTMLElement, opts?: { onSelectChurch?: (id: string)=>void }) {
     this.onSelect = opts?.onSelectChurch
-    this.map = L.map(el, { attributionControl: true, zoomControl: false }).setView([18.1,-77.3], 8)
+    // Quarter-step zoom: with whole steps, fitting the island to a phone-width
+    // map dropped to zoom 7 and left Jamaica a third of the screen wide.
+    this.map = L.map(el, { attributionControl: true, zoomControl: false, zoomSnap: 0.25, zoomDelta: 0.5 }).setView([18.1,-77.3], 8)
     // Zoom buttons bottom-right, above the attribution: the top-left corner is
     // where the parish chips float on wide screens.
     L.control.zoom({ position: 'bottomright' }).addTo(this.map)

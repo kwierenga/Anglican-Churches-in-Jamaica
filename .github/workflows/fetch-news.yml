@@ -13,8 +13,8 @@ jobs:
       actions: write
       contents: read
     steps:
-      - uses: actions/checkout@v7
+      # No checkout: gh only needs to know which repository to act on.
       - name: Trigger deploy workflow
-        run: gh workflow run deploy.yml
+        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

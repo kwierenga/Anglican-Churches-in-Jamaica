@@ -121,6 +121,21 @@ export function markLead(html: string): string {
 }
 
 /**
+ * Splits a marked-up narrative into its opening (title, meta line, lead) and
+ * the rest, so the church page can put the name above the photographs and Key
+ * Facts rather than below them. Cuts after the lead paragraph; failing that,
+ * before the first section heading; failing both, everything is body.
+ */
+export function splitIntro(html: string): { intro: string; body: string } {
+  const lead = html.indexOf('<p class="church-lead">')
+  let cut = lead >= 0 ? html.indexOf('</p>', lead) : -1
+  if (cut >= 0) cut += '</p>'.length
+  else cut = html.indexOf('<h2')
+  if (cut <= 0) return { intro: '', body: html }
+  return { intro: html.slice(0, cut), body: html.slice(cut) }
+}
+
+/**
  * The first real paragraph of a narrative, as plain text, for meta descriptions.
  * Skips the title and the bold "Parish · Class · status" line.
  */
