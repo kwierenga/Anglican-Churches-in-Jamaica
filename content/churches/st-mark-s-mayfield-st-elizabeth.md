@@ -33,4 +33,4 @@ No architectural description of St. Mark's has been found in public sources.
 - 1891 Handbook of Jamaica — Anglican clergy (Plains, William Noble, 364 members, 122 baptisms): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - Jamaican Ancestral Records — St. Mark Anglican, St. Elizabeth (cemetery index): [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-elizabeth-2/st-mark-anglican/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- National Library of Jamaica — *The History of St. Elizabeth*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
+- National Library of Jamaica — *The History of St. Elizabeth*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)

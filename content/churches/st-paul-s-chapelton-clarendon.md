@@ -65,7 +65,7 @@ The dedication to St. Paul -- the Apostle to the Gentiles, who carried the Gospe
 - Peter Espeut, letter, *Jamaica Gleaner* -- "Chapelton actually not Clarendon's first capital" (9 January 2012)
 - Imperial War Museum, Lives of the First World War -- Memorial clock tower, Chapelton (inscription): [livesofthefirstworldwar.iwm.org.uk](https://livesofthefirstworldwar.iwm.org.uk/community/4616)
 - JNHT National Monuments list -- St. Paul's Chapelton (declared 17/03/2016), Chapelton Clock Tower (28/03/2017)
-- National Library of Jamaica — The History of Clarendon: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
+- National Library of Jamaica — The History of Clarendon: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
 
 ## Recent coverage
 

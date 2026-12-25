@@ -31,7 +31,7 @@ The diocesan directory (Montego Bay Region, St. James Deanery) lists Holy Cross,
 - Jamaica Information Service — Mount Salem first Zone of Special Operations (Sep 2017): [jis.gov.jm](https://jis.gov.jm/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- National Library of Jamaica — *The History of St. James* (Modyford 1664; 1738 Montego Bay free port; Sam Sharpe 1831; 1980 city status): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
+- National Library of Jamaica — *The History of St. James* (Modyford 1664; 1738 Montego Bay free port; Sam Sharpe 1831; 1980 city status): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - JN Foundation / Jenny Jemmott — Parish History of St. James (Mount Salem/Catherine Mount estate; informal settlements; boundaries): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Jamaican Ancestral Records — St. James parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-james-2/)

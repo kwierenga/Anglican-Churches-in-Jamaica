@@ -26,7 +26,7 @@ St. Saviour's belongs to the **St. Ann Deanery** of the Montego Bay Region and i
 The "**Saviour**" dedication is a directly Christological name — explicitly invoking Christ's redemptive role rather than naming a saint — and is shared with St. Saviour's at Milk River in Clarendon, Harewood in St. Catherine and Chichester in Hanover. Why it was chosen for Lime Hall is not recorded.
 
 ## References
-- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
+- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
 - Jamaica National Heritage Trust — St. Ann heritage sites: [jnht.com/st_ann.php](http://www.jnht.com/st_ann.php)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region, St. Ann Deanery: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

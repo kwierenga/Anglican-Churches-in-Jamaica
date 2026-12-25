@@ -24,7 +24,7 @@ Port Morant has been served within the **St. Thomas deanery**. As a coastal port
 **Port Morant** is notable in Jamaican history as the place where **Captain Bligh** landed the last of his breadfruit plants from Tahiti in **1793**, on his second breadfruit voyage after the famous Mutiny on the Bounty. Port Morant's natural harbour in eastern St. Thomas made it a significant port for the sugar economy and later, with Bowden wharf, a centre of the parish's banana export trade. The dedication to **St. Barnabas** — the apostle whom Acts 4:36 describes as "Son of Encouragement," missionary companion of Paul, with a feast day on **11 June** — is particularly fitting for a port community of arrivals and departures.
 
 ## References
-- National Library of Jamaica — *The History of St. Thomas*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf)
+- National Library of Jamaica — *The History of St. Thomas*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of St. Thomas*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

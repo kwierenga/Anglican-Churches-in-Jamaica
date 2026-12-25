@@ -41,7 +41,7 @@ The Diocese of Jamaica's online image collection includes a photograph of the ch
 - Jamaica Gleaner — "Malvern churches get $2.6m donation from late educator's trust" (19 Feb 2026; Mavis Fraser-Davis Trust): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/news/20260219/malvern-churches-get-26m-donation-late-educators-trust)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- National Library of Jamaica — *The History of St. Elizabeth* (Lady Elizabeth Modyford; pre-1703 boundaries; Darien expedition; Cudjoe Peace Cave Treaty 1739; 1837 parish church): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
+- National Library of Jamaica — *The History of St. Elizabeth* (Lady Elizabeth Modyford; pre-1703 boundaries; Darien expedition; Cudjoe Peace Cave Treaty 1739; 1837 parish church): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
 - Jamaican Ancestral Records — St. Elizabeth churches index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-elizabeth-2/)
 
 ## Recent coverage

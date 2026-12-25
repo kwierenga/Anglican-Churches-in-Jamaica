@@ -44,7 +44,7 @@ The Lacovia Tombstones, a short distance from the church, are a designated Natio
 - JN Foundation / Jenny Jemmott — Parish History of St. Elizabeth (St. Thomas' in 1723 reports; capital until 1773; schools in 1867; 600 seats by 1889): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Jamaica Gleaner — Bishop Christopher Lipscomb's enduring legacy (1835 schools data): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/art-leisure/20240721/christopher-lipscombs-enduring-legacy)
 - The Living Church — Hurricane Melissa Flattens Jamaican Churches: [livingchurch.org](https://livingchurch.org/news/news-anglican-communion/hurricane-melissa-flattens-jamaican-churches/)
-- National Library of Jamaica — The History of St. Elizabeth: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
+- National Library of Jamaica — The History of St. Elizabeth: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
 
 ## Recent coverage
 

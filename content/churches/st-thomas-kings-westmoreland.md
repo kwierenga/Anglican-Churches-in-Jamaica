@@ -34,4 +34,4 @@ The church is officially signed "St. Thomas' Church, Kings Whitehouse" — an un
 - 1900 Handbook of Jamaica — Clergy and Church (S. Negus, Bluefields and Kings): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - Diocese of Jamaica and the Cayman Islands — Hurricane Melissa 2025 (St. Thomas, Bluefields destroyed): [anglicandioceseja.org](https://www.anglicandioceseja.org/hurricane-melissa-2025/)
 - Church sign photograph (user-supplied, 2026) confirming formal name "St. Thomas' Church, Kings Whitehouse" and service times.
-- National Library of Jamaica — The History of Westmoreland: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
+- National Library of Jamaica — The History of Westmoreland: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)

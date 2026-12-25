@@ -46,7 +46,7 @@ Black River was the first town in Jamaica to have electricity (installed 1893). 
 - Jamaica Gleaner — "St John's Anglican Church and Allison Morris, Part IV: Picking up the pieces" (28 Dec 2025; services in the rectory): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/news/20251228/st-johns-anglican-church-and-allison-morris-part-iv-picking-pieces)
 - Diocese of Jamaica & The Cayman Islands — Mandeville Region directory (Black River cure): [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=634)
 - JN Foundation / Jenny Jemmott — Parish History of St. Elizabeth (John Kelly, 1708 registers, Duncan Hook memorial, yellow brick): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
-- National Library of Jamaica — The History of St. Elizabeth: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
+- National Library of Jamaica — The History of St. Elizabeth: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
 
 ## Recent coverage
 

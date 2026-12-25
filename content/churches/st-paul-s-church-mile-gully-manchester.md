@@ -34,5 +34,5 @@ Mile Gully is defined in local memory by the ruined **St. George's Church** — 
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - National Library of Jamaica Digital Collection — "Mile Gully – The Church": [nljdigital.nlj.gov.jm](https://nljdigital.nlj.gov.jm/items/show/7382)
 - National Library of Jamaica Digital Collection — "Mile Gully Station": [nljdigital.nlj.gov.jm](https://nljdigital.nlj.gov.jm/items/show/8647)
-- National Library of Jamaica — *The History of Manchester*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
+- National Library of Jamaica — *The History of Manchester*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).

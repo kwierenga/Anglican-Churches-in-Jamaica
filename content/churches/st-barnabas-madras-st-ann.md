@@ -26,7 +26,7 @@ St. Barnabas' lies in the **St. Ann Deanery** of the Montego Bay Region and is s
 The dedication to **St. Barnabas** — the early-Christian apostle whom Acts 4:36 describes as "Son of Encouragement," missionary companion of Paul, and traditional founder of the Church of Cyprus — has a feast day on **11 June**. The "encouragement" theme of Barnabas's apostolic identity may have carried particular meaning for a community of freed families establishing themselves in the post-Emancipation hills. The place name **Madras** comes from the Indian city; the National Library of Jamaica's place-name notes call it a reminder of the indentured Indians who came to Jamaica from 1845.
 
 ## References
-- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
+- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
 - Jamaica National Heritage Trust — St. Ann heritage sites: [jnht.com/st_ann.php](http://www.jnht.com/st_ann.php)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region, St. Ann Deanery: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

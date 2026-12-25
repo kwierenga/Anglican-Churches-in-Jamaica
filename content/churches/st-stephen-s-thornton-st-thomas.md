@@ -24,7 +24,7 @@ Thornton has been served within the **St. Thomas deanery** under shared clergy a
 Thornton itself lies in the lower hills, but the Blue Mountain districts of northern St. Thomas have a long history of **coffee cultivation**: twelve St. Thomas coffee estates were still producing in 1899, and estates such as Abbey Green, 4,500 feet up, still grow Jamaica's famous **Blue Mountain coffee**. The dedication to **St. Stephen** — proto-martyr of the Christian church, stoned to death in Jerusalem (Acts 7), feast day **26 December** — is shared with St. Stephen's at St. Margaret's Bay in Portland.
 
 ## References
-- National Library of Jamaica — *The History of St. Thomas*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf)
+- National Library of Jamaica — *The History of St. Thomas*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of St. Thomas*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

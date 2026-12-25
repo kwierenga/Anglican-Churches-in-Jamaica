@@ -31,5 +31,5 @@ The dedication to **All Saints** — commemorating on **1 November** the full co
 - 1891 Handbook of Jamaica — Anglican clergy (St. Ann: "Guy's Hill — J. A. Bowen"): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - Church of England clergy in Jamaica — C. R. Chandler, incumbent of Guy's Hill (parish registers 1855–1877): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
-- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 8 — the curate moved from Dallas to Guy's Hill: [anglicanhistory.org](https://anglicanhistory.org/wi/jm/ellis1913/)

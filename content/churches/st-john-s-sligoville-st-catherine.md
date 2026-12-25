@@ -33,4 +33,4 @@ Sligoville's status as Jamaica's first free village is one of the most significa
 - Jamaica Information Service — Sligoville: Jamaica's First Free Village: [jis.gov.jm](https://jis.gov.jm/sligoville-jamaicas-first-free-village/)
 - Wikipedia — Sligoville: [en.wikipedia.org](https://en.wikipedia.org/wiki/Sligoville)
 - Diocese of Jamaica & The Cayman Islands — Kingston Region directory: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=633)
-- National Library of Jamaica — The History of St. Catherine: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — The History of St. Catherine: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)

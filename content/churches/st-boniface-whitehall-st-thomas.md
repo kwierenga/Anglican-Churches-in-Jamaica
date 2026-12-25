@@ -25,7 +25,7 @@ The dedication to **St. Boniface** (feast day **5 June**) — born Wynfrith in s
 - Diocese of Jamaica & The Cayman Islands — "Who was St. Boniface" diocesan article: [anglicandioceseja.org](https://www.anglicandioceseja.org/copy/who-was-st-boniface/)
 - Jamaica National Heritage Trust — St. Thomas Parish Church (Morant Bay, 1865, parish context): [jnht.com](http://www.jnht.com/site_st_thomas_parish_church.php)
 - Jamaican Ancestral Records — St. Thomas parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-thomas/)
-- National Library of Jamaica — *The History of St. Thomas*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf)
+- National Library of Jamaica — *The History of St. Thomas*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of St. Thomas*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - Jamaica Information Service — Paul Bogle (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/paul-bogle/)

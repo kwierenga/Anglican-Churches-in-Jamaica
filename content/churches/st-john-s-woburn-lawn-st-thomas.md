@@ -22,7 +22,7 @@ Woburn Lawn has been served within the **St. Thomas deanery** under shared clerg
 St. Thomas parish stretches from the south coast north to the Blue Mountains, creating a diverse landscape from coastal sugar estates to mountain farming communities. **Woburn Lawn** represents the interior agricultural landscape of the parish. The dedication to **St. John** — either the Evangelist (feast 27 December) or the Baptist (24 June) — is one of the most common Anglican dedications.
 
 ## References
-- National Library of Jamaica — *The History of St. Thomas*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf)
+- National Library of Jamaica — *The History of St. Thomas*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of St. Thomas*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

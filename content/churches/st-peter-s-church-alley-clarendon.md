@@ -37,7 +37,7 @@ St. Peter's Alley is the **third-oldest surviving Anglican church in Jamaica**, 
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
-- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
+- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
 
 ## Recent coverage
 

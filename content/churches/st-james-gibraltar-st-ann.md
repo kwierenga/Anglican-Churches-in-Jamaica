@@ -26,7 +26,7 @@ St. James' is today in the **St. Ann Deanery** of the Montego Bay Region, served
 The dedication is to **St. James** — most likely St. James the Greater, apostle, brother of John the Evangelist, and patron saint of pilgrims (associated with the great pilgrimage route to Santiago de Compostela), with a feast day on **25 July** — a dedication found across the Anglican world and at several churches in Jamaica. The community name **Gibraltar**, presumably taken from the Mediterranean fortress, belongs to the wider Jamaican pattern of property names borrowed from imperial places.
 
 ## References
-- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
+- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
 - Jamaica National Heritage Trust — St. Ann heritage sites: [jnht.com/st_ann.php](http://www.jnht.com/st_ann.php)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region, St. Ann Deanery: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

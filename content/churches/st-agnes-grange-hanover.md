@@ -30,7 +30,7 @@ As a mission of the Hanover cure, St. Agnes' is served by the cure's clergy base
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 6 — Colonial Church Union and the destruction of chapels in Lucea and Sav-la-Mar.
-- National Library of Jamaica — *The History of Hanover* (1768 sugar census; 1824 population census; House of Hanover naming): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Hanover.pdf)
+- National Library of Jamaica — *The History of Hanover* (1768 sugar census; 1824 population census; House of Hanover naming): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Hanover.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Gleaner — Historic landmarks out west among Melissa's many victims (7 Nov 2025): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/lead-stories/20251107/historic-landmarks-out-west-among-melissas-many-victims)
 - Jamaica Gleaner — "$334m being disbursed to Hanover households under ROOFS hurricane recovery" (27 Feb 2026): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/news/20260227/334m-being-disbursed-hanover-households-under-roofs-hurricane-recovery)

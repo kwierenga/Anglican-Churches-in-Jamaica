@@ -35,5 +35,5 @@ St. Peter's Lluidas Vale and St. George's Point Hill are the cure churches of th
 - Jamaican Ancestral Records — St. Peter's Anglican, Lluidas Vale: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-catherine-2/st-peters-anglican-lluidas-vale-st-catherine/)
 - Wikipedia — Lluidas Vale (Worthy Park Estate context): [en.wikipedia.org](https://en.wikipedia.org/wiki/Lluidas_Vale,_Jamaica)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).

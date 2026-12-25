@@ -29,4 +29,4 @@ By 1891, Green Island's 306 registered Anglicans made it the second-largest Angl
 - Church of England Clergy in Jamaica (Crockford's 1885) — J. K. Collymore, Rusea's School, Lucea: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region (Hanover Deanery): [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
 - Jamaica Gleaner — Historic landmarks out west among Melissa's many victims (7 Nov 2025): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/lead-stories/20251107/historic-landmarks-out-west-among-melissas-many-victims)
-- National Library of Jamaica — The History of Hanover: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Hanover.pdf)
+- National Library of Jamaica — The History of Hanover: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Hanover.pdf)

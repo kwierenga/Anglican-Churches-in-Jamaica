@@ -35,4 +35,4 @@ Stewart Town was laid out in 1815 — the second town in Trelawny to be incorpor
 - JN Foundation / Jenny Jemmott — Parish History of Trelawny (1812 law, 1815 land purchases, mission station before 1832, Assembly funds 1832, Pennell's 1835 report): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - 1900 Handbook of Jamaica — Clergy and Church (J. P. Hall, Stewart Town): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region directory: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
-- National Library of Jamaica — The History of Trelawny: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)
+- National Library of Jamaica — The History of Trelawny: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)

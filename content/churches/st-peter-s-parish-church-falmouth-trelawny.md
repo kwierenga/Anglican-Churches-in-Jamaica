@@ -32,7 +32,7 @@ St. Peter's is the oldest public building in Falmouth, which was designated a Na
 - Wikipedia — William Knibb: [en.wikipedia.org/wiki/William_Knibb](https://en.wikipedia.org/wiki/William_Knibb)
 - Wikipedia — Second Maroon War: [en.wikipedia.org/wiki/Second_Maroon_War](https://en.wikipedia.org/wiki/Second_Maroon_War)
 - Wikipedia — Barrett family of Jamaica: [en.wikipedia.org/wiki/Barrett_family_of_Jamaica](https://en.wikipedia.org/wiki/Barrett_family_of_Jamaica)
-- National Library of Jamaica — History of Trelawny (St Peter's 1794-96, £10,000 cost, 1796 belfry, three bells, three-dial clock, Duke Street): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)
+- National Library of Jamaica — History of Trelawny (St Peter's 1794-96, £10,000 cost, 1796 belfry, three bells, three-dial clock, Duke Street): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)
 - JN Foundation / Jenny Jemmott — Parish History of Trelawny (Falmouth founding, Barrett/Tharp land, 1985 Heritage Site, 1996 Monument): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - D. L. Ogilvie, *History of the Parish of Trelawny*, part 6 (from the Vestry minutes: Danny's contract, tower, 1841–42 enlargement, rectors): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/histre06.htm)
 - Hazel Bennett, "Anglican Churches of Eighteenth-Century Jamaica" — Victorian Web: [victorianweb.org](https://victorianweb.org/history/empire/westindies/churches.html)

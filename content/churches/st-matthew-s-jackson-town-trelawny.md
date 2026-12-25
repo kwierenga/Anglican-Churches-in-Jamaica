@@ -37,4 +37,4 @@ St. Matthew's is served from Clark's Town, with St. Mark's, Rio Bueno and St. Ba
 - Jamaican Ancestral Records — Jackson Town Public Cemetery: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/trelawny-2/jackson-town-public-cemetery-jackson-town-trelawny/)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- National Library of Jamaica — *The History of Trelawny* (1770 founding; Sir William Trelawny; Falmouth/Cornwall; sugar estates peak; 1985 Heritage District): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)
+- National Library of Jamaica — *The History of Trelawny* (1770 founding; Sir William Trelawny; Falmouth/Cornwall; sugar estates peak; 1985 Heritage District): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)

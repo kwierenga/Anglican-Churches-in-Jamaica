@@ -32,6 +32,6 @@ The diocesan directory (Montego Bay Region, St. James Deanery) lists Mary Magdal
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 6.
 - JN Foundation / Jenny Jemmott — Parish History of St. James (Granville free village, c. 1848; Barnett factory closure 1967): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - OpenStreetMap — "St Mary Magdalene", Granville: [openstreetmap.org](https://www.openstreetmap.org/#map=18/18.44643/-77.89936)
-- National Library of Jamaica — *The History of St. James*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
+- National Library of Jamaica — *The History of St. James*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaican Ancestral Records — St. James parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-james-2/)

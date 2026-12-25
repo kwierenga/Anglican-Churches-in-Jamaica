@@ -26,7 +26,7 @@ St. Luke's lies in the **St. Ann Deanery** of the Montego Bay Region. Having had
 The dedication to **St. Luke** — physician, evangelist, and traditional patron of physicians and artists, whose feast day is **18 October** — falls late in the Atlantic hurricane season. The community name **Aboukir** is one of the more unusual transferred names in Jamaica — probably from **Aboukir Bay** in Egypt, the site of Nelson's 1798 Battle of the Nile, though who gave the name to the Jamaican property is not recorded.
 
 ## References
-- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
+- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
 - Jamaica National Heritage Trust — St. Ann heritage sites: [jnht.com/st_ann.php](http://www.jnht.com/st_ann.php)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region, St. Ann Deanery: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

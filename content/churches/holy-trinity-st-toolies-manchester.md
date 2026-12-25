@@ -32,5 +32,5 @@ Holy Trinity, St. Toolies is served as a mission of the St. Augustine's, Porus c
 - Jamaica Observer — "The story of Manchester part III: Porus" (13 Jul 2014; free-village context): [jamaicaobserver.com](https://www.jamaicaobserver.com/2014/07/13/the-story-of-manchester-part-iii-porus/)
 - Jamaican Ancestral Records — Manchester parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/manchester-2/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- National Library of Jamaica — *The History of Manchester*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
+- National Library of Jamaica — *The History of Manchester*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

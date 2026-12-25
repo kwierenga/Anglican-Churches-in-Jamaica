@@ -33,4 +33,4 @@ As a mission of the Hanover cure, St. Philip's is served by the cure's clergy ba
 - Jamaica Information Service — Samuel Sharpe (1831 Christmas Rebellion, National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Gleaner — Historic landmarks out west among Melissa's many victims (7 Nov 2025): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/lead-stories/20251107/historic-landmarks-out-west-among-melissas-many-victims)
 - Wikipedia — Hanover Parish (1723 founding, House of Hanover): [en.wikipedia.org](https://en.wikipedia.org/wiki/Hanover_Parish)
-- National Library of Jamaica — The History of Hanover: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Hanover.pdf)
+- National Library of Jamaica — The History of Hanover: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Hanover.pdf)

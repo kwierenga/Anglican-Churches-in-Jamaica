@@ -31,6 +31,6 @@ No architectural description of St. James' has been found in public sources.
 - 1891 Handbook of Jamaica — Anglican clergy (New Road, 206 members, W. Heaver): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - 1900 Handbook of Jamaica — Clergy and Church listings (New Road & 5 Mission Stations, E. D. Tinling): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 6 — Colonial Church Union and chapel destruction in Sav.-la-Mar.
-- National Library of Jamaica — *The History of Westmoreland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
+- National Library of Jamaica — *The History of Westmoreland*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Gleaner — Historic landmarks out west among Melissa's many victims (7 Nov 2025): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/lead-stories/20251107/historic-landmarks-out-west-among-melissas-many-victims)

@@ -32,5 +32,5 @@ The Church of Reconciliation is one of the most distinctive ecumenical foundatio
 - VyMaps — Church of Reconciliation Anglican (contact and location data): [vymaps.com](https://vymaps.com/JM/Church-of-Reconciliation-Anglican-629662847128187/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
-- National Library of Jamaica — *The History of St. Catherine* (modern Portmore from the 1960s): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — *The History of St. Catherine* (modern Portmore from the 1960s): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).

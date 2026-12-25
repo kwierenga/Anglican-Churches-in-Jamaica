@@ -28,5 +28,5 @@ The Epiphany is the mission among the six congregations of the **St. Peter's, Pe
 - 1891 Handbook of Jamaica — Anglican clergy (no Bigwoods record): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- National Library of Jamaica — *The History of St. Elizabeth* (Lady Elizabeth Modyford; Cudjoe 1739 Peace Cave Treaty; 1893-94 logwood; 1943 bauxite/ALPART): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
+- National Library of Jamaica — *The History of St. Elizabeth* (Lady Elizabeth Modyford; Cudjoe 1739 Peace Cave Treaty; 1893-94 logwood; 1943 bauxite/ALPART): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
 - Jamaican Ancestral Records — St. Elizabeth parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-elizabeth-2/)

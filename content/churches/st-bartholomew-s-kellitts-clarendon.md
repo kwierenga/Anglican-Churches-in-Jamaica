@@ -28,7 +28,7 @@ The dedication to **St. Bartholomew the Apostle** (also identified in John's Gos
 ## References
 - Diocese of Jamaica & The Cayman Islands — Mandeville Region directory ("St. Bartholomew's, Good Hope, Kellitts"; All Saints' Crofts Hill cure, rectory tel. 966-7609): [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=634)
 - GeoNames — St Bartholomew Anglican Church (id 12688633): [geonames.org](https://www.geonames.org/12688633)
-- National Library of Jamaica — The History of Clarendon: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
+- National Library of Jamaica — The History of Clarendon: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
 - Jamaica National Heritage Trust — Clarendon heritage sites: [jnht.com](http://www.jnht.com/)
 - 1891 Handbook of Jamaica — Anglican clergy and mission stations (Good Hope listed under Clarendon): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - Wikipedia — May Pen to Frankfield railway: [en.wikipedia.org](https://en.wikipedia.org/wiki/May_Pen_to_Frankfield_railway)

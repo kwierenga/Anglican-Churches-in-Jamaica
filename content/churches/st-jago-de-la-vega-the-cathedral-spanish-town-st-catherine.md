@@ -36,7 +36,7 @@ St. Jago de la Vega is generally regarded as the oldest Anglican cathedral in th
 - Lambeth Palace Library — **Fulham Papers** (Bishop of London's jurisdiction over Jamaica before the 1824 Diocese). The finding aid identifies a **"List of parishes and ministers in Jamaica, 1715"**, a **list of livings and stipends (1752)** and an undated **"state of the church in Jamaica"** — the principal pre-1824 documentary record of the Anglican establishment centred on St. Jago de la Vega. Calendar via UNB Loyalist Collection: [loyalist.lib.unb.ca](https://loyalist.lib.unb.ca/record/fulham-papers-lambeth-palace-library-1626-1822)
 - Wikipedia — Christopher Lipscomb: [en.wikipedia.org/wiki/Christopher_Lipscomb](https://en.wikipedia.org/wiki/Christopher_Lipscomb)
 - Jamaica Gleaner — Christopher Lipscomb's enduring legacy: [jamaica-gleaner.com](https://jamaica-gleaner.com/article/art-leisure/20240721/christopher-lipscombs-enduring-legacy)
-- National Library of Jamaica — The History of St. Catherine: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — The History of St. Catherine: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
 - JN Foundation / Jenny Jemmott — Parish History of St. Catherine: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Hazel Bennett, "Anglican Churches of Eighteenth-Century Jamaica" — Victorian Web: [victorianweb.org](https://victorianweb.org/history/empire/westindies/churches.html)
 

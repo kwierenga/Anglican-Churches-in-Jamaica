@@ -30,5 +30,5 @@ St. Philip's is one of the three churches of the **Old Harbour cure** (with Holy
 - Jamaica Travel and Culture — Old Harbour, St. Catherine: [jamaicatravelandculture.com](https://jamaicatravelandculture.com/destinations/st_catherine/old-harbour.htm)
 - 1891 Handbook of Jamaica — Anglican clergy and stations ("St. Philip's", W. C. MacCalla, 165 members): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - 1900 Handbook of Jamaica — Clergy and Church listings ("C. H. Swaby, Old Harbour, St. Phillip's"): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).

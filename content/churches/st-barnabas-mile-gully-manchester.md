@@ -30,4 +30,4 @@ St. Barnabas' feast day (11 June) is associated with long days — Barnabas Day 
 - 1900 Handbook of Jamaica — Clergy and Church (Mile Gully under E. Clarke): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - Jamaica Gleaner — "'Duppy Church' spooks Mile Gully residents" (31 Mar 2012): [jamaica-gleaner.com](https://jamaica-gleaner.com/gleaner/20120331/news/news3.html)
 - Jamaican Ancestral Records — Manchester parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/manchester-2/)
-- National Library of Jamaica — The History of Manchester: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
+- National Library of Jamaica — The History of Manchester: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)

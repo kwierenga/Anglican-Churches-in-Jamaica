@@ -33,6 +33,6 @@ The name "**The Cross**" — now applied to a small Clarendon community — deri
 - Edward Long, *The History of Jamaica* (London, 1774), vol. 2, book II, ch. VII, Clarendon parish — the hamlet of the Cross and its four-aisled brick church: [archive.org](https://archive.org/details/historyofjamaica02long)
 - Frank Cundall, *Historic Jamaica* (London, 1915), pp. 381, 393–395 — the site in 1907, rectory and graves, Lime Savannah Chapel; Lynch's 1675 letter: [archive.org](https://archive.org/details/cu31924020417527)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
+- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

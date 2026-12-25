@@ -29,5 +29,5 @@ St. Joseph's is a mission of the **Cathedral of St. Jago de la Vega cure** (Span
 - Jamaican Ancestral Records — St. Catherine parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-catherine-2/)
 - 1891 Handbook of Jamaica — Anglican clergy and stations (Innswood not listed; its "St. Joseph's, Spanish Town" is the Roman Catholic church): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).

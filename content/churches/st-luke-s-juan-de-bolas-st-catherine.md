@@ -34,5 +34,5 @@ St. Luke's Juan-de-Bolas was listed in 2015 and 2017 as a mission of the **Lluid
 - 1891 Handbook of Jamaica — Anglican clergy listing: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - Diocese of Jamaica & The Cayman Islands — *Journal of Synod*, 2015 and 2017 (list of cures, St. Catherine deanery: missions of the Lluidas Vale cure).
 - UCL Legacies of British Slavery — Worthy Park estate: [lbs.ucl.ac.uk](https://lbs.ucl.ac.uk/lbs/estate/view/2570)
-- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).

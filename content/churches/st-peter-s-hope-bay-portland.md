@@ -18,7 +18,7 @@ St. Peter's is in the **Portland deanery** of the Diocese's **Kingston Region**,
 The dedication to **St. Peter** is particularly fitting for a fishing community — Peter was a fisherman on the Sea of Galilee before being called by Christ, and has been invoked as patron by fishing communities across the Christian world (feast day **29 June** with St. Paul). Hope Bay's coastal position makes it one of the more surge-exposed communities on Portland's north coast.
 
 ## References
-- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
+- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - Wikipedia — Lorenzo Dow Baker: [en.wikipedia.org/wiki/Lorenzo_Dow_Baker](https://en.wikipedia.org/wiki/Lorenzo_Dow_Baker)

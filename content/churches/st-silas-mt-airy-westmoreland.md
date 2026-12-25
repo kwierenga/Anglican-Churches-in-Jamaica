@@ -31,5 +31,5 @@ St. Silas', Mt. Airy, is a mission of the cure of St. Mary's, Negril, and St. Pa
 - National Library of Jamaica — The Emancipation Wars: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/The%20Emancipation%20Wars.pdf)
 - Jamaica Gleaner — Hurricane Melissa damage to western Jamaican churches (7 Nov 2025): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/lead-stories/20251107/historic-landmarks-out-west-among-melissas-many-victims)
 - Living Church — "Hurricane Melissa Flattens Jamaican Churches": [livingchurch.org](https://livingchurch.org/news/news-anglican-communion/hurricane-melissa-flattens-jamaican-churches/)
-- National Library of Jamaica — The History of Westmoreland: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
+- National Library of Jamaica — The History of Westmoreland: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
 - Frank Cundall, *Historic Jamaica* (London, 1915), p. 346 — origin of the parish name: [archive.org](https://archive.org/details/cu31924020417527)

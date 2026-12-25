@@ -28,4 +28,4 @@ St. Michael and All Angels New Forest is served as a mission of the St. Mark's, 
 - Jamaica Gleaner — "The History of the St. Mark's Anglican Church" (7 May 2016): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/news/20160507/history-st-marks-anglican-church)
 - Jamaican Ancestral Records — Manchester parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/manchester-2/)
 - GeoNames — New Forest, Manchester (17.906, -77.566; "New Forest - Part of" in St. Elizabeth): [geonames.org](https://www.geonames.org/)
-- National Library of Jamaica — The History of Manchester: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
+- National Library of Jamaica — The History of Manchester: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)

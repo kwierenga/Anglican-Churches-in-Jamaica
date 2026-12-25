@@ -32,5 +32,5 @@ The contrast between Mount Hermon's 1891 vitality — 428 members, nearly 100 ba
 - Diocese of Jamaica & The Cayman Islands — "St. James Church Mt. Hermon Parsonage, St. Elizabeth" (photograph): [anglicandioceseja.org](https://www.anglicandioceseja.org/st-james-church-mt-hermon-parsonage-st-elizabeth/)
 - Diocese of Jamaica — *Synod Journal 2015*, Resolution 9 (St. James', Mt. Hermon reclassified as a mission)
 - J. B. Ellis, *The Diocese of Jamaica* (1913) — mission station expansion (anglicanhistory.org)
-- National Library of Jamaica — The History of St. Elizabeth: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
+- National Library of Jamaica — The History of St. Elizabeth: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
 - JN Foundation / Jenny Jemmott — Parish History of St. Elizabeth: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)

@@ -18,7 +18,7 @@ Nonsuch has been served within the **Portland deanery** under shared clergy arra
 **Nonsuch** is notable for the **Nonsuch Caves**, a heritage tourism site developed in the limestone cave system of the area. The co-existence of Anglican church ruins and an active church at the same location suggests the community has had more than one Anglican worship point. The dedication to **St. Paul** — the Apostle to the Gentiles, whose feast day is **29 June** — is shared with St. Paul's, Chapelton, in Clarendon, among others.
 
 ## References
-- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
+- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - Wikipedia — Lorenzo Dow Baker: [en.wikipedia.org/wiki/Lorenzo_Dow_Baker](https://en.wikipedia.org/wiki/Lorenzo_Dow_Baker)

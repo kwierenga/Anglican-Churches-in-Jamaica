@@ -31,6 +31,6 @@ The "Saviour" dedication is a directly Christological name, distinctive in its e
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - 1891 Handbook of Jamaica — Milk River: 172 members: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - Frank Cundall, *Historic Jamaica* (London, 1915), p. 397 — Milk River Baths patients, 1832–33: [archive.org](https://archive.org/details/cu31924020417527)
-- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
+- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

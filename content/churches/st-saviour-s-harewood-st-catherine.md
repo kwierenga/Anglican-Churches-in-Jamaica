@@ -34,5 +34,5 @@ No architectural description of St. Saviour's has been found in public sources, 
 - Dudley McLean II, "Christopher Lipscomb's enduring legacy", *Jamaica Gleaner*, 21 July 2024 (Lipscomb's letter of 8 October 1826): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/art-leisure/20240721/christopher-lipscombs-enduring-legacy)
 - Diocese of Jamaica & The Cayman Islands — Kingston Region directory (Harewood cure): [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=633)
 - Jenny Jemmott, *Parish History of St. Catherine* (JN Foundation) — Anglican churches and schools by 1867: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/wp-content/uploads/2020/03/Parish-History-of-St.-Catherine.pdf)
-- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 6 — the 1826 consecration at Harewood: [anglicanhistory.org](https://anglicanhistory.org/wi/jm/ellis1913/)

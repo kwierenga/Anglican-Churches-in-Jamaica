@@ -26,5 +26,5 @@ The dedication to **St. James the Greater** — apostle, brother of John the Eva
 - National Library of Jamaica — *Place Names of Clarendon* (Rock River): [nlj.gov.jm](https://nlj.gov.jm/wp-content/uploads/2025/11/Place_Names_of_Clarendon.pdf)
 - Jamaican Ancestral Records — Clarendon parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/clarendon-2/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
+- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).

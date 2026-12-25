@@ -27,5 +27,5 @@ The dedication to **St. James the Greater** — apostle, brother of John the Eva
 - Jamaica Observer — "The story of Manchester part III: Porus" (Porus cure context, 13 Jul 2014): [jamaicaobserver.com](https://www.jamaicaobserver.com/2014/07/13/the-story-of-manchester-part-iii-porus/)
 - 1891 Handbook of Jamaica — Anglican clergy and mission stations (Toll Gate listed under Clarendon): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
+- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).

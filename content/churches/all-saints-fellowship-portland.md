@@ -30,7 +30,7 @@ All Saints' heads the Fellowship cure in the **Portland deanery** of the Diocese
 Community names like **Fellowship** are found throughout Jamaica's interior; many are thought to come from communities founded by freed people after Emancipation, who expressed their aspirations for their new communities in the names they chose. Portland's interior communities south of Port Antonio are in the approach country to the Blue Mountains wilderness.
 
 ## References
-- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
+- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - Wikipedia — Nanny of the Maroons: [en.wikipedia.org/wiki/Nanny_of_the_Maroons](https://en.wikipedia.org/wiki/Nanny_of_the_Maroons)

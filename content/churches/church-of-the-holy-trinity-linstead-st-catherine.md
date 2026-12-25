@@ -28,6 +28,6 @@ The dedication to the **Holy Trinity** — Father, Son, and Holy Spirit, celebra
 - 1891 Handbook of Jamaica — Anglican clergy listing: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - Diocese of Jamaica — Nuttall centenary lecture (1907 earthquake damage "as far as Highgate (St Cyprian's) and Linstead (Holy Trinity)"): [anglicandioceseja.org](https://www.anglicandioceseja.org/copy/?p=5873)
-- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 17 — churches consecrated in January 1911, including St. Thomas's, Linstead (12 January) and Holy Trinity, Linstead (27 January): [anglicanhistory.org](https://anglicanhistory.org/wi/jm/ellis1913/)
 - OpenStreetMap — Holy Trinity, Linstead: [openstreetmap.org/node/3485091898](https://www.openstreetmap.org/node/3485091898)

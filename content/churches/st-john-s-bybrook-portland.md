@@ -22,7 +22,7 @@ Bybrook is served within the **Portland deanery** of the Diocese's **Kingston Re
 The dedication to **St. John** — either the Evangelist (feast 27 December) or the Baptist (24 June) — is among the most widespread in the Anglican tradition, carried across the diocese wherever rural congregations were established.
 
 ## References
-- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
+- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - Wikipedia — Lorenzo Dow Baker: [en.wikipedia.org/wiki/Lorenzo_Dow_Baker](https://en.wikipedia.org/wiki/Lorenzo_Dow_Baker)

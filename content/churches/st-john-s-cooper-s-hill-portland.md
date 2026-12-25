@@ -26,7 +26,7 @@ St. John's is a chapel-of-ease ("Cooper's Hill C/E") in the **Portland deanery**
 The community shares its name with Cooper's Hill in St. Andrew, but **Cooper's Hill, Portland** is a separate hamlet, about 3 km east-south-east of Bourbon. The dedication to **St. John** — either the Evangelist (feast 27 December) or the Baptist (24 June) — is one of the most common Anglican dedications.
 
 ## References
-- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
+- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - Wikipedia — Lorenzo Dow Baker: [en.wikipedia.org/wiki/Lorenzo_Dow_Baker](https://en.wikipedia.org/wiki/Lorenzo_Dow_Baker)

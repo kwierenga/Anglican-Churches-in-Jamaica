@@ -43,4 +43,4 @@ Bluefields holds a doubly unusual place in British colonial and scientific histo
 - 1891 Handbook of Jamaica — Anglican clergy (Bluefields and Kings, S. G. Shrimpton): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - 1900 Handbook of Jamaica — Clergy and Church (S. Negus, Bluefields and Kings): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - William Bligh, log of HMS Providence, 26 May–2 June 1793 (orders to proceed from Port Royal to Bluefields; transcription): [whalesite.org](https://mail.whalesite.org/pitcairn/fatefulvoyage/providenceBligh/930526.html)
-- National Library of Jamaica — The History of Westmoreland: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
+- National Library of Jamaica — The History of Westmoreland: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)

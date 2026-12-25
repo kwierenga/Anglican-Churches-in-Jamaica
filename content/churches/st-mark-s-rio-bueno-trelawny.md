@@ -33,5 +33,5 @@ Rio Bueno Harbour is often described as the deepest natural harbour in Jamaica. 
 - JN Foundation / Jenny Jemmott — Parish History of Trelawny (Puerto Bueno, 1832 Assembly petition, church built 1832–33, 2005 fire to shingle roof): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - D. L. Ogilvie, *History of the Parish of Trelawny*, part 7 (Vestry minutes: 1820 place of worship, 1832 request for consecration, 1843 repairs): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/histre07.htm)
 - 1900 Handbook of Jamaica — Clergy and Church (W. Noble, Rio Bueno): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- National Library of Jamaica — History of Trelawny: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)
+- National Library of Jamaica — History of Trelawny: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)
 - Hazel Bennett, "Anglican Churches of Eighteenth-Century Jamaica" — Victorian Web (refers to the Rio Bueno church as "St Mary's"): [victorianweb.org](https://victorianweb.org/history/empire/westindies/churches.html)

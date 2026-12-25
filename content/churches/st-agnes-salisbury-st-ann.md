@@ -28,7 +28,7 @@ Within the current diocesan structure, St. Agnes, Salisbury is part of the **St.
 Hinds Town and Salisbury are St. Ann hill farming communities. The dedication to **St. Agnes** — the early-fourth-century Roman martyr (feast day **21 January**) — is uncommon in Jamaica, shared with the parish's other St. Agnes at Priory and with St. Agnes' at Grange in Hanover.
 
 ## References
-- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
+- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
 - Jamaica National Heritage Trust — St. Ann heritage sites: [jnht.com/st_ann.php](http://www.jnht.com/st_ann.php)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region, St. Ann Deanery: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

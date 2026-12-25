@@ -37,5 +37,5 @@ The dedication to St. Mary — the mother of Jesus, venerated across the Christi
 - Diocese of Jamaica and the Cayman Islands — *Journal of the Synod* (2015): clergy list (Lindo, McLeod)
 - *Jamaica Gleaner* — "Malvern churches get $2.6m donation from late educator's trust" (19 February 2026): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/lead-stories/20260219/malvern-churches-get-26m-donation-late-educators-trust)
 - GeoNames — Saint Mary's Anglican Church, St. Elizabeth (17.929, −77.664): [geonames.org](https://www.geonames.org/)
-- National Library of Jamaica — The History of St. Elizabeth: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
+- National Library of Jamaica — The History of St. Elizabeth: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
 - JN Foundation / Jenny Jemmott — Parish History of St. Elizabeth: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)

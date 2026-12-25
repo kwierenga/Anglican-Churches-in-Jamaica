@@ -31,4 +31,4 @@ The Guanaboa Vale district of St. Catherine is part of the historic interior far
 - Diocese of Jamaica & The Cayman Islands — Kingston Region directory: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=633)
 - Parish Histories of Jamaica Project — A History of St. Catherine: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/wp-content/uploads/2020/03/Parish-History-of-St.-Catherine.pdf)
 - Edward Long, *The History of Jamaica* (London, 1774), book II — early account of St. John parish.
-- National Library of Jamaica — The History of St. Catherine: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — The History of St. Catherine: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)

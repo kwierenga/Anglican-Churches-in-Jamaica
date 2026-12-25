@@ -26,7 +26,7 @@ Moore Town is served within the **Portland deanery**. It was an Anglican mission
 **Moore Town** was previously known as **New Nanny Town**. After an earlier Nanny Town was captured in 1734, the Maroons rebuilt under new leadership, and a **land patent of 1740** granted Nanny and her people the **500 acres** that form the present site of Moore Town. Today Moore Town is governed by a **Colonel**, an honorary Maroon title. **Nanny of the Maroons** — first and only female National Hero of Jamaica, said to be of Ashanti origin — is commemorated here. The Rio Grande Valley is subject to catastrophic flooding during major rainfall events.
 
 ## References
-- National Library of Jamaica — *The History of Portland* (Moore Town = New Nanny Town; land granted to Nanny): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
+- National Library of Jamaica — *The History of Portland* (Moore Town = New Nanny Town; land granted to Nanny): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
 - *Jamaica Gleaner* — "Legendary Queen Nanny" (10 Oct 2023; "Land Patent to Nanny, 1740", entered 20 April 1741): [past.jamaica-gleaner.com](http://past.jamaica-gleaner.com/article/news/20231010/legendary-queen-nanny)
 - JN Foundation / Jenny Jemmott — *Parish History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Wikipedia — Nanny of the Maroons: [en.wikipedia.org/wiki/Nanny_of_the_Maroons](https://en.wikipedia.org/wiki/Nanny_of_the_Maroons)

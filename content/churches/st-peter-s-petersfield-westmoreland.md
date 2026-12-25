@@ -28,4 +28,4 @@ Petersfield is named in commemoration of Peter Beckford, one of the prominent Be
 - 1891 Handbook of Jamaica — Anglican clergy (Petersfield, 558 members): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - 1900 Handbook of Jamaica — Clergy and Church (W. Heaver, Petersfield and Darliston): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - Jamaican Ancestral Records — St. Peter's Anglican, Petersfield (tombstone index): [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/westmoreland/st-peters-anglican-petersfield-westmoreland/)
-- National Library of Jamaica — The History of Westmoreland (Petersfield named after Peter Beckford): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
+- National Library of Jamaica — The History of Westmoreland (Petersfield named after Peter Beckford): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)

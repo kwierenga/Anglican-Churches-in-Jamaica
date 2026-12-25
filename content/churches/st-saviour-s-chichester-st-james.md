@@ -39,7 +39,7 @@ St. Saviour's is part of the St. Mary's Montpelier Cure, which also includes St.
 - UCL Legacies of British Slavery — Lord Seaford, Montpelier estates (ucl.ac.uk/lbs)
 - Jamaica National Heritage Trust — St. Mary's Anglican, Montpelier (jnht.com)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
-- National Library of Jamaica — The History of St. James: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
+- National Library of Jamaica — The History of St. James: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
 - JN Foundation / Jenny Jemmott — Parish History of St. James: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - *Jamaica Gleaner* — "Historic landmarks out west among Melissa's many victims" (7 Nov 2025): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/lead-stories/20251107/historic-landmarks-out-west-among-melissas-many-victims)
 - *Jamaica Gleaner* — "$334m being disbursed to Hanover households under ROOFS hurricane recovery" (27 Feb 2026): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/news/20260227/334m-being-disbursed-hanover-households-under-roofs-hurricane-recovery)

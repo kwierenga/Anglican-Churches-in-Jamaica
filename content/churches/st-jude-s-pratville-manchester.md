@@ -32,5 +32,5 @@ No architectural description of St. Jude's has been found in public sources. The
 - 1900 Handbook of Jamaica — Clergy and Church (Pratville under T. A. Fraser): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- National Library of Jamaica — *The History of Manchester*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
+- National Library of Jamaica — *The History of Manchester*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

@@ -31,5 +31,5 @@ The site of St. Mary's — overlooking the very estate where the Christmas Rebel
 - Wikipedia — Montpelier, Jamaica (cornerstone dated 1847; architecture): [en.wikipedia.org](https://en.wikipedia.org/wiki/Montpelier,_Jamaica)
 - *Church Times* — obituary of the Revd Anthony Ottey (27 Aug 2021): [churchtimes.co.uk](https://churchtimes.co.uk/articles/2021/27-august/gazette/obituaries/the-revd-anthony-ottey)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region (anglicandioceseja.org)
-- National Library of Jamaica — The History of St. James: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
+- National Library of Jamaica — The History of St. James: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
 - JN Foundation / Jenny Jemmott — Parish History of St. James: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)

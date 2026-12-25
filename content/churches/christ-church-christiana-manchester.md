@@ -29,6 +29,6 @@ The church occupies an elevated position in the Sedburgh district of Christiana,
 - Jamaica Observer — "The story of Manchester" (16 Nov 2014): [jamaicaobserver.com](https://www.jamaicaobserver.com/2014/11/16/the-story-of-manchester/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
-- National Library of Jamaica — *The History of Manchester*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
+- National Library of Jamaica — *The History of Manchester*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

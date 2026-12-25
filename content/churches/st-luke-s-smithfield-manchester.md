@@ -31,7 +31,7 @@ The Snowdon/Pratville/Providence/Smithfield cure has Owen Lambert and Doreen Hal
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - Jamaican Ancestral Records — Manchester parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/manchester-2/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- National Library of Jamaica — *The History of Manchester* (Act 55 George III, 1814 founding; Mandeville 1816; St. Mark's 1820; 1831 Rebellion organ-loft jail; 1957 Kendal train wreck; 1957 Alcan bauxite): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
+- National Library of Jamaica — *The History of Manchester* (Act 55 George III, 1814 founding; Mandeville 1816; St. Mark's 1820; 1831 Rebellion organ-loft jail; 1957 Kendal train wreck; 1957 Alcan bauxite): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero, 1831 Rebellion): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - GeoNames — Smithfield, Manchester (17.90047, -77.48273): [geonames.org/3488514](https://www.geonames.org/3488514)
 - GeoNames — Snowdon, Manchester: [geonames.org/3488501](https://www.geonames.org/3488501)

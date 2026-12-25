@@ -28,7 +28,7 @@ Bath has been served within the **St. Thomas deanery**. Its clergy in 1865 inclu
 **Bath's mineral hot springs**, about a mile and a half outside the town, reach 128–130 °F and are rich in lime and sulphur; the waters were historically attributed with healing properties for skin conditions, gout, and rheumatism. **Bath Botanical Garden**, established in **1779**, received plants from across the Caribbean and tropical world, including the **breadfruit trees brought from Tahiti by Captain Bligh in 1793**. The curate killed in 1865 and the reportedly buried church documents form one of the most vivid specific details in any St. Thomas Anglican church's history. The dedication to **St. Thomas the Apostle** (feast day **21 December**; **3 July** in some traditions) — the apostle who doubted then proclaimed "My Lord and my God" — is the parish-name dedication.
 
 ## References
-- National Library of Jamaica — *The History of St. Thomas*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf)
+- National Library of Jamaica — *The History of St. Thomas*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of St. Thomas*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

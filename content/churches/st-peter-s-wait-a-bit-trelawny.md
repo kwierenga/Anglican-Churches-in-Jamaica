@@ -38,4 +38,4 @@ St. Peter's is a small country church. No substantive architectural record has b
 - Cockpit Country — Trelawny interior: [cockpitcountry.com](https://cockpitcountry.com/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
-- National Library of Jamaica — *The History of Trelawny*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)
+- National Library of Jamaica — *The History of Trelawny*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)

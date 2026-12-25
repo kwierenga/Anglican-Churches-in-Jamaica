@@ -20,7 +20,7 @@ St. Philip's is in the **Portland deanery** of the Diocese's **Kingston Region**
 The name **Bangor Ridge** may be one of several Welsh- or Irish-associated place names in Jamaica, alongside many Scottish names, reflecting the diverse origins of the colonial settlers who named estates across the island. The dedication to **St. Philip the Apostle** — one of the Twelve, traditionally martyred at Hierapolis (feast day **1 May** in the Anglican calendar, jointly with St. James the Less) — is found at several other Jamaican Anglican churches.
 
 ## References
-- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
+- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - Wikipedia — Lorenzo Dow Baker: [en.wikipedia.org/wiki/Lorenzo_Dow_Baker](https://en.wikipedia.org/wiki/Lorenzo_Dow_Baker)

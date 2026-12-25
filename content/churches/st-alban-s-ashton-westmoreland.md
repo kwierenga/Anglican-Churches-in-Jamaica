@@ -40,7 +40,7 @@ No architectural description of St. Alban's has been found in public sources; th
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 6 — Colonial Church Union.
 - National Library of Jamaica — *The History of Westmoreland* (1722 sugar census; 1854 estate decline)
-- Wikipedia — Bethel Town (former slave village): [en.wikipedia.org](https://en.wikipedia.org/wiki/Bethel_Town): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
+- Wikipedia — Bethel Town (former slave village): [en.wikipedia.org](https://en.wikipedia.org/wiki/Bethel_Town): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Gleaner — Historic landmarks out west among Melissa's many victims (7 Nov 2025): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/lead-stories/20251107/historic-landmarks-out-west-among-melissas-many-victims)
 

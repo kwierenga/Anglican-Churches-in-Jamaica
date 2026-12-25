@@ -34,7 +34,7 @@ St. Stephen's Cambridge is one of the cure churches of the St. Mary's Montpelier
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 6 — Colonial Church Union.
-- National Library of Jamaica — *The History of St. James*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
+- National Library of Jamaica — *The History of St. James*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Wikipedia — Cambridge, Jamaica (St. Stephen's Anglican town context): [en.wikipedia.org](https://en.wikipedia.org/wiki/Cambridge,_Jamaica)
 - JN Foundation / Jenny Jemmott — *Parish History of St. James* (Cambridge estate; Anglican church by 1870, seating 150; Anglican school by 1873; railway 1894): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)

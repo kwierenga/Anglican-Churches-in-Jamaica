@@ -26,7 +26,7 @@ St. Dorothy's belongs to the Old Harbour cure, in the St. Catherine Deanery of t
 The Fullers' gift of land makes St. Dorothy's one of the earliest documented Anglican foundations in Jamaica. Its dedication — to St. Dorothy of Caesarea, a fourth-century virgin martyr whose feast day is 6 February — is uncommon in Anglican practice; the church simply carries the name of its old parish. The old parish of St. Dorothy was absorbed into St. Catherine in 1867 under Law 20, a reorganisation which reduced Jamaica's parishes from 22 to 14.
 
 ## References
-- National Library of Jamaica — The History of St. Catherine (Fuller land donation 1681; 1867 Law 20 reorganisation): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — The History of St. Catherine (Fuller land donation 1681; 1867 Law 20 reorganisation): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
 - Frank Cundall, *Historic Jamaica* (London: West India Committee, 1915), pp. 128–131 — parish of St. Dorothy (1675), the Fullers' gift, rectors, the "barn", belfry, chancel, monuments.
 - Jamaica National Heritage Trust — St. Dorothy's Anglican: [jnht.com](https://jnht.com/site_st_dorothys_anglican.php)
 - Diocese of Jamaica & The Cayman Islands — Kingston Region directory (Old Harbour cure): [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=633)

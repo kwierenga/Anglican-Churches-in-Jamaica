@@ -39,4 +39,4 @@ St. Barnabas' is served from Clark's Town, with St. Mark's, Rio Bueno and St. Ma
 - Jamaica Information Service — Trelawny Heritage Sites: [jis.gov.jm](https://jis.gov.jm/information/jamaica-heritage-sites/trelawny-heritage-sites/)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- National Library of Jamaica — *The History of Trelawny*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)
+- National Library of Jamaica — *The History of Trelawny*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)

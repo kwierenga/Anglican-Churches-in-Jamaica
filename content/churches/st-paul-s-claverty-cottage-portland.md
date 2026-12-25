@@ -18,7 +18,7 @@ St. Paul's is listed as a chapel-of-ease ("Claverty Cottage C/E") in the **Portl
 The name **Claverty Cottage** is among the more distinctive community names in Portland, one of many unusual estate-derived names preserved in the parish's human geography. The dedication to **St. Paul** — the Apostle to the Gentiles, commemorated on **25 January** (his conversion) and with St. Peter on **29 June** — is one of the great Anglican dedications.
 
 ## References
-- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
+- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - Wikipedia — Lorenzo Dow Baker: [en.wikipedia.org/wiki/Lorenzo_Dow_Baker](https://en.wikipedia.org/wiki/Lorenzo_Dow_Baker)

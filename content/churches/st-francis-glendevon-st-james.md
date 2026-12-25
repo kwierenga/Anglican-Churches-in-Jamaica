@@ -41,6 +41,6 @@ The diocesan directory (Montego Bay Region, St. James Deanery) lists St. Francis
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 6.
-- National Library of Jamaica — *The History of St. James*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
+- National Library of Jamaica — *The History of St. James*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaican Ancestral Records — St. James parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-james-2/)

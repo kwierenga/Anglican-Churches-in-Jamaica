@@ -37,7 +37,7 @@ Hurricane Melissa made landfall near New Hope in Westmoreland on **28 October 20
 - National Library of Jamaica Digital Collection — "Church in Kew Park" (photograph, March 1931): [nljdigital.nlj.gov.jm](https://nljdigital.nlj.gov.jm/items/show/8334)
 - Frank Cundall, *Historic Jamaica* (London, 1915), p. 368 — soldier's tomb near Kew Park: [archive.org](https://archive.org/details/cu31924020417527)
 - *Living Church* — "Hurricane Melissa Flattens Jamaican Churches" (6 Nov 2025; about 50 diocesan church buildings destroyed or significantly damaged): [livingchurch.org](https://livingchurch.org/news/news-anglican-communion/hurricane-melissa-flattens-jamaican-churches/)
-- National Library of Jamaica — *The History of Westmoreland* (Rat Trap naming tradition; 1912 hurricane): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
+- National Library of Jamaica — *The History of Westmoreland* (Rat Trap naming tradition; 1912 hurricane): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 
 ## Recent coverage

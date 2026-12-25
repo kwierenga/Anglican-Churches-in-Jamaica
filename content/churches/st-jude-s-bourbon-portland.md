@@ -18,7 +18,7 @@ Bourbon is in the **Portland deanery** of the Diocese's **Kingston Region**; the
 **St. Jude** is invoked in Catholic and Anglican tradition as the **patron of difficult and desperate causes** (feast day **28 October**) — a dimension of the saint's intercessory role that resonates across Jamaica's rural communities who have faced repeated hurricane devastation across the centuries. The community name **Bourbon** is drawn from the French royal house, suggesting a French-Caribbean estate-naming connection — Bourbon was also the colonial name of Réunion in the Indian Ocean — and may reflect the influence of French settlers or estate proprietors on Jamaica's eastern parishes.
 
 ## References
-- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
+- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region (Portland deanery, Fellowship cure): [anglicandioceseja.org](https://www.anglicandioceseja.org/contact-us/churches-by-parish/kingston-region/)
 - Wikipedia — Lorenzo Dow Baker: [en.wikipedia.org/wiki/Lorenzo_Dow_Baker](https://en.wikipedia.org/wiki/Lorenzo_Dow_Baker)

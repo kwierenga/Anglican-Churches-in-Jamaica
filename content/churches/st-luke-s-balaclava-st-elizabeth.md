@@ -36,7 +36,7 @@ The dedication to St. Luke — the physician, companion of Paul, traditionally a
 - Radio Jamaica — Remembering Balaclava Train Crash: [radiojamaicanewsonline.com](http://radiojamaicanewsonline.com/local/remembering-balaclava-train-crash)
 - Jamaica National Heritage Trust — Kendal Railway Tragedy (comparative context): [jnht.com/site_kendal_railway_tragedy.php](http://www.jnht.com/site_kendal_railway_tragedy.php)
 - JN Foundation / Jenny Jemmott — Parish History of St. Elizabeth (St Luke's built 1897; 1938 Balaclava derailment monument): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
-- National Library of Jamaica — The History of St. Elizabeth: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
+- National Library of Jamaica — The History of St. Elizabeth: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
 - Diocese of Jamaica and the Cayman Islands — "150 Years of 'Independence' — the Anglican Church Since 1870" (disestablishment funding figures): [anglicandioceseja.org](https://www.anglicandioceseja.org/?p=19210)
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - The Living Church — Hurricane Melissa Flattens Jamaican Churches: [livingchurch.org](https://livingchurch.org/news/news-anglican-communion/hurricane-melissa-flattens-jamaican-churches/)

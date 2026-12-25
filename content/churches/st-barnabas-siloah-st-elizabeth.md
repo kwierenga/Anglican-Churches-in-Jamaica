@@ -26,7 +26,7 @@ The dedication to St. Barnabas — born Joseph, a Levite from Cyprus, renamed "S
 
 ## References
 - JN Foundation / Jenny Jemmott — Parish History of St. Elizabeth (St. Barnabas' built 1820s; Rev. E. B. Key at Siloah by 1867): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
-- National Library of Jamaica — The History of St. Elizabeth: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
+- National Library of Jamaica — The History of St. Elizabeth: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Elizabeth.pdf)
 - 1900 Handbook of Jamaica — Clergy and Church (Rev. B. A. S. MacCalla, Lacovia and Siloah): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - 1891 Handbook of Jamaica — Anglican clergy (Siloah: Rev. A. A. Hedman, 688 members; Rev. E. B. Key, St. Silas, Troy): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - Jamaican Ancestral Records — St. Barnabas Anglican, Siloah: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-elizabeth-2/)

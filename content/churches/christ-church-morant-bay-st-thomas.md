@@ -39,7 +39,7 @@ The parish was originally "St. Thomas in the East" (to distinguish it from St. T
 - Clinton V. Black, *The Story of Jamaica* — standard history of the Morant Bay Rebellion
 - Diana Paton, *No Bond but the Law: Punishment, Race, and Gender in Jamaican State Formation, 1780–1870*
 - UK National Archives, Kew — Colonial Office correspondence for Jamaica (CO 137), including **CO 137/395, Governor Edward John Eyre to Edward Cardwell (Secretary of State for the Colonies), 20 November 1865**, the official despatch reporting the suppression of the Morant Bay Rebellion: [discovery.nationalarchives.gov.uk — CO 137](https://discovery.nationalarchives.gov.uk/details/r/C4328)
-- National Library of Jamaica — The History of St. Thomas (Stokes settlers, Krus lighthouse, 1965 centenary ceremony): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf)
+- National Library of Jamaica — The History of St. Thomas (Stokes settlers, Krus lighthouse, 1965 centenary ceremony): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.Thomas%20Final.pdf)
 - JN Foundation / Jenny Jemmott — Parish History of St. Thomas: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Jenny Jemmott, *A History of St. Thomas* (JN Foundation Parish History Project) — Church Corner church, 1880 and 1951 hurricanes, Anglican schools, Morant Point Lighthouse, "Queen's Advice": [PDF](https://www.parishhistoriesofjamaica.org/wp-content/uploads/2017/06/A-HISTORY-OF-ST.THOMAS-PARISH-HISTORYPROJECT-JN-FOUNDATION.pdf)
 - John A. Aarons (Diocesan Archivist), "Celebrating 350 Years of Anglican Ministry in Jamaica": [anglicandioceseja.org](https://www.anglicandioceseja.org/?p=3099)

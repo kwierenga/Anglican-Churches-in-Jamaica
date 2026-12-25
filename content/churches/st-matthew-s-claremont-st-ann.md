@@ -26,7 +26,7 @@ St. Matthew's lies in the **St. Ann Deanery** of the Montego Bay Region and has 
 The dedication to **St. Matthew** — the tax collector at Capernaum whom Jesus called with the words "Follow me" (Matthew 9:9), feast day **21 September** — is a story of transformation: from despised collaborator with the Roman authorities to apostle and evangelist. For a community of freed people building new lives after slavery, a patron saint whose story centres on being called out of one life into a wholly different one may have carried particular meaning.
 
 ## References
-- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
+- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
 - Jamaica National Heritage Trust — St. Ann heritage sites: [jnht.com/st_ann.php](http://www.jnht.com/st_ann.php)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region, St. Ann Deanery: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

@@ -37,7 +37,7 @@ St. Ann is the birthplace of **Marcus Garvey** — the only Jamaican parish capi
 - Jamaica National Heritage Trust — 32 Market Street (Marcus Garvey birthplace): [jnht.com/site_32_market_street.php](http://www.jnht.com/site_32_market_street.php)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
-- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
+- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Almanacs, 1865 and 1870 — Religious Denominations (rectors of St. Ann): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region, St. Ann Deanery: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)

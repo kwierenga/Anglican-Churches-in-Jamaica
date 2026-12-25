@@ -32,7 +32,7 @@ St. Augustine's is the cure church of the Coral Gardens cure in the Montego Bay 
 - St. Augustine's Church (Coral Gardens) — Facebook page: [facebook.com](https://www.facebook.com/staugustinecgja/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 6.
-- National Library of Jamaica — *The History of St. James* (Modyford 1664; 1738 Montego Bay free port; Sam Sharpe 1831): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
+- National Library of Jamaica — *The History of St. James* (Modyford 1664; 1738 Montego Bay free port; Sam Sharpe 1831): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero); 2017 apology to the Rastafarian community after the 1963 Coral Gardens incident: [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - JN Foundation / Jenny Jemmott — *Parish History of St. James* (Coral Gardens about ten miles east of Montego Bay; 1963 incident): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Synod Journals 2015 and 2017 (Coral Gardens cure clergy): [anglicandioceseja.org](https://www.anglicandioceseja.org/)

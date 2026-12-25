@@ -30,7 +30,7 @@ Christ Church lies in the St. Ann Deanery of the Montego Bay Region. The diocesa
 Moneague's location near the **Moneague Lake** — a seasonal water body that periodically appears and disappears — has long given the town a reputation for unusual hydrology. The **Moneague Training Camp** is a Jamaica Defence Force training facility, said to have been first developed by the British for the West India Regiment; no record of a formal link between the camp and Christ Church has been found.
 
 ## References
-- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
+- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
 - Jamaica National Heritage Trust — St. Ann heritage sites: [jnht.com/st_ann.php](http://www.jnht.com/st_ann.php)
 - Wikipedia — Sevilla la Nueva: [en.wikipedia.org/wiki/Sevilla_la_Nueva_(Jamaica)](https://en.wikipedia.org/wiki/Sevilla_la_Nueva_(Jamaica))
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region, St. Ann Deanery: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)

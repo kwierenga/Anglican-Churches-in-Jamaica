@@ -35,4 +35,4 @@ Porus is one of the commercial centres of central Jamaica, on the A2 where the r
 - Diocese of Jamaica & The Cayman Islands — Mandeville Region directory: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=634)
 - Wikipedia — Porus, Jamaica: [en.wikipedia.org](https://en.wikipedia.org/wiki/Porus,_Jamaica)
 - 1900 Handbook of Jamaica — Clergy and Church (Porus and Chantilly under W. Lund): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- National Library of Jamaica — The History of Manchester: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
+- National Library of Jamaica — The History of Manchester: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)

@@ -26,4 +26,4 @@ Auchtembeddie is one of the most distinctively Scottish place names in Jamaica. 
 - Diocese of Jamaica & The Cayman Islands — Mandeville Region directory (St. Elizabeth Deanery, St. Luke's Balaclava cure): [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=634)
 - Jamaican Ancestral Records — Manchester parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/manchester-2/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- National Library of Jamaica — The History of Manchester: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
+- National Library of Jamaica — The History of Manchester: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)

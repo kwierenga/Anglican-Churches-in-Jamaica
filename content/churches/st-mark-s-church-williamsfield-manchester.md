@@ -33,5 +33,5 @@ St. Mark's Williamsfield does not appear as a separate entry in the current Mand
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - Jamaican Ancestral Records — Manchester parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/manchester-2/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- National Library of Jamaica — *The History of Manchester* (Pioneer Chocolate Factory; High Mountain Coffee Factory at Williamsfield; 1957 Alcan bauxite; 1957 Kendal train wreck): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
+- National Library of Jamaica — *The History of Manchester* (Pioneer Chocolate Factory; High Mountain Coffee Factory at Williamsfield; 1957 Alcan bauxite; 1957 Kendal train wreck): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

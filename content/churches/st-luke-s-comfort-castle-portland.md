@@ -26,7 +26,7 @@ St. Luke's is in the **Portland deanery** of the Diocese's **Kingston Region**, 
 The dedication to **St. Luke** — physician and evangelist, whose feast day is **18 October** — is a widespread Anglican dedication. Comfort Castle lies upriver of the **bamboo-rafting** tourism that Errol Flynn popularised on the Rio Grande, its communities maintaining their own deep-rooted agricultural and Maroon-adjacent community traditions.
 
 ## References
-- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
+- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - Wikipedia — Lorenzo Dow Baker: [en.wikipedia.org/wiki/Lorenzo_Dow_Baker](https://en.wikipedia.org/wiki/Lorenzo_Dow_Baker)

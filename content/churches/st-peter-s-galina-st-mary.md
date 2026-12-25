@@ -38,4 +38,4 @@ The dedication to **St. Peter the apostle** — chief of the twelve, traditional
 - Jamaican Ancestral Records — St. Mary parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-mary-2/)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- National Library of Jamaica — *History of St. Mary*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/)
+- National Library of Jamaica — *History of St. Mary*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/)

@@ -26,7 +26,7 @@ Within the diocesan structure, St. Andrew's is part of the **St. Ann Deanery** i
 **Prickly Pole** is named for the prickly pole palm, which according to the National Library of Jamaica's place-name notes "once grew plentifully here". The fragility of the area's infrastructure was shown when a section of the Prickly Pole road gave way under a truck, killing its driver (reported by IRIE FM). The dedication to **St. Andrew the apostle** (feast day **30 November**) — patron of Scotland — may reflect the significant Scottish presence in the colonial-era plantation economy.
 
 ## References
-- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
+- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
 - Jamaica National Heritage Trust — St. Ann heritage sites: [jnht.com/st_ann.php](http://www.jnht.com/st_ann.php)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region, St. Ann Deanery: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

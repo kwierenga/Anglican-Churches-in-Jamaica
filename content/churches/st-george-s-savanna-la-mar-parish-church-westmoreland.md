@@ -31,7 +31,7 @@ The 3 October 1780 hurricane and tidal wave remains among the deadliest natural 
 - Diocese of Jamaica and the Cayman Islands — St. George's Church, 95 Great George Street: [anglicandioceseja.org](https://www.anglicandioceseja.org/st-georges-church-95-great-george-street-savanna-la-mar-westmoreland)
 - Caribbean National Weekly — Custos Rev. Hartley Perrin on post-Melissa Westmoreland: [caribbeannationalweekly.com](https://www.caribbeannationalweekly.com/news/westmoreland-in-ruins-custos-rev-hartley-perrin-shares-harrowing-scenes-after-hurricane-melissa/)
 - Jamaica Gleaner — The disaster that erased Savanna-la-Mar (5 Feb 2026): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/news/20260205/disaster-erased-savanna-la-mar)
-- National Library of Jamaica — The History of Westmoreland (parish formation, capital history, 1748/1780/1912 hurricanes): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
+- National Library of Jamaica — The History of Westmoreland (parish formation, capital history, 1748/1780/1912 hurricanes): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
 - Frank Cundall, *Historic Jamaica* (London, 1915), pp. 346–348, 366–367 — the 1744 and 1780 hurricanes, the 1797 foundation-stone inscription, the list of rectors, and the present building: [archive.org](https://archive.org/details/cu31924020417527)
 - *Handbook of Jamaica* 1900 — Clergy and Church (C. H. Davis, Sav.-la-Mar): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region (Westmoreland Deanery cures): [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)

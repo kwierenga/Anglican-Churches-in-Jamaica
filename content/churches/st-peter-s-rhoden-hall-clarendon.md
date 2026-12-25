@@ -34,6 +34,6 @@ The dedication to **St. Peter** — the fisherman whom Jesus called to be "the r
 - Wikipedia — Kellits, Jamaica (Kellet name origin): [en.wikipedia.org](https://en.wikipedia.org/wiki/Kellits,_Jamaica)
 - National Library of Jamaica — *Place Names of Clarendon* (Kellits/Kellets): [nlj.gov.jm](https://nlj.gov.jm/wp-content/uploads/2025/11/Place_Names_of_Clarendon.pdf)
 - *Handbook of Jamaica* (1900) — Clarendon clergy with "10 Mission Stations": [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
-- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
+- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

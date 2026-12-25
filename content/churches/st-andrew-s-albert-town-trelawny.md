@@ -34,4 +34,4 @@ St. Andrew's is dated 1868 and is said to have been the last Anglican church bui
 - D. L. Ogilvie, *History of the Parish of Trelawny*, part 7 ("Albert Town Church, St. Silas": Vestry grants of 1847, contracts of 1864, Rev. H. S. Lynch): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/histre07.htm)
 - 1900 Handbook of Jamaica — Clergy and Church (J. R. M. Cass, Albert Town and 4 Mission Stations): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - Diocese of Jamaica and the Cayman Islands — Mandeville Region (Manchester Deanery, Albert Town cure): [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=634)
-- National Library of Jamaica — The History of Trelawny: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)
+- National Library of Jamaica — The History of Trelawny: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)

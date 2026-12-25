@@ -20,7 +20,7 @@ St. Stephen's is served within the **Portland deanery** of the diocese's Kingsto
 **St. Margaret's Bay** is one of several small named bays along Portland's north coast, each with its own distinct community character. The Bay's name is one of many saints' names in Jamaica's colonial geography. The dedication to **St. Stephen** — proto-martyr of the Christian church, stoned to death in Jerusalem (Acts 7), feast day **26 December** — is shared with several other Jamaican Anglican churches.
 
 ## References
-- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
+- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - Wikipedia — Lorenzo Dow Baker: [en.wikipedia.org/wiki/Lorenzo_Dow_Baker](https://en.wikipedia.org/wiki/Lorenzo_Dow_Baker)

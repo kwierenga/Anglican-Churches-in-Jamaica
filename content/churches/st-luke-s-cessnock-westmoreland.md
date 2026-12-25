@@ -33,6 +33,6 @@ No architectural description of St. Luke's has been found in public sources.
 - Jamaica Almanacs 1865 and 1870 — Religious Denominations (Rev. Henry Clarke, Grange Hill): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/)
 - Diocese of Jamaica and the Cayman Islands — Hurricane Melissa 2025: [anglicandioceseja.org](https://www.anglicandioceseja.org/hurricane-melissa-2025/)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 6 — Colonial Church Union.
-- National Library of Jamaica — *The History of Westmoreland* (Rev. Henry Clarke and the 1874 Westmoreland Building Society; 1912 hurricane; 1938 Frome riots): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
+- National Library of Jamaica — *The History of Westmoreland* (Rev. Henry Clarke and the 1874 Westmoreland Building Society; 1912 hurricane; 1938 Frome riots): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Jamaica Gleaner — Historic landmarks out west among Melissa's many victims (7 Nov 2025): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/lead-stories/20251107/historic-landmarks-out-west-among-melissas-many-victims)

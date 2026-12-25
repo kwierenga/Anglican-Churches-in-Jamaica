@@ -23,5 +23,5 @@ The spelling "Goffe", sometimes attached to this entry, has no source; Glengoffe
 - Diocese of Jamaica & The Cayman Islands — Kingston Region directory (Goba not listed): [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=633)
 - OpenStreetMap — Gobay hamlet: [openstreetmap.org/node/7064988985](https://www.openstreetmap.org/node/7064988985)
 - Jamaican Ancestral Records — St. Catherine parish index: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-catherine-2/)
-- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — *The History of St. Catherine*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).

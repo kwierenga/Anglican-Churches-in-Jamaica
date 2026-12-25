@@ -34,7 +34,7 @@ The diocesan directory (Montego Bay Region, St. James Deanery) lists St. Luke's,
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 6 — Colonial Church Union.
-- National Library of Jamaica — *The History of St. James*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
+- National Library of Jamaica — *The History of St. James*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - JN Foundation / Jenny Jemmott — Parish History of St. James (Vaughansfield estate, 1831 and 1840s): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - OpenStreetMap / GeoNames — Vaughansfield, Maroon Town, St. James: [openstreetmap.org](https://www.openstreetmap.org/node/7064204211)

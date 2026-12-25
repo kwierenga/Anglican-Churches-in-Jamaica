@@ -37,5 +37,5 @@ No architectural description of St. James' has been found in public sources; the
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - 1891 Handbook of Jamaica — Anglican clergy: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
-- National Library of Jamaica — *The History of Manchester* (Act 55 George III, 1814 founding; Mandeville 1816; St. Mark's 1820; 1831 Rebellion organ-loft jail; **1957 Kendal train wreck — explicitly placed in Manchester**): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
+- National Library of Jamaica — *The History of Manchester* (Act 55 George III, 1814 founding; Mandeville 1816; St. Mark's 1820; 1831 Rebellion organ-loft jail; **1957 Kendal train wreck — explicitly placed in Manchester**): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Manchester.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

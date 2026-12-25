@@ -38,6 +38,7 @@ export default function History() {
             { id: 'colonial', label: 'Colonial Era' },
             { id: 'slavery', label: 'Slavery' },
             { id: 'emancipation', label: 'Emancipation' },
+            { id: 'disestablishment', label: 'Disestablishment' },
             { id: 'diocese', label: 'Diocese' },
             { id: 'independence', label: 'Independence' },
             { id: 'today', label: 'Today' },
@@ -194,6 +195,50 @@ export default function History() {
               The Morant Bay Rebellion of 1865, led by Paul Bogle &mdash; a Baptist deacon &mdash; and the
               subsequent brutal suppression ordered by Governor Eyre, shook the colonial establishment and led
               to Jamaica becoming a Crown Colony under direct British rule.
+            </p>
+          </div>
+        </section>
+
+        {/* Disestablishment — Ellis, The Diocese of Jamaica (1913), ch. IX–XII;
+            Handbook of Jamaica (1891), "The Church of England in Jamaica". */}
+        <section id="disestablishment">
+          <p className="text-xs font-semibold tracking-widest text-crimson-mid uppercase mb-2">1866 &ndash; 1916</p>
+          <h2 className="font-heading text-3xl font-bold text-crimson mb-1">
+            Disestablishment and the Voluntary Church
+            <span className="block w-16 h-[3px] bg-gold mt-3 mb-6" />
+          </h2>
+          <div className="font-body text-lg leading-relaxed text-gray-700 space-y-4">
+            <p>
+              For two centuries the Church of England in Jamaica was the established church: its rectors and
+              curates were paid from public funds under a succession of Clergy Acts, and the Governor presented
+              to its livings. The last Clergy Act, renewed in 1858 for eleven years, was due to expire at the end
+              of 1869. When Crown Colony government replaced the planter Assembly in 1866, the new Governor,
+              Sir John Peter Grant, left every vacancy unfilled while its future was decided. Between 1866 and
+              1870 the number of state-paid clergy fell from ninety-two to fifty-five.
+            </p>
+            <p>
+              On 7 December 1869 Grant told Reginald Courtenay, Bishop of Kingston, that the Act would not be
+              renewed. The Church was disestablished in fact in January 1870, and in law that June, by Law 30
+              of 1870, which &ldquo;regulated the disestablishment and the gradual disendowment of the Church of
+              England in this Island.&rdquo; Clergy already on the establishment kept their state stipends until
+              death or retirement; every vacancy after them fell to the voluntary Church to fill. The historian of the diocese, J.&nbsp;B.&nbsp;Ellis,
+              thought the old elected Assembly would never have consented to it. Barbados, which kept its
+              Assembly, refused the Colonial Office&rsquo;s proposals, and its church remained established.
+            </p>
+            <p>
+              The Church organised itself at once. On 13 January 1870 its first Synod met in Kingston &mdash;
+              forty-seven clergy, twenty-seven lay representatives and twelve laymen invited by the Bishop &mdash;
+              and began drawing up the constitution and canons of a self-governing church. A second Synod that
+              September created the Incorporated Lay Body to hold church property, alongside a Diocesan Financial
+              Board to manage the funds congregations now raised for themselves. Within ten years the clergy had
+              grown again from fifty-five to seventy-five, forty-four of them maintained by voluntary contributions.
+            </p>
+            <p>
+              In July 1880 a special Synod elected <strong>Enos Nuttall</strong>, who as secretary of the Financial
+              Board had built the new system of church finance, as bishop. In his episcopate (1880&ndash;1916) the
+              stations of the Jamaica Church of England Home and Foreign Missionary Society, founded by Courtenay
+              in 1861 &mdash; twenty-six at disestablishment, and still twenty-six in 1880 &mdash; grew to 122 by
+              1913, several of them the beginnings of country churches.
             </p>
           </div>
         </section>

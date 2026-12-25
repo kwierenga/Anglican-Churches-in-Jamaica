@@ -35,7 +35,7 @@ The All Saints' dedication — commemorating the full company of recognised and 
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - 1891 Handbook of Jamaica — Arthur's Seat (W. E. Evelyn, 380 members) and Good Hope: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - Diocese of Jamaica and the Cayman Islands — *Synod Journal* 2015 (clergy directory: W. C. Lindsay, W. B. Willis)
-- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
+- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Crofts Hill area profile: [my-island-jamaica.com](https://www.my-island-jamaica.com/crofts-hill-area-of-clarendon.html)

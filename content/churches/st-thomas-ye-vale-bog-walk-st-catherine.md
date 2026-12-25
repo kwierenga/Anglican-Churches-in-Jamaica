@@ -41,4 +41,4 @@ The Rio Cobre gorge at Bog Walk is one of Jamaica's most dramatic inland landsca
 - Jamaican Ancestral Records — St. Thomas Ye Vale, Bog Walk: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/st-catherine-2/st-thomas-ye-vale-anglican-church-road-bog-walk-st-catherine/)
 - Find a Grave — St. Thomas Ye Vale Anglican Church Cemetery: [findagrave.com](https://www.findagrave.com/cemetery/2745252/st-thomas-ye-vale-anglican-church-cemetery)
 - Diocese of Jamaica & The Cayman Islands — Kingston Region directory (Linstead cure): [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=633)
-- National Library of Jamaica — The History of St. Catherine: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)
+- National Library of Jamaica — The History of St. Catherine: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St%20%20Catherine%20.pdf)

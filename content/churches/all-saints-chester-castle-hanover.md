@@ -43,7 +43,7 @@ All Saints' is part of the **St. Mary's Montpelier Cure**, served by Rev. **Don 
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 6 — Colonial Church Union.
 - Diocese of Jamaica and the Cayman Islands — Synod Journals 2015 and 2017 (Don T. Lewis, Rector Montpelier Cure 2012; supplementary ministers): [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - JN Foundation / Jenny Jemmott — Parish History of St. James (Montpelier church school): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
-- National Library of Jamaica — *The History of St. James*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
+- National Library of Jamaica — *The History of St. James*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20James.pdf)
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
 - Wikipedia — Hanover Parish (established 12 November 1723 from parts of Westmoreland and St. James): [en.wikipedia.org/wiki/Hanover_Parish](https://en.wikipedia.org/wiki/Hanover_Parish)
 - Wikipedia — Charles Ellis, 1st Baron Seaford (146 enslaved people on Shettlewood Pen): [en.wikipedia.org](https://en.wikipedia.org/wiki/Charles_Ellis,_1st_Baron_Seaford)

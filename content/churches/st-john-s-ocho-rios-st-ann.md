@@ -28,7 +28,7 @@ St. John's is part of the **St. Ann Deanery** in the Diocese's Montego Bay Regio
 **Ocho Rios** developed from a small fishing village into Jamaica's major north-coast tourism centre during the second half of the 20th century, with cruise ships, hotels, and attractions like Dunn's River Falls drawing millions of visitors. St. John's stands in the middle of this transformed town. The dedication to **St. John** — either the Evangelist (feast 27 December) or the Baptist (24 June) — is one of the most common Anglican dedications.
 
 ## References
-- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
+- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
 - Jamaica National Heritage Trust — St. Ann heritage sites: [jnht.com/st_ann.php](http://www.jnht.com/st_ann.php)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region, St. Ann Deanery: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

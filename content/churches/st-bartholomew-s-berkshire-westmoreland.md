@@ -29,5 +29,5 @@ St. Bartholomew's is a mission of the **St. Michael's, Kew Park** cure in the Mo
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913), ch. 6 — Colonial Church Union and chapel destruction in Sav.-la-Mar.
 - Jamaica Information Service — Samuel Sharpe (National Hero, 1831 Rebellion): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
-- National Library of Jamaica — *The History of Westmoreland* (1722 sugar census; Beckfords; Sav-la-Mar founding c.1730): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
+- National Library of Jamaica — *The History of Westmoreland* (1722 sugar census; Beckfords; Sav-la-Mar founding c.1730): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
 - Jamaica Gleaner — Historic landmarks out west among Melissa's many victims (7 Nov 2025): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/lead-stories/20251107/historic-landmarks-out-west-among-melissas-many-victims)

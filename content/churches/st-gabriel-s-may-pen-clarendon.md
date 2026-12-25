@@ -34,7 +34,7 @@ The Archangel Gabriel's dedication is relatively uncommon in Jamaica's Anglican 
 - Jamaican Ancestral Records — St Gabriel's Anglican, May Pen: [jamaicanancestralrecords.com](https://jamaicanancestralrecords.com/parishes-2/clarendon-2/st-gabriels-anglican-may-pen-clarendon/)
 - Diocese of Jamaica and the Cayman Islands — St. Gabriel's Church, 10 Church Street, May Pen: [anglicandioceseja.org](https://www.anglicandioceseja.org/?attachment_id=893)
 - Jamalco — History (bauxite and alumina in Clarendon): [jamalco.com/history](https://www.jamalco.com/history/)
-- National Library of Jamaica — The History of Clarendon (May Pen named after Rev. William May; 1867 Law 20 Clarendon/Vere merger; 1962 mayoral status): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
+- National Library of Jamaica — The History of Clarendon (May Pen named after Rev. William May; 1867 Law 20 Clarendon/Vere merger; 1962 mayoral status): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
 - Frank Cundall, *Historic Jamaica* (London, 1915), p. 395 — Lime Savannah Chapel (now St. Gabriel's) took the place of the Cross Church: [archive.org](https://archive.org/details/cu31924020417527)
 - *Handbook of Jamaica* (1891) — St. Gabriel's: 205 members, J. D. Hunt: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - National Library of Jamaica Digital Collection — "Clarendon Parish Church, May Pen" (photograph, March 1931): [nljdigital.nlj.gov.jm](https://nljdigital.nlj.gov.jm/items/show/2517)

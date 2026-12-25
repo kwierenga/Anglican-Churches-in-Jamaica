@@ -26,7 +26,7 @@ St. Mark's belongs to the **St. Ann Deanery** of the Montego Bay Region and is a
 The dedication to **St. Mark** — the Evangelist, author of the shortest of the four Gospels (feast day **25 April**) — is shared with the parish church of Manchester at Mandeville and several other Jamaican Anglican churches. The name **Chester** was probably transferred from the city in north-west England, in the way many Jamaican estates took English place names.
 
 ## References
-- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
+- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
 - Jamaica National Heritage Trust — St. Ann heritage sites: [jnht.com/st_ann.php](http://www.jnht.com/st_ann.php)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region, St. Ann Deanery: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

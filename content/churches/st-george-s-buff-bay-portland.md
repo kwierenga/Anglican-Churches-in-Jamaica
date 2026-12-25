@@ -22,7 +22,7 @@ St. George's heads one of the four cures of the **Portland deanery** in the Dioc
 Buff Bay's position at the mouth of the **Buff Bay River** makes it one of the more flood-prone communities on Portland's north coast. The river can overflow during the extraordinary rainfall events that Portland experiences during hurricane passages. The dedication to **St. George** — patron saint of England, with a feast day on **23 April** — here also matches the name of the old parish of St. George, of which Buff Bay was the capital.
 
 ## References
-- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
+- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - Wikipedia — Lorenzo Dow Baker: [en.wikipedia.org/wiki/Lorenzo_Dow_Baker](https://en.wikipedia.org/wiki/Lorenzo_Dow_Baker)

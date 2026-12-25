@@ -38,4 +38,4 @@ St. Barnabas' is served from Albert Town, with Troy, Wait-a-Bit and Craighead; R
 - Mapcarta — Warsop, Trelawny (elevation data): [mapcarta.com](https://mapcarta.com/19321916)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)
-- National Library of Jamaica — *The History of Trelawny*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)
+- National Library of Jamaica — *The History of Trelawny*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)

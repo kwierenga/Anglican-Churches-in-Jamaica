@@ -33,4 +33,4 @@ Rev. Henry Clarke, rector by 1869, founded the Westmoreland Building Society in 
 - Jamaica Information Service — "Grange Hill Primary School Celebrates 100 Years": [jis.gov.jm](https://jis.gov.jm/)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
 - UCL Legacies of British Slavery — Glen Islay (Knight v Wedderburn): [ucl.ac.uk/lbs](https://www.ucl.ac.uk/lbs/)
-- National Library of Jamaica — The History of Westmoreland (Rev. Henry Clarke founded Westmoreland Building Society 1874): [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
+- National Library of Jamaica — The History of Westmoreland (Rev. Henry Clarke founded Westmoreland Building Society 1874): [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)

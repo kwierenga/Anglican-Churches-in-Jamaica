@@ -37,4 +37,4 @@ The *Knight v. Wedderburn* case (1778) — brought by an enslaved servant of Gle
 - Jamaica Almanacs 1865 and 1870 — Religious Denominations (Rev. Henry Clarke, Grange Hill): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/)
 - 1891 Handbook of Jamaica — Anglican clergy (no Grange record): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/hclergy1.htm)
 - Church of England Clergy in Jamaica: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Members/bclergy.htm)
-- National Library of Jamaica — The History of Westmoreland: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)
+- National Library of Jamaica — The History of Westmoreland: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Westmoreland.pdf)

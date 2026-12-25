@@ -24,7 +24,7 @@ St. Mark's is in the **Portland deanery** of the Diocese's **Kingston Region**, 
 **Boston Bay's** claim to be the home of Jamaican jerk cooking gives this small community an outsized international reputation. The **jerk pits at Boston Bay** are a major attraction for visitors driving the coastal road through Portland. The dedication to **St. Mark** — the Evangelist (feast day **25 April**) — is shared with the Manchester parish church at Mandeville.
 
 ## References
-- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
+- National Library of Jamaica — *The History of Portland*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Portland%20Final.pdf)
 - JN Foundation / Jenny Jemmott — *Parish History of Portland*: [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
 - Diocese of Jamaica and the Cayman Islands — Kingston Region: [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - Wikipedia — Lorenzo Dow Baker: [en.wikipedia.org/wiki/Lorenzo_Dow_Baker](https://en.wikipedia.org/wiki/Lorenzo_Dow_Baker)

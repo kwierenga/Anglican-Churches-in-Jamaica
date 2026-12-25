@@ -28,7 +28,7 @@ As a mission within the **St. Ann's Bay Cure**, St. Agnes is served by the recto
 St. Agnes stands in a historic landscape, near the **Seville Heritage Park**, which encompasses the site of the first Spanish settlement and the later British sugar works. The dedication to **St. Agnes** — the early-fourth-century Roman martyr (feast day **21 January**) — is uncommon in Jamaica; the Diocese has two others, at Salisbury in St. Ann and at Grange in Hanover.
 
 ## References
-- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
+- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
 - Jamaica National Heritage Trust — St. Ann heritage sites: [jnht.com/st_ann.php](http://www.jnht.com/st_ann.php)
 - Wikipedia — Sevilla la Nueva: [en.wikipedia.org/wiki/Sevilla_la_Nueva_(Jamaica)](https://en.wikipedia.org/wiki/Sevilla_la_Nueva_(Jamaica))
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region, St. Ann Deanery: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)

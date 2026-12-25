@@ -28,7 +28,7 @@ The diocesan directory lists St. Mark's as the head of the Brown's Town cure in 
 The church's founder, **Hamilton Brown**, recruited Irish migrants to Jamaica in the 1830s and has been claimed as an ancestor of the Harris family of Brown's Town — a connection that has drawn international genealogical interest. The **1832 destruction of the Brown's Town Baptist chapel** highlights the violent religious conflicts of the era, pitting planter-aligned Anglicans against nonconformist churches sympathetic to the freedom movement. St. Mark's is an example of a congregation that continues to worship in a church founded by a slave-owner whose grave lies in its yard. The dedication to **St. Mark** — the Evangelist, author of the shortest of the four Gospels (feast **25 April**) — is shared with the Manchester parish church at Mandeville.
 
 ## References
-- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
+- National Library of Jamaica — *The History of St. Ann*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20St.%20Ann.pdf)
 - Jamaica National Heritage Trust — St. Ann heritage sites: [jnht.com/st_ann.php](http://www.jnht.com/st_ann.php)
 - Diocese of Jamaica and the Cayman Islands — Montego Bay Region, St. Ann Deanery: [anglicandioceseja.org](https://www.anglicandioceseja.org/?page_id=648)
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)

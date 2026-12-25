@@ -34,6 +34,6 @@ The dedication to **St. Andrew the apostle** — patron saint of Scotland and br
 - 1900 Handbook of Jamaica — Clergy and Church listings: [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
 - Jamalco — History (bauxite and alumina in Clarendon): [jamalco.com/history](https://www.jamalco.com/history/)
 - Wikipedia — Clarendon Parish, Jamaica (Portland Point / Rocky Point geography): [en.wikipedia.org](https://en.wikipedia.org/wiki/Clarendon_Parish,_Jamaica)
-- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
+- National Library of Jamaica — *The History of Clarendon*: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Clarendon.pdf)
 - J. B. Ellis, *The Diocese of Jamaica* (London: SPCK, 1913).
 - Jamaica Information Service — Samuel Sharpe (National Hero): [jis.gov.jm](https://jis.gov.jm/information/heroes/samuel-sharpe/)

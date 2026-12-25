@@ -26,7 +26,7 @@ The John Flaxman memorial to Sir Simon Clarke (1798) is believed to be the only 
 - Jamaica National Heritage Trust — Hanover Parish Church: [jnht.com/site_hanover_parish_church.php](http://www.jnht.com/site_hanover_parish_church.php)
 - Jamaican Heritage Renewal — Hanover Parish Church, Lucea: [jamaicanheritagerenewal.org](https://jamaicanheritagerenewal.org/the-parish-church-of-st-peter-lucea/)
 - Jamaica Gleaner — Historic landmarks out west among Melissa's many victims (7 Nov 2025): [jamaica-gleaner.com](https://jamaica-gleaner.com/article/lead-stories/20251107/historic-landmarks-out-west-among-melissas-many-victims)
-- National Library of Jamaica — The History of Hanover: [nlj.gov.jm](https://nlj.gov.jm/history-notes/History%20of%20Hanover.pdf)
+- National Library of Jamaica — The History of Hanover: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Hanover.pdf)
 - Diocese of Jamaica and the Cayman Islands — Synod Journal 2015 (290th anniversary; clergy list) and Synod Journal 2017 (Percival Lynch, Rector 1998–2015): [anglicandioceseja.org](https://www.anglicandioceseja.org/)
 - Diocese of Jamaica and the Cayman Islands — Hurricane Melissa 2025 (photo "Lucea, Hanover", parish church vestry): [anglicandioceseja.org](https://www.anglicandioceseja.org/hurricane-melissa-2025/)
 - 1891 and 1900 Handbooks of Jamaica — Anglican clergy (C. Davis, E. J. Thomas at Lucea): [jamaicanfamilysearch.com](https://www.jamaicanfamilysearch.com/Samples/handbk9.htm)
