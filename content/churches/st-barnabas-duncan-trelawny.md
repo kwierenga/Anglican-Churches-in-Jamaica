@@ -18,6 +18,8 @@ St. Barnabas' Anglican Church serves the town of **Duncans** on Trelawny's north
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. **Trelawny was among the most affected parishes**; the parish church at Falmouth and the cure church at Clark's Town both lost much of their roofs. The specific status of St. Barnabas' Duncans after Melissa has not been separately reported in public sources reviewed.
 
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Trelawny parish page](../../parish/trelawny/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
+
 ## Architecture
 No detailed architectural record has been identified in the public heritage sources reviewed.
 

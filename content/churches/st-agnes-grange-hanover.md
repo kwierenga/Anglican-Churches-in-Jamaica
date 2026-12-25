@@ -14,6 +14,8 @@ St. Agnes' at Grange is a mission church of the Hanover Deanery within the Monte
 
 **Foundation of St. Agnes', Grange.** The 1865 and 1870 Almanacs (which list clergy, not stations) place no clergyman at Grange, and the 1891 Handbook of Jamaica does not record Grange among the Hanover Anglican mission stations. St. Agnes' was therefore probably established after 1891 — perhaps during Bishop Enos Nuttall's expansion of mission stations across rural Jamaica (the Diocese grew from 26 rural stations in 1880 to **122 by 1913**). No founding date for the church has been verified. Grange lies in western Hanover, near Rock Spring and a few kilometres south-east of Green Island; it is not to be confused with the Grange in Westmoreland, whose St. James' church belongs to the Grange Hill cure.
 
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Hanover parish page](../../parish/hanover/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
+
 ## Architecture
 St. Agnes' has an associated cemetery, recorded on Find A Grave (one memorial listed). No architectural description of the church has been found in public sources.
 

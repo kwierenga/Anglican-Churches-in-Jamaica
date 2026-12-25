@@ -18,6 +18,8 @@ St. Silas' Anglican Church serves Troy, a community in the southern interior of 
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. **Trelawny was among the most affected parishes**. The specific status of St. Silas' Troy after Melissa has not been separately reported in public sources reviewed.
 
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Trelawny parish page](../../parish/trelawny/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
+
 ## Architecture
 St. Silas' is a small country church. No substantive architectural record has been identified in the public heritage sources reviewed.
 

@@ -12,6 +12,8 @@ Disestablishment in 1870 withdrew state funding from the Church of England in Ja
 
 Green Island no longer has a clergyman of its own: today Holy Trinity is one of the three cure churches of the single Hanover cure based at Lucea, alongside St. Mary's Lucea and St. Bartholomew's Dalmally, in the Hanover Deanery of the Montego Bay Region.
 
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Hanover parish page](../../parish/hanover/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
+
 ## Architecture
 No architectural description of Holy Trinity has been found in public sources. Green Island sits on the coast at the head of Green Island Harbour, exposed to wind and surge in storms that strike western Jamaica.
 

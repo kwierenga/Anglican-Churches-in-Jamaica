@@ -18,6 +18,8 @@ All Saints' Anglican Church serves Chester Castle, a community in the interior o
 
 **Twentieth century and Independence.** In neighbouring St. James, the parish church in central Montego Bay was wrecked by the **1957 earthquake** but restored. Jamaica's independence on **6 August 1962** marked the transition from colony to independent nation. Hurricanes Gilbert (1988) and Melissa (October 2025) struck the area; Ivan (2004) passed south of the island without making landfall.
 
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Hanover parish page](../../parish/hanover/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
+
 ## Architecture
 No architectural description of All Saints' has been found in public sources.
 

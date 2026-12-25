@@ -14,6 +14,8 @@ Until 1870 the Church of England in Jamaica was the established state church. An
 
 The National Library of Jamaica holds an early view of the "Stewart Town Chapel and Mission House", and its 1931 photographs are said to show an interior with family pews and memorial plaques to early congregants. After the Morant Bay Rebellion of 1865, Crown Colony rule replaced the planter Assembly (1866); the Anglican Church was disestablished in **1870** and reorganised on the voluntary principle under its own Synod. Jamaica's independence on **6 August 1962** found St. Thomas' a settled town church.
 
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Trelawny parish page](../../parish/trelawny/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
+
 ## Architecture
 St. Thomas' dates from the early 1830s and was built with a lower storey that housed a school in 1835. The town centre around it lies in a hollow said to be known locally as "Bottom." The 1931 interior photographs are said to show family pews with doors, of the kind common in nineteenth-century Jamaican churches.
 

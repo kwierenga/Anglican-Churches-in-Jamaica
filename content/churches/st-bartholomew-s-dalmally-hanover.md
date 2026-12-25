@@ -14,6 +14,8 @@ St. Bartholomew's at Dalmally is one of the three principal churches of the Hano
 
 **The modern era.** Today St. Bartholomew's is one of the three cure churches of the Hanover cure based at Lucea, alongside St. Mary's Lucea and Holy Trinity Green Island; the cure's missions are St. Augustine's Church Hill, St. Philip's Eaton and St. Agnes' Grange. When it gained that standing has not been found in public sources.
 
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Hanover parish page](../../parish/hanover/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
+
 ## Architecture
 No substantive architectural description of St. Bartholomew's has been identified in the public heritage sources reviewed. It is a rural church serving the community of Dalmally, by Dias, and the surrounding districts.
 

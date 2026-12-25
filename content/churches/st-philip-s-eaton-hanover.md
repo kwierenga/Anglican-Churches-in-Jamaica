@@ -14,6 +14,8 @@ St. Philip's at Eaton is a mission church of the Hanover Deanery within the Mont
 
 **Foundation of St. Philip's, Eaton.** St. Philip's at Eaton was therefore probably established after 1891 — unless it began under another name (the 1900 Handbook credits J. Rigg with "St. Saviour's and 6 Mission Stations" in Hanover without naming them). Bishop Nuttall's tenure saw the Diocese grow from 26 rural mission stations in 1880 to 122 by 1913, and St. Philip's probably belongs to that wave of foundations. No founding date for the church has been verified in the public sources reviewed.
 
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Hanover parish page](../../parish/hanover/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
+
 ## Architecture
 No architectural description of St. Philip's has been found in public sources.
 

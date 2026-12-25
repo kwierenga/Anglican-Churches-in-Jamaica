@@ -12,6 +12,8 @@ After Emancipation in 1834 and full freedom on 1 August 1838, the Anglican Churc
 
 The community's name is shared with the cathedral city in West Sussex, from which it was probably taken. Jamaica's independence on 6 August 1962 brought new nationhood to these interior communities.
 
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Hanover parish page](../../parish/hanover/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
+
 ## Architecture
 No detailed architectural documentation has been found in public sources. The church of 1870 could seat 300 (Jemmott); the *Gleaner* in 2025 described the present building as about 100 years old and a "magnificent structure" that tourists used as a backdrop for photographs.
 

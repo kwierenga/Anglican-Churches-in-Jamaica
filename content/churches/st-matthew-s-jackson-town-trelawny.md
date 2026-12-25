@@ -18,6 +18,8 @@ St. Matthew's Anglican Church serves Jackson Town, a small rural community in ce
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. **Trelawny was among the most affected parishes**, and the cure church at Clark's Town lost much of its roof. The specific status of St. Matthew's Jackson Town after Melissa has not been separately reported in public sources reviewed.
 
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Trelawny parish page](../../parish/trelawny/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
+
 ## Architecture
 St. Matthew's is a small country church. No detailed architectural description has been identified in the public heritage sources reviewed; the National Library of Jamaica's collection of church views from March 1931 may include the building as it then stood.
 

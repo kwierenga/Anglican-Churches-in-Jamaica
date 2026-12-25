@@ -18,6 +18,8 @@ St. Barnabas' Anglican Church serves the hamlet of **Warsop** in the interior hi
 
 **Hurricane Melissa (October 2025).** Hurricane Melissa made Category 5 landfall near New Hope in Westmoreland on **28 October 2025** — the strongest hurricane to strike Jamaica in recorded meteorological history. **Trelawny was among the most affected parishes**. The specific status of St. Barnabas' Warsop after Melissa has not been separately reported in public sources reviewed.
 
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Trelawny parish page](../../parish/trelawny/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
+
 ## Architecture
 St. Barnabas' is a small country church; the Diocese's website carries a photograph of it. No detailed architectural record beyond this has been identified in public heritage sources reviewed.
 

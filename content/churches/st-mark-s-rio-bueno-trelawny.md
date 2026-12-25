@@ -12,6 +12,8 @@ The Trelawny Vestry resolved on **17 July 1820** to hire the upper part of a hou
 
 After the Morant Bay Rebellion of 1865, Crown Colony rule replaced the planter Assembly (1866); the Anglican Church was disestablished in **1870** and reorganised on the voluntary principle under its own Synod. The town's commercial life waned in the later nineteenth century, and by the turn of the twentieth century Rio Bueno had become a very quiet place. The Baptist Church on the hill above the bay is associated with William Knibb, the English Baptist abolitionist who ministered at Falmouth. Rio Bueno served as a filming location for the 1965 film *A High Wind in Jamaica*. Princess Alice, Countess of Athlone (1883–1981), who wintered in Jamaica for many years, is said to have worshipped at the church. Jamaica's independence on **6 August 1962** found St. Mark's a quietly settled coastal church.
 
+*The parish's wider story — its founding, slavery and the planter church, Emancipation and disestablishment — is told on the [Trelawny parish page](../../parish/trelawny/); the island-wide history of the Church in Jamaica is [told in full here](../../history/).*
+
 ## Architecture
 St. Mark's is a small stone church of 1832 standing at the water's edge. The Vestry granted £200 for repairs in April 1843. The shingle roof was destroyed by fire in 2005 — a significant loss to the fabric of a building then 173 years old; the church has been restored since. The churchyard overlooks the harbour.
 
