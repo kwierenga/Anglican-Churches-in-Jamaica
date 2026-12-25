@@ -1,0 +1,16 @@
+<!-- Written Dec 2026 from the sources listed at the end; checked against the fact-checked Trelawny narratives. Edit freely: scripts/move-boilerplate.ts never overwrites an existing file. -->
+
+**Founding of the parish (1770).** Settlers in the eastern part of St. James complained as early as 1733 that their parish was too large to reach Montego Bay for business, and asked for it to be divided; the first bill was thrown out, and Trelawny was not formed until **1770**. It was named after the Governor, **Sir William Trelawny**. Its first chief town, Martha Brae, proved ill suited, and the seaside village of Martha Brae Point was renamed **Falmouth** — after the governor's Cornish birthplace — and became the capital around 1790.
+
+**Sugar, slavery and the planter church.** Trelawny had more sugar estates than any other parish — as many as 100, with over 40 sugar factories — and its economy was built on slavery. As the established church, the Church of England had to have a parish church in the capital: **St. Peter's, Falmouth**, was built in the mid-1790s on land given by the planter **Edward Barrett**, and is the oldest public building in the town. Before Emancipation the Anglican Church drew its congregation from the white planters, merchants and colonists and had very little to do with the enslaved; its early school on Market Street was for white children. Besides the parish church there were few Anglican places of worship in the parish — St. Mark's at Rio Bueno (1832–33), built after the townspeople petitioned the House of Assembly, and the church at Stewart Town, where the Assembly voted building funds in 1832.
+
+**Emancipation and the Baptists.** Trelawny was the centre of the Baptist mission that the freed population made its own. **William Knibb**, minister of the Falmouth Baptist Church from 1830, pressed Parliament over the abuses of apprenticeship, and full freedom came on **1 August 1838**. The Church of England then built in free villages where the Baptists were not active — St. Michael's at Clark's Town, a stone church for 600, was begun in 1838 — and opened a new National School in Falmouth in 1840. But it was the Baptists, not the established church, who won the freed people of Trelawny.
+
+**Disestablishment (1870).** After the Morant Bay Rebellion of 1865, Crown Colony rule replaced the planter Assembly (1866); the Anglican Church was disestablished in **1870** and reorganised on the voluntary principle under its own Synod. Clergy already in post kept their state stipends, but as they died or retired, Trelawny's congregations took on the cost of their own clergy and churches. The sugar estates declined — sixteen remained by 1927 — and bananas and later yam took their place.
+
+*The island-wide history of the Church in Jamaica — slavery, Emancipation, disestablishment and after — is told in full in [the history](../../history/).*
+
+## Sources
+- Jenny Jemmott, *Parish History of Trelawny* (JN Foundation): [parishhistoriesofjamaica.org](https://www.parishhistoriesofjamaica.org/)
+- National Library of Jamaica — History of Trelawny: [nlj.gov.jm](https://www.nlj.gov.jm/history-notes/History%20of%20Trelawny%20Final.pdf)
+- J. B. Ellis, *The Diocese of Jamaica* (1913), ch. X: [anglicanhistory.org](https://anglicanhistory.org/wi/jm/ellis1913/)
